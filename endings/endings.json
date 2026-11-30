@@ -1,0 +1,2387 @@
+{
+ "v": 1,
+ "batch": "1130-observatory-redraw",
+ "size": [
+  1216,
+  678
+ ],
+ "entries": [
+  {
+   "key": "fsn_last_episode",
+   "file": "fsn_last_episode.webp",
+   "chapter": "第五次圣杯战争·命运之夜篇",
+   "group": "第五次圣杯战争",
+   "variant_type": "miracle_if",
+   "title_zh": "星之内海的再会",
+   "motif_zh": "阿瓦隆永恒花海的晴朗苍穹下，金光微尘在圣剑旁凝聚成温暖星流，清风拂过无边白花",
+   "match_rule": {
+    "chapter": "第五次圣杯战争·命运之夜篇",
+    "route": "Fate",
+    "keywords": [
+     "阿瓦隆",
+     "星之内海",
+     "重逢",
+     "Last Episode",
+     "永恒"
+    ]
+   }
+  },
+  {
+   "key": "fsn_sunny_day",
+   "file": "fsn_sunny_day.webp",
+   "chapter": "第五次圣杯战争·命运之夜篇",
+   "group": "第五次圣杯战争",
+   "variant_type": "route",
+   "title_zh": "晴日放学后（Sunny Day）",
+   "motif_zh": "穗群原学园放学后的晴朗天台，铁丝网边并排放着三罐饮料与一颗闪耀红宝石吊坠，晴空万里",
+   "match_rule": {
+    "chapter": "第五次圣杯战争·命运之夜篇",
+    "route": "UBW",
+    "keywords": [
+     "Sunny Day",
+     "晴日",
+     "三人",
+     "留存",
+     "受肉",
+     "日常"
+    ]
+   }
+  },
+  {
+   "key": "fsn_hf_normal",
+   "file": "fsn_hf_normal.webp",
+   "chapter": "第五次圣杯战争·命运之夜篇",
+   "group": "第五次圣杯战争",
+   "variant_type": "route",
+   "title_zh": "樱之春（漫长守候）",
+   "motif_zh": "卫宫老宅门前盛开又飘落的暮春樱花坡道，古旧木门半掩，石阶落满温柔而寂寥的粉白花瓣",
+   "match_rule": {
+    "chapter": "第五次圣杯战争·命运之夜篇",
+    "route": "HF",
+    "keywords": [
+     "樱之春",
+     "Normal",
+     "守候",
+     "独自",
+     "暮春"
+    ]
+   }
+  },
+  {
+   "key": "fsn_peaceful_hearth",
+   "file": "fsn_peaceful_hearth.webp",
+   "chapter": "第五次圣杯战争·命运之夜篇",
+   "group": "第五次圣杯战争",
+   "variant_type": "miracle_if",
+   "title_zh": "冬木晴雪·卫宫家的餐桌",
+   "motif_zh": "积雪初融的卫宫宅日式缘侧长廊，暖阳洒在摆满丰盛早餐的和室矮桌与院中翠竹上",
+   "match_rule": {
+    "chapter": "第五次圣杯战争·命运之夜篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "全员",
+     "日常",
+     "卫宫邸",
+     "和平",
+     "团圆"
+    ]
+   }
+  },
+  {
+   "key": "fz",
+   "file": "fz.webp",
+   "chapter": "第四次圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "焦土新芽·第四次落幕",
+   "motif_zh": "冬木大火熄灭后的拂晓海岸废墟，灰烬中残破的金色圣杯碎片旁探出一株染上晨光的新芽",
+   "match_rule": {
+    "chapter": "第四次圣杯战争篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fz_grail_dismantled",
+   "file": "fz_grail_dismantled.webp",
+   "chapter": "第四次圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "冬之森的融雪（拆杯救赎）",
+   "motif_zh": "大圣杯被彻底拆解后的冬木柳洞寺山林，黑雾散尽，纯白爱因兹贝伦鸢尾花在温暖晨光中盛放",
+   "match_rule": {
+    "chapter": "第四次圣杯战争篇",
+    "feats": [
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "大圣杯拆除",
+     "拆解",
+     "爱丽丝菲尔",
+     "切嗣",
+     "阻止大火"
+    ]
+   }
+  },
+  {
+   "key": "fz_kings_banquet",
+   "file": "fz_kings_banquet.webp",
+   "chapter": "第四次圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "远征的尽头·王之余韵",
+   "motif_zh": "冬木跨海大桥畔的黎明海岸，防波堤木桶上留着一只敞开的木酒樽与三只浅金酒盏，面朝无垠大海",
+   "match_rule": {
+    "chapter": "第四次圣杯战争篇",
+    "keywords": [
+     "征服王",
+     "伊斯坎达尔",
+     "王之军势",
+     "王宴",
+     "大海",
+     "韦伯"
+    ]
+   }
+  },
+  {
+   "key": "fz_hotel_miracle",
+   "file": "fz_hotel_miracle.webp",
+   "chapter": "第四次圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "未倒的高楼与全员黎明",
+   "motif_zh": "完好矗立在新都晨曦中的高耸现代酒店大厦与海滨公园，清澈朝霞照亮宁静街道与白鸽",
+   "match_rule": {
+    "chapter": "第四次圣杯战争篇",
+    "feats": [
+     "nobody_lost",
+     "fz_hotel_evacuated"
+    ],
+    "keywords": [
+     "凯悦",
+     "疏散",
+     "全员生还",
+     "无人伤亡"
+    ]
+   }
+  },
+  {
+   "key": "apocrypha",
+   "file": "apocrypha.webp",
+   "chapter": "大圣杯战争·Apocrypha篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "图利法斯的破晓白旗",
+   "motif_zh": "图利法斯原野破晓，崩解的空中庭园大理石遗迹旁飘扬着圣洁鸢尾白旗，虹色灵子光羽升入晨空",
+   "match_rule": {
+    "chapter": "大圣杯战争·Apocrypha篇",
+    "default": true
+   }
+  },
+  {
+   "key": "apocrypha_reverse_side",
+   "file": "apocrypha_reverse_side.webp",
+   "chapter": "大圣杯战争·Apocrypha篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "世界背侧的千年花海",
+   "motif_zh": "幻想种栖息的世界背侧无垠翡翠草原与璀璨星河，古老巨龙盘踞的静谧花丘迎来温柔星光",
+   "match_rule": {
+    "chapter": "大圣杯战争·Apocrypha篇",
+    "keywords": [
+     "世界背侧",
+     "星之内海",
+     "齐格",
+     "贞德",
+     "重逢",
+     "巨龙"
+    ]
+   }
+  },
+  {
+   "key": "apocrypha_third_magic",
+   "file": "apocrypha_third_magic.webp",
+   "chapter": "大圣杯战争·Apocrypha篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "天之杯·黄金灵魂的黎明",
+   "motif_zh": "悬浮高空的大圣杯绽放出覆盖天际的柔和纯金光海，世间万象笼罩在永恒静止般的圣洁暖光中",
+   "match_rule": {
+    "chapter": "大圣杯战争·Apocrypha篇",
+    "keywords": [
+     "天草四郎",
+     "第三法",
+     "救济",
+     "灵魂物质化",
+     "大圣杯愿望"
+    ]
+   }
+  },
+  {
+   "key": "apocrypha_hippogriff",
+   "file": "apocrypha_hippogriff.webp",
+   "chapter": "大圣杯战争·Apocrypha篇",
+   "group": "型月本家与外传",
+   "variant_type": "companion_other",
+   "title_zh": "越过月海的翼影",
+   "motif_zh": "皎洁满月下的东欧云海与古堡远景，洁白羽毛与星尘拖尾划过洒满银辉的夜空",
+   "match_rule": {
+    "chapter": "大圣杯战争·Apocrypha篇",
+    "feats": [
+     "apo_hippogriff_ride",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "阿斯托尔福",
+     "骏鹰",
+     "环游",
+     "旅行",
+     "留存"
+    ]
+   }
+  },
+  {
+   "key": "casefiles",
+   "file": "casefiles.webp",
+   "chapter": "埃尔梅罗二世事件簿篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "雨霁伦敦·讲师的书桌",
+   "motif_zh": "雨后放晴的伦敦黄昏，时钟塔远景与埃尔梅罗书房胡桃木桌上的绿罩台灯、魔导书与燃尽雪茄",
+   "match_rule": {
+    "chapter": "埃尔梅罗二世事件簿篇",
+    "default": true
+   }
+  },
+  {
+   "key": "casefiles_rail_zeppelin",
+   "file": "casefiles_rail_zeppelin.webp",
+   "chapter": "埃尔梅罗二世事件簿篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "魔眼列车的晨雾终站",
+   "motif_zh": "欧洲雪原森林尽头的古典石砌火车站台，华丽蒸汽魔导列车停靠在金色晨雾中，白鸽掠过穹顶",
+   "match_rule": {
+    "chapter": "埃尔梅罗二世事件簿篇",
+    "keywords": [
+     "魔眼搜集列车",
+     "列车",
+     "站台",
+     "旅途",
+     "阿德拉"
+    ]
+   }
+  },
+  {
+   "key": "casefiles_autumn_tea",
+   "file": "casefiles_autumn_tea.webp",
+   "chapter": "埃尔梅罗二世事件簿篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "埃尔梅罗教室的秋日红茶",
+   "motif_zh": "洒满金黄落叶的伦敦学院中庭圆桌，银质茶壶、司康饼与静静靠在椅边的灰斗篷鸟笼提灯",
+   "match_rule": {
+    "chapter": "埃尔梅罗二世事件簿篇",
+    "feats": [
+     "case_teatime",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "红茶",
+     "茶话会",
+     "格蕾",
+     "莱妮丝",
+     "教室日常"
+    ]
+   }
+  },
+  {
+   "key": "strange_fake",
+   "file": "strange_fake.webp",
+   "chapter": "虚伪的圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "斯诺菲尔德的断锁破晓",
+   "motif_zh": "斯诺菲尔德荒漠峡谷破晓，远处现代都市霓虹渐熄，沙丘上斜插黄金宝剑与崩断的天之金锁",
+   "match_rule": {
+    "chapter": "虚伪的圣杯战争篇",
+    "default": true
+   }
+  },
+  {
+   "key": "strange_fake_oasis_neon",
+   "file": "strange_fake_oasis_neon.webp",
+   "chapter": "虚伪的圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "不夜城天台的香槟黎明",
+   "motif_zh": "豪华赌场酒店顶层露台俯瞰恢复宁静的绿洲都市，玻璃圆桌上留着两只香槟杯与扑克牌，朝霞满天",
+   "match_rule": {
+    "chapter": "虚伪的圣杯战争篇",
+    "feats": [
+     "fsf_casino_night",
+     "nobody_lost",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "赌场",
+     "酒店",
+     "休战",
+     "和解",
+     "狂欢"
+    ]
+   }
+  },
+  {
+   "key": "strange_fake_highway",
+   "file": "strange_fake_highway.webp",
+   "chapter": "虚伪的圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "companion_other",
+   "title_zh": "驶离红杉溪谷的晨曦公路",
+   "motif_zh": "笔直延伸向美国西部朝阳地平线的荒漠公路，巨型红杉林渐远，路标旁留着潇洒的车辙与清风",
+   "match_rule": {
+    "chapter": "虚伪的圣杯战争篇",
+    "keywords": [
+     "离开",
+     "公路",
+     "远行",
+     "落幕",
+     "自由"
+    ]
+   }
+  },
+  {
+   "key": "mahoyo",
+   "file": "mahoyo.webp",
+   "chapter": "魔法使之夜篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "星夜雪霁·久远寺洋馆",
+   "motif_zh": "1989年冬夜雪霁的久远寺洋馆，暖黄彩窗映照庭院积雪，苍青色第五魔法星芒划过天际",
+   "match_rule": {
+    "chapter": "魔法使之夜篇",
+    "default": true
+   }
+  },
+  {
+   "key": "mahoyo_amusement_park",
+   "file": "mahoyo_amusement_park.webp",
+   "chapter": "魔法使之夜篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "山丘游乐园的璀璨余晖",
+   "motif_zh": "寂静山林间的复古游乐园与巨大白色摩天轮，夜战散去的金色与翠绿魔力星尘如银河般笼罩破晓",
+   "match_rule": {
+    "chapter": "魔法使之夜篇",
+    "keywords": [
+     "游乐园",
+     "摩天轮",
+     "第五魔法",
+     "决战",
+     "金鹿"
+    ]
+   }
+  },
+  {
+   "key": "mahoyo_spring_robin",
+   "file": "mahoyo_spring_robin.webp",
+   "chapter": "魔法使之夜篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "三咲市的春风与知更鸟",
+   "motif_zh": "冰雪消融的三咲市红砖洋馆大门前，嫩绿新叶抽芽，一只圆润的知更鸟停在挂着信封的复古邮筒上",
+   "match_rule": {
+    "chapter": "魔法使之夜篇",
+    "feats": [
+     "mahoyo_cinema",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "春天",
+     "日常",
+     "知更鸟",
+     "电影",
+     "和平"
+    ]
+   }
+  },
+  {
+   "key": "kara_no_kyokai",
+   "file": "kara_no_kyokai.webp",
+   "chapter": "空之境界篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "雨歇观布子·绯白落樱",
+   "motif_zh": "观布子市雨歇拂晓的湿润街巷与天台俯瞰，积水倒映微白晨空与绯红、纯白两片花瓣",
+   "match_rule": {
+    "chapter": "空之境界篇",
+    "default": true
+   }
+  },
+  {
+   "key": "kara_garan_no_dou",
+   "file": "kara_garan_no_dou.webp",
+   "chapter": "空之境界篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "伽蓝之堂的晴雪午后",
+   "motif_zh": "日式古宅伽蓝之堂的半开纸拉门与竹林庭院，暖桌旁放着冒热气的焙茶与草莓冰淇淋空杯，阳光静好",
+   "match_rule": {
+    "chapter": "空之境界篇",
+    "feats": [
+     "knk_strawberry_icecream",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "伽蓝之堂",
+     "未来福音",
+     "日常",
+     "草莓",
+     "黑桐"
+    ]
+   }
+  },
+  {
+   "key": "kara_overlooking_view",
+   "file": "kara_overlooking_view.webp",
+   "chapter": "空之境界篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "俯瞰风景·云海之上的都市",
+   "motif_zh": "巫条大楼顶层天台在壮丽绯红晚霞中俯瞰整座城市的万家灯火，高空云海翻涌如梦幻泡影",
+   "match_rule": {
+    "chapter": "空之境界篇",
+    "keywords": [
+     "俯瞰风景",
+     "巫条",
+     "矛盾螺旋",
+     "高楼",
+     "云海"
+    ]
+   }
+  },
+  {
+   "key": "tsukihime",
+   "file": "tsukihime.webp",
+   "chapter": "月姬篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "月下花海·真祖的黄金月",
+   "motif_zh": "静谧山丘上低悬夜空的巨大金色满月，漫山遍野摇曳的纯白月光花海洒满银辉",
+   "match_rule": {
+    "chapter": "月姬篇",
+    "default": true,
+    "keywords": [
+     "爱尔奎特",
+     "真祖",
+     "千年城",
+     "月下"
+    ]
+   }
+  },
+  {
+   "key": "tsukihime_ciel_dawn",
+   "file": "tsukihime_ciel_dawn.webp",
+   "chapter": "月姬篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "破晓礼拜堂与湛蓝晴空（希耶尔线）",
+   "motif_zh": "山丘小教堂彩绘玻璃透进第一缕灿烂晨光，长椅上静放着银十字项链与温暖的红茶杯，夜幕彻底退去",
+   "match_rule": {
+    "chapter": "月姬篇",
+    "feats": [
+     "tsuki_curry"
+    ],
+    "keywords": [
+     "希耶尔",
+     "学姐",
+     "教会",
+     "黎明",
+     "咖喱"
+    ]
+   }
+  },
+  {
+   "key": "tsukihime_tohno_autumn",
+   "file": "tsukihime_tohno_autumn.webp",
+   "chapter": "月姬篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "远野邸的秋叶与向日葵（远野家线）",
+   "motif_zh": "古典和洋折衷的远野大宅庭院，深秋枫红与向日葵花圃沐浴在温柔夕照中，长廊风铃轻响",
+   "match_rule": {
+    "chapter": "月姬篇",
+    "keywords": [
+     "秋叶",
+     "琥珀",
+     "翡翠",
+     "远野邸",
+     "大宅",
+     "姐妹"
+    ]
+   }
+  },
+  {
+   "key": "tsukihime_eclipse",
+   "file": "tsukihime_eclipse.webp",
+   "chapter": "月姬篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "樱花坡道的重逢晴日（月蚀）",
+   "motif_zh": "春日晴空下盛开满坡粉白樱花的通学坡道，微风卷起花瓣掠过铁栅栏，远方海面蔚蓝澄澈",
+   "match_rule": {
+    "chapter": "月姬篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "月蚀",
+     "重逢",
+     "约定",
+     "春天",
+     "坡道"
+    ]
+   }
+  },
+  {
+   "key": "prisma_illya",
+   "file": "prisma_illya.webp",
+   "chapter": "魔法少女伊莉雅篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "双星羽翼的晨曦海滨",
+   "motif_zh": "冬木海滨草坡迎来粉蓝星夜向温暖晨曦的过渡，草间静卧双星羽翼魔杖与漫天洁白羽毛",
+   "match_rule": {
+    "chapter": "魔法少女伊莉雅篇",
+    "default": true
+   }
+  },
+  {
+   "key": "prisma_oath_under_snow",
+   "file": "prisma_oath_under_snow.webp",
+   "chapter": "魔法少女伊莉雅篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "雪下誓言·融雪的第一缕光",
+   "motif_zh": "风雪渐停的苍白剑丘荒原，黑白双刀静静倚靠在一起，云层裂开洒下温暖金光融化剑刃积雪",
+   "match_rule": {
+    "chapter": "魔法少女伊莉雅篇",
+    "keywords": [
+     "雪下",
+     "美游",
+     "朔月",
+     "卫宫",
+     "兄妹",
+     "平行世界"
+    ]
+   }
+  },
+  {
+   "key": "prisma_warm_morning",
+   "file": "prisma_warm_morning.webp",
+   "chapter": "魔法少女伊莉雅篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "盛夏向日葵与放学归途",
+   "motif_zh": "洒满金黄夕阳的冬木河堤步道，草坡上并排放着三只小学生双肩包与波子汽水瓶，夏云高耸",
+   "match_rule": {
+    "chapter": "魔法少女伊莉雅篇",
+    "feats": [
+     "nobody_lost"
+    ],
+    "keywords": [
+     "日常",
+     "放学",
+     "姐妹",
+     "小黑",
+     "和平"
+    ]
+   }
+  },
+  {
+   "key": "subspecies_war",
+   "file": "subspecies_war.webp",
+   "chapter": "亚种圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "迷雾海港的破晓残阵",
+   "motif_zh": "陌生海港都市高楼天台的破晓，地面残留褪色的赤红召唤阵与碎裂的仿制圣杯，晨风翻动魔术书页",
+   "match_rule": {
+    "chapter": "亚种圣杯战争篇",
+    "default": true
+   }
+  },
+  {
+   "key": "subspecies_night_train",
+   "file": "subspecies_night_train.webp",
+   "chapter": "亚种圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "companion_other",
+   "title_zh": "驶向异国黎明的夜行车票",
+   "motif_zh": "清晨微光中的异国古典火车包厢靠窗小桌，并排放着两张车票、热咖啡与窗外飞驰而过的蔚蓝海岸",
+   "match_rule": {
+    "chapter": "亚种圣杯战争篇",
+    "keywords": [
+     "远行",
+     "列车",
+     "同行",
+     "离开",
+     "受肉"
+    ]
+   }
+  },
+  {
+   "key": "subspecies_sealed_vault",
+   "file": "subspecies_sealed_vault.webp",
+   "chapter": "亚种圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "封存的灵脉与安宁街灯",
+   "motif_zh": "地下石砌灵脉祭坛中的仿制圣杯被蓝色魔术锁链安稳封印，上方阶梯通往灯火温暖的和平夜市街道",
+   "match_rule": {
+    "chapter": "亚种圣杯战争篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "封印",
+     "拆解",
+     "守护",
+     "和平"
+    ]
+   }
+  },
+  {
+   "key": "clock_tower",
+   "file": "clock_tower.webp",
+   "chapter": "时钟塔学年篇",
+   "group": "型月本家与外传",
+   "variant_type": "main",
+   "title_zh": "藏书回廊的午后金辉",
+   "motif_zh": "伦敦时钟塔古老石砌藏书回廊，午后金色阳光穿过彩绘高窗照亮星盘、羽毛笔与发光矿石",
+   "match_rule": {
+    "chapter": "时钟塔学年篇",
+    "default": true
+   }
+  },
+  {
+   "key": "clock_tower_albion",
+   "file": "clock_tower_albion.webp",
+   "chapter": "时钟塔学年篇",
+   "group": "型月本家与外传",
+   "variant_type": "route",
+   "title_zh": "灵墓阿尔比恩的星晶幽光",
+   "motif_zh": "时钟塔地底深处古老龙骸化作的璀璨荧光蓝水晶洞窟与远古石桥，静谧神秘如地下星海",
+   "match_rule": {
+    "chapter": "时钟塔学年篇",
+    "keywords": [
+     "阿尔比恩",
+     "灵墓",
+     "迷宫",
+     "地底",
+     "采掘"
+    ]
+   }
+  },
+  {
+   "key": "clock_tower_graduation",
+   "file": "clock_tower_graduation.webp",
+   "chapter": "时钟塔学年篇",
+   "group": "型月本家与外传",
+   "variant_type": "miracle_if",
+   "title_zh": "时钟塔中庭的春风结业礼",
+   "motif_zh": "古老学院哥特钟楼下的绿茵四方庭院，长椅上放着烫金结业卷轴与怀表，白花随伦敦春风轻扬",
+   "match_rule": {
+    "chapter": "时钟塔学年篇",
+    "keywords": [
+     "结业",
+     "毕业",
+     "晋升",
+     "开位",
+     "典位",
+     "学年结束"
+    ]
+   }
+  },
+  {
+   "key": "fgo_prologue",
+   "file": "fgo_prologue.webp",
+   "chapter": "序章·迦勒底黎明与初会篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "蔚蓝重现·迦勒底亚斯",
+   "motif_zh": "南极雪山之巅迦勒底纯白观测厅，落地窗外冰原破晓，中央全息地球仪恢复温柔蔚蓝光芒",
+   "match_rule": {
+    "chapter": "序章·迦勒底黎明与初会篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_prologue_shield",
+   "file": "fgo_prologue_shield.webp",
+   "chapter": "序章·迦勒底黎明与初会篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "纯白走廊的初升朝阳",
+   "motif_zh": "洒满极地金色晨光的迦勒底纯白观景走廊，重型十字圆桌盾牌静靠窗边，窗外雪峰云海壮丽",
+   "match_rule": {
+    "chapter": "序章·迦勒底黎明与初会篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "玛修",
+     "奥尔加玛丽",
+     "所长",
+     "全员"
+    ]
+   }
+  },
+  {
+   "key": "fgo_fuyuki",
+   "file": "fgo_fuyuki.webp",
+   "chapter": "特异点F·燃烧冬木篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "劫火消散·冬木的第一片蓝天",
+   "motif_zh": "燃烧冬木钢桁架赤桥残骸旁，漫天劫火消退，第一缕澄澈蓝天刺破黑烟照亮冷却的金色灵子",
+   "match_rule": {
+    "chapter": "特异点F·燃烧冬木篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_fuyuki_cavern_clear",
+   "file": "fgo_fuyuki_cavern_clear.webp",
+   "chapter": "特异点F·燃烧冬木篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "大空洞的澄澈微光",
+   "motif_zh": "地下大空洞的黑炎彻底净尽化作清澈如镜的浅水潭，头顶岩洞裂口洒下柔和月光与飘落的金尘",
+   "match_rule": {
+    "chapter": "特异点F·燃烧冬木篇",
+    "feats": [
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "大空洞",
+     "净化",
+     "黑呆",
+     "奥尔加玛丽"
+    ]
+   }
+  },
+  {
+   "key": "fgo_orleans",
+   "file": "fgo_orleans.webp",
+   "chapter": "第一特异点·邪龙百年战争·奥尔良篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "奥尔良的晴空与白百合",
+   "motif_zh": "1431年法兰西奥尔良白百合原野与哥特大教堂，阴霾散尽的晴空下白鸽飞过金色鸢尾战旗",
+   "match_rule": {
+    "chapter": "第一特异点·邪龙百年战争·奥尔良篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_orleans_twilight_lily",
+   "file": "fgo_orleans_twilight_lily.webp",
+   "chapter": "第一特异点·邪龙百年战争·奥尔良篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "双生百合的黄昏祈祷",
+   "motif_zh": "洒满金色夕照的法兰西石砌礼拜堂窗台，一只花瓶中并蒂插着纯白与深紫黑两朵盛开的百合花",
+   "match_rule": {
+    "chapter": "第一特异点·邪龙百年战争·奥尔良篇",
+    "feats": [
+     "enemy_spared",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "黑贞",
+     "贞德·Alter",
+     "和解",
+     "玛丽"
+    ]
+   }
+  },
+  {
+   "key": "fgo_septem",
+   "file": "fgo_septem.webp",
+   "chapter": "第二特异点·永续狂气帝国·七丘之城篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "七丘之城的玫瑰落日",
+   "motif_zh": "辉煌古罗马七丘大理石神殿与凯旋门沐浴在壮丽金色落日中，漫天深红玫瑰花瓣随风飞舞",
+   "match_rule": {
+    "chapter": "第二特异点·永续狂气帝国·七丘之城篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_septem_golden_theater",
+   "file": "fgo_septem_golden_theater.webp",
+   "chapter": "第二特异点·永续狂气帝国·七丘之城篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "黄金剧场的星夜余音",
+   "motif_zh": "华丽红金古罗马剧场散场后的星空舞台，大理石台座上静放着金色月桂冠、里拉琴与红玫瑰",
+   "match_rule": {
+    "chapter": "第二特异点·永续狂气帝国·七丘之城篇",
+    "feats": [
+     "nobody_lost",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "尼禄",
+     "剧场",
+     "喝彩",
+     "罗马"
+    ]
+   }
+  },
+  {
+   "key": "fgo_okeanos",
+   "file": "fgo_okeanos.webp",
+   "chapter": "第三特异点·封锁终局四海·俄刻阿诺斯篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "越过地平线的黄金朝阳",
+   "motif_zh": "大航海时代无垠蔚蓝海面迎来金色破晓，木制帆船船首望向云海与倒映星图的平静大洋",
+   "match_rule": {
+    "chapter": "第三特异点·封锁终局四海·俄刻阿诺斯篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_okeanos_treasure_cove",
+   "file": "fgo_okeanos_treasure_cove.webp",
+   "chapter": "第三特异点·封锁终局四海·俄刻阿诺斯篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "群星海湾的海盗酒杯",
+   "motif_zh": "热带无人翡翠珊瑚海湾的星夜篝火余烬，沙滩木桶上留着海盗罗盘、金币与碰过的两只锡酒杯",
+   "match_rule": {
+    "chapter": "第三特异点·封锁终局四海·俄刻阿诺斯篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "德雷克",
+     "海盗",
+     "财宝",
+     "宴会"
+    ]
+   }
+  },
+  {
+   "key": "fgo_london",
+   "file": "fgo_london.webp",
+   "chapter": "第四特异点·死界魔雾都市·伦敦篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "魔雾散尽的泰晤士晨光",
+   "motif_zh": "1888年维多利亚伦敦泰晤士河畔与钟楼，紫色魔雾在金色朝阳中散去，照亮蒸汽街灯与石板桥",
+   "match_rule": {
+    "chapter": "第四特异点·死界魔雾都市·伦敦篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_london_clockwork_study",
+   "file": "fgo_london_clockwork_study.webp",
+   "chapter": "第四特异点·死界魔雾都市·伦敦篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "雾都书斋的彩虹与手稿",
+   "motif_zh": "维多利亚古典书斋推开的飘窗外架起雨后彩虹，书桌上放着写满的钢笔手稿、黄铜齿轮与红茶",
+   "match_rule": {
+    "chapter": "第四特异点·死界魔雾都市·伦敦篇",
+    "feats": [
+     "nobody_lost"
+    ],
+    "keywords": [
+     "安徒生",
+     "莎士比亚",
+     "莫德雷德",
+     "杰基尔",
+     "书房"
+    ]
+   }
+  },
+  {
+   "key": "fgo_america",
+   "file": "fgo_america.webp",
+   "chapter": "第五特异点·北美神话大战·合众为一篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "合众为一的荒原朝霞",
+   "motif_zh": "广袤北美红岩大峡谷与无垠草原，战火散尽后的瑰丽橙紫朝霞洒在静立的羽箭与原野微风上",
+   "match_rule": {
+    "chapter": "第五特异点·北美神话大战·合众为一篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_america_field_lamp",
+   "file": "fgo_america_field_lamp.webp",
+   "chapter": "第五特异点·北美神话大战·合众为一篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "拂晓营地的白衣提灯",
+   "motif_zh": "停战后的草原黎明营地，洁白救护帐篷外挂着温暖煤油提灯，周围盛开着朝露晶莹的野白玫瑰",
+   "match_rule": {
+    "chapter": "第五特异点·北美神话大战·合众为一篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "南丁格尔",
+     "罗摩",
+     "悉多",
+     "全员生还"
+    ]
+   }
+  },
+  {
+   "key": "fgo_camelot",
+   "file": "fgo_camelot.webp",
+   "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "圣都消散与沙漠白花",
+   "motif_zh": "金色沙漠尽头的纯白圣都城墙化作璀璨光粒消散，通天光之圣枪余晖渐柔，绿洲开出白花",
+   "match_rule": {
+    "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_camelot_evening_bell",
+   "file": "fgo_camelot_evening_bell.webp",
+   "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+   "group": "FGO·第一部",
+   "variant_type": "route",
+   "title_zh": "晚钟山谷的银腕安眠",
+   "motif_zh": "寂静岩石山谷神庙前，一柄朴素骑士银剑斜靠石碑，幽蓝晚钟荧光随黎明清风化作银色光尘",
+   "match_rule": {
+    "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+    "keywords": [
+     "贝德维尔",
+     "银之臂",
+     "山之翁",
+     "晚钟",
+     "归还圣剑"
+    ]
+   }
+  },
+  {
+   "key": "fgo_camelot_starry_village",
+   "file": "fgo_camelot_starry_village.webp",
+   "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "阿特拉斯的星空与山民篝火",
+   "motif_zh": "摆脱战火的沙漠绿洲石屋村落，清澈璀璨的埃及星空下温暖篝火摇曳，金色圣甲虫微光轻舞",
+   "match_rule": {
+    "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+    "feats": [
+     "nobody_lost",
+     "enemy_spared",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "狮子王",
+     "拉美西斯",
+     "三藏",
+     "阿拉什",
+     "生还"
+    ]
+   }
+  },
+  {
+   "key": "fgo_babylonia",
+   "file": "fgo_babylonia.webp",
+   "chapter": "第七特异点·绝对魔兽战线·巴比伦尼亚篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "乌鲁克晴空与阿瓦隆繁花",
+   "motif_zh": "古代乌鲁克青金石城墙与通天神塔迎着湛蓝晴空，黑泥退去后的美索不达米亚平原开满梦幻繁花",
+   "match_rule": {
+    "chapter": "第七特异点·绝对魔兽战线·巴比伦尼亚篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_babylonia_chains_and_gold",
+   "file": "fgo_babylonia_chains_and_gold.webp",
+   "chapter": "第七特异点·绝对魔兽战线·巴比伦尼亚篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "神塔高台的泥板与金锁",
+   "motif_zh": "乌鲁克神塔顶层沐浴在金色晨光中的王座露台，石案上放着刻满楔形文字的泥板、黄金酒杯与一段温柔发光的金锁链",
+   "match_rule": {
+    "chapter": "第七特异点·绝对魔兽战线·巴比伦尼亚篇",
+    "feats": [
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "恩奇都",
+     "金固",
+     "吉尔伽美什",
+     "贤王",
+     "泥板"
+    ]
+   }
+  },
+  {
+   "key": "fgo_babylonia_uruk_lanterns",
+   "file": "fgo_babylonia_uruk_lanterns.webp",
+   "chapter": "第七特异点·绝对魔兽战线·巴比伦尼亚篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "不灭之城·乌鲁克万家灯火",
+   "motif_zh": "完好守护下来的乌鲁克城邦黄昏盛景，运河两岸灯火通明、麦田丰饶，人们的生活气息溢满古都",
+   "match_rule": {
+    "chapter": "第七特异点·绝对魔兽战线·巴比伦尼亚篇",
+    "feats": [
+     "nobody_lost"
+    ],
+    "keywords": [
+     "乌鲁克存续",
+     "全员生还",
+     "西杜丽",
+     "盛世"
+    ]
+   }
+  },
+  {
+   "key": "fgo_solomon",
+   "file": "fgo_solomon.webp",
+   "chapter": "终局特异点·冠位时间神殿·所罗门篇",
+   "group": "FGO·第一部",
+   "variant_type": "main",
+   "title_zh": "十枚金戒与万里无云的蓝天",
+   "motif_zh": "崩解的时间神殿石阶尽头是万里无云的澄澈蔚蓝苍穹，白石台座上静静留着十枚微光金戒",
+   "match_rule": {
+    "chapter": "终局特异点·冠位时间神殿·所罗门篇",
+    "default": true
+   }
+  },
+  {
+   "key": "fgo_solomon_roman_cake",
+   "file": "fgo_solomon_roman_cake.webp",
+   "chapter": "终局特异点·冠位时间神殿·所罗门篇",
+   "group": "FGO·第一部",
+   "variant_type": "miracle_if",
+   "title_zh": "医务室的温热红茶与草莓蛋糕（奇迹归还）",
+   "motif_zh": "重归和平的迦勒底医务室窗边圆桌，阳光洒在两块草莓鲜奶蛋糕、冒着热气的马克杯与椅背挂着的白大褂上",
+   "match_rule": {
+    "chapter": "终局特异点·冠位时间神殿·所罗门篇",
+    "feats": [
+     "fgo_roman_cake",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "罗曼",
+     "罗玛尼",
+     "医生",
+     "草莓蛋糕",
+     "生还"
+    ]
+   }
+  },
+  {
+   "key": "fgo_solomon_seven_pillars",
+   "file": "fgo_solomon_seven_pillars.webp",
+   "chapter": "终局特异点·冠位时间神殿·所罗门篇",
+   "group": "FGO·第一部",
+   "variant_type": "route",
+   "title_zh": "集结于终天之座的群星光柱",
+   "motif_zh": "破碎的虚空暗云之上，七道贯穿天地、色彩各异的璀璨英灵召唤光柱共同托起第一缕金色破晓",
+   "match_rule": {
+    "chapter": "终局特异点·冠位时间神殿·所罗门篇",
+    "keywords": [
+     "英灵集结",
+     "七特异点",
+     "决战",
+     "凯旋"
+    ]
+   }
+  },
+  {
+   "key": "eor_shinjuku",
+   "file": "eor_shinjuku.webp",
+   "chapter": "亚种特异点I·恶性隔绝魔境·新宿篇",
+   "group": "FGO·1.5部",
+   "variant_type": "main",
+   "title_zh": "新宿破晓与幻影蓝蝶",
+   "motif_zh": "隔绝天幕破碎后的新宿摩天楼群迎来破晓蓝调时刻，发光幻影蓝蝶飞越渐亮的城市天际线",
+   "match_rule": {
+    "chapter": "亚种特异点I·恶性隔绝魔境·新宿篇",
+    "default": true
+   }
+  },
+  {
+   "key": "eor_shinjuku_bar_amber",
+   "file": "eor_shinjuku_bar_amber.webp",
+   "chapter": "亚种特异点I·恶性隔绝魔境·新宿篇",
+   "group": "FGO·1.5部",
+   "variant_type": "miracle_if",
+   "title_zh": "古典酒吧的琥珀调酒与怀表",
+   "motif_zh": "隐秘古典木质酒吧吧台上，一盏琥珀色鸡尾酒旁放着银怀表与一朵白山茶花，窗外透进清晨微光",
+   "match_rule": {
+    "chapter": "亚种特异点I·恶性隔绝魔境·新宿篇",
+    "feats": [
+     "enemy_spared",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "莫里亚蒂",
+     "酒吧",
+     "教授",
+     "黑贞",
+     "萨卢特"
+    ]
+   }
+  },
+  {
+   "key": "eor_agartha",
+   "file": "eor_agartha.webp",
+   "chapter": "亚种特异点II·传承地底世界·雅戈泰篇",
+   "group": "FGO·1.5部",
+   "variant_type": "main",
+   "title_zh": "射入地底天顶的第一束真阳",
+   "motif_zh": "壮丽地下中空世界水晶穹顶裂开一线天光，真实阳光穿过瀑布水雾照亮消散的幻影古都",
+   "match_rule": {
+    "chapter": "亚种特异点II·传承地底世界·雅戈泰篇",
+    "default": true
+   }
+  },
+  {
+   "key": "eor_agartha_peach_sail",
+   "file": "eor_agartha_peach_sail.webp",
+   "chapter": "亚种特异点II·传承地底世界·雅戈泰篇",
+   "group": "FGO·1.5部",
+   "variant_type": "miracle_if",
+   "title_zh": "驶出地下河的桃花木舟",
+   "motif_zh": "地下河出口豁然开朗连接着洒满阳光的蔚蓝外海，一叶系着粉白桃花枝的小木船静泊岸边",
+   "match_rule": {
+    "chapter": "亚种特异点II·传承地底世界·雅戈泰篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "山鲁佐德",
+     "阿福",
+     "迪昂",
+     "地表"
+    ]
+   }
+  },
+  {
+   "key": "eor_shimousa",
+   "file": "eor_shimousa.webp",
+   "chapter": "亚种特异点III·尸山血河舞台·下总国篇",
+   "group": "FGO·1.5部",
+   "variant_type": "main",
+   "title_zh": "秋暮芒原与澄澈一刀",
+   "motif_zh": "江户时代下总国深秋芒草荒原，残烟散尽的清澈暮空悬着明月，一把澄澈日本刀静插红叶大地",
+   "match_rule": {
+    "chapter": "亚种特异点III·尸山血河舞台·下总国篇",
+    "default": true
+   }
+  },
+  {
+   "key": "eor_shimousa_infinite_void",
+   "file": "eor_shimousa_infinite_void.webp",
+   "chapter": "亚种特异点III·尸山血河舞台·下总国篇",
+   "group": "FGO·1.5部",
+   "variant_type": "miracle_if",
+   "title_zh": "无空晴日的红叶茶席",
+   "motif_zh": "重归安宁的江户乡间茅草茶亭，木案上摆着热腾腾的竹篓乌冬与红纸风车，晴朗蓝天下枫叶轻舞",
+   "match_rule": {
+    "chapter": "亚种特异点III·尸山血河舞台·下总国篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "武藏",
+     "村正",
+     "小太郎",
+     "乌冬",
+     "平安"
+    ]
+   }
+  },
+  {
+   "key": "eor_salem",
+   "file": "eor_salem.webp",
+   "chapter": "亚种特异点IV·禁忌降临庭园·塞勒姆篇",
+   "group": "FGO·1.5部",
+   "variant_type": "main",
+   "title_zh": "浓雾尽散的新英格兰海港",
+   "motif_zh": "1692年塞勒姆海边木造小镇浓雾尽散，温柔晨光洒满静谧木栈桥与长椅上的金麦穗和白花",
+   "match_rule": {
+    "chapter": "亚种特异点IV·禁忌降临庭园·塞勒姆篇",
+    "default": true
+   }
+  },
+  {
+   "key": "eor_salem_stage_curtain",
+   "file": "eor_salem_stage_curtain.webp",
+   "chapter": "亚种特异点IV·禁忌降临庭园·塞勒姆篇",
+   "group": "FGO·1.5部",
+   "variant_type": "miracle_if",
+   "title_zh": "旅团剧场的温暖谢幕（少女的远航）",
+   "motif_zh": "红丝绒帷幕微开的木造小剧场舞台，一束温暖金色追光照在系着蓝丝带的小玩偶熊、银钥匙与故事书上",
+   "match_rule": {
+    "chapter": "亚种特异点IV·禁忌降临庭园·塞勒姆篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "阿比盖尔",
+     "拉维妮娅",
+     "剧团",
+     "钥匙",
+     "救赎"
+    ]
+   }
+  },
+  {
+   "key": "eor_seraph",
+   "file": "eor_seraph.webp",
+   "chapter": "亚种特异点EX·深海电脑乐土·SE.RA.PH篇",
+   "group": "FGO·1.5部",
+   "variant_type": "main",
+   "title_zh": "浮出海面的数位樱吹雪",
+   "motif_zh": "马里亚纳海沟上浮后的璀璨黎明海面，数位光带与樱色光子升空消融，纯白丝带随碧波轻漾",
+   "match_rule": {
+    "chapter": "亚种特异点EX·深海电脑乐土·SE.RA.PH篇",
+    "default": true
+   }
+  },
+  {
+   "key": "eor_seraph_swan_lake",
+   "file": "eor_seraph_swan_lake.webp",
+   "chapter": "亚种特异点EX·深海电脑乐土·SE.RA.PH篇",
+   "group": "FGO·1.5部",
+   "variant_type": "miracle_if",
+   "title_zh": "天鹅湖八音盒与黄昏教堂（奇迹再会）",
+   "motif_zh": "夕阳洒满海风的小教堂玻璃露台，敞开的芭蕾天鹅水晶八音盒旁盛开着粉白樱花枝，温柔至极",
+   "match_rule": {
+    "chapter": "亚种特异点EX·深海电脑乐土·SE.RA.PH篇",
+    "feats": [
+     "canon_death_averted",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "莉莉丝",
+     "Meltryllis",
+     "BB",
+     "天鹅",
+     "再会",
+     "留存"
+    ]
+   }
+  },
+  {
+   "key": "lb0_prologue",
+   "file": "lb0_prologue.webp",
+   "chapter": "序章·降落南极·迦勒底之冬篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "驶向白纸之海的潜航车辙",
+   "motif_zh": "冰封南极雪原上延伸向无垠白海的装甲潜航车车辙，暴风雪渐歇的极夜苍穹亮起翡翠极光",
+   "match_rule": {
+    "chapter": "序章·降落南极·迦勒底之冬篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb0_chaldea_snowdrop",
+   "file": "lb0_chaldea_snowdrop.webp",
+   "chapter": "序章·降落南极·迦勒底之冬篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "破冰而出的极地雪滴花",
+   "motif_zh": "风雪停歇后的白色冰原岩石缝隙中，一朵洁白晶莹的雪滴花迎着极地第一缕金粉朝阳顽强盛放",
+   "match_rule": {
+    "chapter": "序章·降落南极·迦勒底之冬篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "达芬奇",
+     "虚数潜航",
+     "希望",
+     "全员撤离"
+    ]
+   }
+  },
+  {
+   "key": "lb1_anastasia",
+   "file": "lb1_anastasia.webp",
+   "chapter": "Lostbelt No.1·永久冻土帝国·阿纳斯塔西娅篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "没有风雪的第一片蔚蓝天空",
+   "motif_zh": "俄罗斯万年风雪停歇后的第一片澄澈蓝天与金色晨光，纯白雪原上静卧望向苍穹的足迹",
+   "match_rule": {
+    "chapter": "Lostbelt No.1·永久冻土帝国·阿纳斯塔西娅篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb1_winter_palace_sketch",
+   "file": "lb1_winter_palace_sketch.webp",
+   "chapter": "Lostbelt No.1·永久冻土帝国·阿纳斯塔西娅篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "暖炉旁的玩偶与速写本",
+   "motif_zh": "古典俄式木屋温暖壁炉旁，扶手椅上静靠着小小的黑色精灵玩偶、木吉他与画着晴空的相册",
+   "match_rule": {
+    "chapter": "Lostbelt No.1·永久冻土帝国·阿纳斯塔西娅篇",
+    "feats": [
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "阿纳斯塔西娅",
+     "皇女",
+     "卡多克",
+     "帕奇斯",
+     "比利"
+    ]
+   }
+  },
+  {
+   "key": "lb2_gotterdammerung",
+   "file": "lb2_gotterdammerung.webp",
+   "chapter": "Lostbelt No.2·无间冰焰世纪·诸神黄昏篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "春日融雪与格尔达的野花谷",
+   "motif_zh": "北欧冰川与余烬山谷迎来温暖春风，融雪草坡上盛开着随风轻摇的粉白野花海",
+   "match_rule": {
+    "chapter": "Lostbelt No.2·无间冰焰世纪·诸神黄昏篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb2_aurora_garland",
+   "file": "lb2_aurora_garland.webp",
+   "chapter": "Lostbelt No.2·无间冰焰世纪·诸神黄昏篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "极光冰湖的卢恩花环",
+   "motif_zh": "静谧北欧镜面冰湖映照着漫天绚丽极光，湖岸白石上并排放着紫色卢恩水晶与新鲜编织的小花环",
+   "match_rule": {
+    "chapter": "Lostbelt No.2·无间冰焰世纪·诸神黄昏篇",
+    "feats": [
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "斯卡蒂",
+     "奥菲莉娅",
+     "格尔达",
+     "齐格鲁德",
+     "布伦希尔德"
+    ]
+   }
+  },
+  {
+   "key": "lb3_sin",
+   "file": "lb3_sin.webp",
+   "chapter": "Lostbelt No.3·人智统合真国·SIN篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "咸阳春晓与桃花竹简",
+   "motif_zh": "咸阳玉阶与远方连绵青山，天际巨型机关轨道化作金雨消散，春风拂过盛放的桃花枝与竹简",
+   "match_rule": {
+    "chapter": "Lostbelt No.3·人智统合真国·SIN篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb3_moonlit_poppy",
+   "file": "lb3_moonlit_poppy.webp",
+   "chapter": "Lostbelt No.3·人智统合真国·SIN篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "月下扶桑与盛放的虞美人",
+   "motif_zh": "清朗月夜下的江南溪畔古亭，漫山鲜红与粉白的虞美人花随夜风摇曳，石桌上并置双杯清酒与玉佩",
+   "match_rule": {
+    "chapter": "Lostbelt No.3·人智统合真国·SIN篇",
+    "feats": [
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "虞美人",
+     "芥雏子",
+     "项羽",
+     "始皇帝",
+     "重逢"
+    ]
+   }
+  },
+  {
+   "key": "lb3_5_ooku",
+   "file": "lb3_5_ooku.webp",
+   "chapter": "德川回天迷宫·大奥篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "迷宫尽头敞开的黎明障子门",
+   "motif_zh": "华美朱漆回廊尽头的障子门敞开，幽暗迷宫消散，门外是洒满清澈晨光与落樱的静谧庭院",
+   "match_rule": {
+    "chapter": "德川回天迷宫·大奥篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb3_5_lotus_lantern",
+   "file": "lb3_5_lotus_lantern.webp",
+   "chapter": "德川回天迷宫·大奥篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "夜樱池畔的莲花灯火",
+   "motif_zh": "春夜宁静的日式庭院池塘，水面上漂浮着点点温暖的粉白莲花河灯，倒映着满天繁星与垂枝樱",
+   "match_rule": {
+    "chapter": "德川回天迷宫·大奥篇",
+    "feats": [
+     "enemy_spared",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "迦摩",
+     "春日局",
+     "救赎",
+     "和解"
+    ]
+   }
+  },
+  {
+   "key": "lb4_yugakshetra",
+   "file": "lb4_yugakshetra.webp",
+   "chapter": "Lostbelt No.4·创世灭亡轮回·由伽·刹多罗篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "轮回止息的金色睡莲池",
+   "motif_zh": "印度神代古老石雕水池畔，天际轮回巨轮归于静谧晨霞，清澈水面上盛放着纯白与金色睡莲",
+   "match_rule": {
+    "chapter": "Lostbelt No.4·创世灭亡轮回·由伽·刹多罗篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb4_banyan_bicycle",
+   "file": "lb4_banyan_bicycle.webp",
+   "chapter": "Lostbelt No.4·创世灭亡轮回·由伽·刹多罗篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "明日晴空下的榕树乡道",
+   "motif_zh": "翠绿繁茂的古老榕树荫与开满黄色小花的乡间红土路，真正迎来的崭新明日晴空万里无云",
+   "match_rule": {
+    "chapter": "Lostbelt No.4·创世灭亡轮回·由伽·刹多罗篇",
+    "feats": [
+     "canon_death_averted",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "阿周那",
+     "迦尔纳",
+     "阿莎",
+     "佩佩",
+     "明天"
+    ]
+   }
+  },
+  {
+   "key": "lb4_5_nautilus",
+   "file": "lb4_5_nautilus.webp",
+   "chapter": "虚数大海战·上浮吧鹦鹉螺号篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "冲破虚数之海的金色上浮",
+   "motif_zh": "冲破虹色虚数深海浮出水面的鹦鹉螺号甲板视角，磷光泡沫化作漫天金霞与真实碧海",
+   "match_rule": {
+    "chapter": "虚数大海战·上浮吧鹦鹉螺号篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb4_5_starry_periscope",
+   "file": "lb4_5_starry_periscope.webp",
+   "chapter": "虚数大海战·上浮吧鹦鹉螺号篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "星夜甲板的向日葵画板",
+   "motif_zh": "风平浪静的星空海面上，潜艇舰桥栏杆边摆着一幅绘满璀璨星月与金黄向日葵的画架与调色盘",
+   "match_rule": {
+    "chapter": "虚数大海战·上浮吧鹦鹉螺号篇",
+    "feats": [
+     "nobody_lost",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "梵高",
+     "尼莫",
+     "向日葵",
+     "星月夜",
+     "绘画"
+    ]
+   }
+  },
+  {
+   "key": "lb5_1_atlantis",
+   "file": "lb5_1_atlantis.webp",
+   "chapter": "Lostbelt No.5.1·神代巨神海洋·亚特兰蒂斯篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "贯穿绝海神空的星光一箭",
+   "motif_zh": "爱琴海洁白古希腊神殿断柱与群岛海面，破晓夜空中一道贯穿苍穹的璀璨星光箭迹久久未散",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.1·神代巨神海洋·亚特兰蒂斯篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb5_1_argo_helm",
+   "file": "lb5_1_argo_helm.webp",
+   "chapter": "Lostbelt No.5.1·神代巨神海洋·亚特兰蒂斯篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "新阿尔戈号的荣光船舵",
+   "motif_zh": "洒满爱琴海金色朝阳的古老木船舰桥，雕花木舵轮上挂着翠绿橄榄桂冠，白帆迎向蔚蓝新航路",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.1·神代巨神海洋·亚特兰蒂斯篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "伊阿宋",
+     "阿尔戈",
+     "夏洛特",
+     "曼迪卡尔多",
+     "俄里翁",
+     "全员"
+    ]
+   }
+  },
+  {
+   "key": "lb5_2_olympus",
+   "file": "lb5_2_olympus.webp",
+   "chapter": "Lostbelt No.5.2·星间都市山脉·奥林匹斯篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "云海星尘与双子晨星",
+   "motif_zh": "高空云海之上的纯白与黄金星间神殿露台，机械神座散作温柔星尘，破晓晴空隐现璀璨银河",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.2·星间都市山脉·奥林匹斯篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb5_2_stargazer_notes",
+   "file": "lb5_2_stargazer_notes.webp",
+   "chapter": "Lostbelt No.5.2·星间都市山脉·奥林匹斯篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "仰望真星空的七只茶杯（观星者的救赎）",
+   "motif_zh": "开满白花的奥林匹斯露台圆桌上摆着温暖果篮、天体星图笔记与七只白瓷茶杯，头顶是澄澈美丽的真实星空",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.2·星间都市山脉·奥林匹斯篇",
+    "feats": [
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "基尔什塔利亚",
+     "沃戴姆",
+     "队长",
+     "双子座",
+     "A组",
+     "救下"
+    ]
+   }
+  },
+  {
+   "key": "lb5_2_zero_horizon",
+   "file": "lb5_2_zero_horizon.webp",
+   "chapter": "Lostbelt No.5.2·星间都市山脉·奥林匹斯篇",
+   "group": "FGO·第二部",
+   "variant_type": "route",
+   "title_zh": "斩开虚空的漫天樱吹雪",
+   "motif_zh": "撕裂暗黑虚空的苍蓝与赤红双色剑光化作漫天绚烂樱花瓣，消散在万里晴空的第一缕朝阳之中",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.2·星间都市山脉·奥林匹斯篇",
+    "keywords": [
+     "武藏",
+     "宫本武藏",
+     "零",
+     "虚空",
+     "卡俄斯"
+    ]
+   }
+  },
+  {
+   "key": "lb5_5_heiankyo",
+   "file": "lb5_5_heiankyo.webp",
+   "chapter": "Lostbelt No.5.5·地狱界曼荼罗·平安京篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "红雾散尽的朱雀秋晴",
+   "motif_zh": "平安京朱雀大道与朱红鸟居水桥，百鬼红雾散尽迎来清冽晨光，金黄银杏与红叶飘落水面",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.5·地狱界曼荼罗·平安京篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb5_5_plum_moon_pavilion",
+   "file": "lb5_5_plum_moon_pavilion.webp",
+   "chapter": "Lostbelt No.5.5·地狱界曼荼罗·平安京篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "平安月夜的红白梅与桧扇",
+   "motif_zh": "雅致的平安时代贵族寝殿竹帘外，皎洁明月照亮盛开的红白梅花枝，漆盘上静置着彩绘桧扇与和歌笺",
+   "match_rule": {
+    "chapter": "Lostbelt No.5.5·地狱界曼荼罗·平安京篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "纲",
+     "金时",
+     "赖光",
+     "道满",
+     "伊吹",
+     "雅集"
+    ]
+   }
+  },
+  {
+   "key": "lb6_avalon",
+   "file": "lb6_avalon.webp",
+   "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "星之内海与旅人的巡礼杖",
+   "motif_zh": "灾厄散尽后的星之内海花岸与远方纯白钟塔幻影，草坡上静靠着一柄旅人巡礼手杖与星之微光",
+   "match_rule": {
+    "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb6_water_mirror_throne",
+   "file": "lb6_water_mirror_throne.webp",
+   "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "水镜王座的融雪与红茶（冬之女王救赎）",
+   "motif_zh": "卡美洛纯白王座厅化作澄澈平静的水镜花园，白石椅上完好留着银蓝冬之王冠，旁侧小几冒着热红茶香",
+   "match_rule": {
+    "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+    "feats": [
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "摩根",
+     "芭万·希",
+     "巴格斯特",
+     "美露莘",
+     "妖精骑士",
+     "女王"
+    ]
+   }
+  },
+  {
+   "key": "lb6_gloucester_summer",
+   "file": "lb6_gloucester_summer.webp",
+   "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "妖精之森的夏日花冠与野餐",
+   "motif_zh": "洒满斑驳金阳的不列颠翠绿森林草地，野餐格纹布上摆着三顶手编小白花冠、烤司康与蓝莓果酱",
+   "match_rule": {
+    "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+    "feats": [
+     "nobody_lost"
+    ],
+    "keywords": [
+     "阿尔托莉雅·Caster",
+     "C呆",
+     "奥伯龙",
+     "格洛斯特",
+     "夏日",
+     "日常"
+    ]
+   }
+  },
+  {
+   "key": "lb6_star_forged_blade",
+   "file": "lb6_star_forged_blade.webp",
+   "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+   "group": "FGO·第二部",
+   "variant_type": "route",
+   "title_zh": "破晓荒原的原初星光圣剑",
+   "motif_zh": "奈落黑雾彻底散尽的不列颠黎明高地，一柄铭刻星辰光辉的黄金圣剑直指破晓云霄，万里澄明",
+   "match_rule": {
+    "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+    "keywords": [
+     "圣剑铸造",
+     "科尔努诺斯",
+     "奥伯龙",
+     "灾厄讨伐",
+     "星之圣剑"
+    ]
+   }
+  },
+  {
+   "key": "lb6_5_traum",
+   "file": "lb6_5_traum.webp",
+   "chapter": "Lostbelt No.6.5·死想显现界域·特劳姆篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "大瀑布彩虹与高原残剑",
+   "motif_zh": "壮阔大峡谷与轰鸣瀑布迎来云开日出，薄雾水花上架起柔和彩虹，高原残剑静沐晨风",
+   "match_rule": {
+    "chapter": "Lostbelt No.6.5·死想显现界域·特劳姆篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb6_5_detective_pipe",
+   "file": "lb6_5_detective_pipe.webp",
+   "chapter": "Lostbelt No.6.5·死想显现界域·特劳姆篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "悬崖晨雾中的放大镜与怀表（未完的推理）",
+   "motif_zh": "大瀑布对岸被朝阳照亮的平坦岩石上，静静放着一柄黄铜放大镜、古典烟斗与一朵带露白玫瑰",
+   "match_rule": {
+    "chapter": "Lostbelt No.6.5·死想显现界域·特劳姆篇",
+    "feats": [
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "福尔摩斯",
+     "夏洛克",
+     "查理曼",
+     "堂吉诃德",
+     "卡多克"
+    ]
+   }
+  },
+  {
+   "key": "lb7_mictlan",
+   "file": "lb7_mictlan.webp",
+   "chapter": "Lostbelt No.7·黄金树海纪行·太阳纪·米克特兰篇",
+   "group": "FGO·第二部",
+   "variant_type": "main",
+   "title_zh": "黄金树海与玛雅神庙的新阳",
+   "motif_zh": "黄金树海与古老玛雅石阶金字塔沐浴在温柔新阳下，繁茂雨林与金色玉米田上掠过翠绿羽光",
+   "match_rule": {
+    "chapter": "Lostbelt No.7·黄金树海纪行·太阳纪·米克特兰篇",
+    "default": true
+   }
+  },
+  {
+   "key": "lb7_marigold_bridge",
+   "file": "lb7_marigold_bridge.webp",
+   "chapter": "Lostbelt No.7·黄金树海纪行·太阳纪·米克特兰篇",
+   "group": "FGO·第二部",
+   "variant_type": "miracle_if",
+   "title_zh": "星河之下的万寿菊花桥",
+   "motif_zh": "倒映璀璨银河的静谧湖面上，一座铺满绚烂金橙色万寿菊花瓣的古老石桥通向温暖晨光",
+   "match_rule": {
+    "chapter": "Lostbelt No.7·黄金树海纪行·太阳纪·米克特兰篇",
+    "feats": [
+     "canon_death_averted",
+     "nobody_lost"
+    ],
+    "keywords": [
+     "尼托克丽丝",
+     "卡玛佐茨",
+     "特斯卡特利波卡",
+     "戴比特",
+     "U-奥尔加玛丽",
+     "冥界"
+    ]
+   }
+  },
+  {
+   "key": "lb7_new_sun_sky",
+   "file": "lb7_new_sun_sky.webp",
+   "chapter": "Lostbelt No.7·黄金树海纪行·太阳纪·米克特兰篇",
+   "group": "FGO·第二部",
+   "variant_type": "route",
+   "title_zh": "澄澈蔚蓝的真正太阳纪",
+   "motif_zh": "晶化尘埃彻底散尽后的南美壮阔高原与纯白流云，一轮真正温暖纯净的太阳高悬蔚蓝苍穹",
+   "match_rule": {
+    "chapter": "Lostbelt No.7·黄金树海纪行·太阳纪·米克特兰篇",
+    "keywords": [
+     "库库尔坎",
+     "ORT",
+     "太阳",
+     "大总统"
+    ]
+   }
+  },
+  {
+   "key": "oc1_papermoon",
+   "file": "oc1_papermoon.webp",
+   "chapter": "奏章Ⅰ·虚数罗针内界·平面之月篇",
+   "group": "FGO·奏章",
+   "variant_type": "main",
+   "title_zh": "虚数罗盘与群飞白纸鹤",
+   "motif_zh": "黄铜虚数罗盘星图静置桌面，周围折纸几何幻城化作群飞的纯白纸鹤迎向淡紫与金色晨曦",
+   "match_rule": {
+    "chapter": "奏章Ⅰ·虚数罗针内界·平面之月篇",
+    "default": true
+   }
+  },
+  {
+   "key": "oc1_lotus_sandbox",
+   "file": "oc1_lotus_sandbox.webp",
+   "chapter": "奏章Ⅰ·虚数罗针内界·平面之月篇",
+   "group": "FGO·奏章",
+   "variant_type": "miracle_if",
+   "title_zh": "阳光温室里的紫罗兰与相册",
+   "motif_zh": "洒满晨光的玻璃花房木桌上，修复完好的小巧黄铜罗盘旁摆着紫罗兰花束与翻开的彩色纪念画册",
+   "match_rule": {
+    "chapter": "奏章Ⅰ·虚数罗针内界·平面之月篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "紫苑",
+     "迦摩",
+     "难敌",
+     "塞蕾洁拉",
+     "阿尤丝"
+    ]
+   }
+  },
+  {
+   "key": "oc2_id",
+   "file": "oc2_id.webp",
+   "chapter": "奏章Ⅱ·不可逆废弃孔·伊底篇",
+   "group": "FGO·奏章",
+   "variant_type": "main",
+   "title_zh": "放学后教室的琥珀残阳",
+   "motif_zh": "放学后的东京现代教室与窗外晚霞天际线，白色窗帘在风中轻扬，琥珀夕照中残存星点金尘消散",
+   "match_rule": {
+    "chapter": "奏章Ⅱ·不可逆废弃孔·伊底篇",
+    "default": true
+   }
+  },
+  {
+   "key": "oc2_open_front_door",
+   "file": "oc2_open_front_door.webp",
+   "chapter": "奏章Ⅱ·不可逆废弃孔·伊底篇",
+   "group": "FGO·奏章",
+   "variant_type": "miracle_if",
+   "title_zh": "推开玄关的晴朗早晨（迈步向前）",
+   "motif_zh": "现代日式住宅敞开的玄关大门，门外不再是黄昏牢笼，而是万里无云的蔚蓝清晨与飘舞樱瓣的通学路",
+   "match_rule": {
+    "chapter": "奏章Ⅱ·不可逆废弃孔·伊底篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "岩窟王",
+     "伯爵",
+     "黑贞",
+     "告别",
+     "早晨",
+     "救赎"
+    ]
+   }
+  },
+  {
+   "key": "oc3_archetype",
+   "file": "oc3_archetype.webp",
+   "chapter": "奏章Ⅲ·新灵长后继战·原型肇始篇",
+   "group": "FGO·奏章",
+   "variant_type": "main",
+   "title_zh": "月海白花与高悬的蔚蓝地球",
+   "motif_zh": "寂静月面未来都市玻璃穹顶遗址上开满洁白月花，深邃宇宙星海中高悬着蔚蓝美丽的地球",
+   "match_rule": {
+    "chapter": "奏章Ⅲ·新灵长后继战·原型肇始篇",
+    "default": true
+   }
+  },
+  {
+   "key": "oc3_mooncell_rooftop",
+   "file": "oc3_mooncell_rooftop.webp",
+   "chapter": "奏章Ⅲ·新灵长后继战·原型肇始篇",
+   "group": "FGO·奏章",
+   "variant_type": "miracle_if",
+   "title_zh": "灵子星海中的旧校舍樱花天台",
+   "motif_zh": "漂浮在璀璨蔚蓝灵子大海中央的学园天台，一株巨大樱花树灿烂盛放，花瓣飞向星辰与地球",
+   "match_rule": {
+    "chapter": "奏章Ⅲ·新灵长后继战·原型肇始篇",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ],
+    "keywords": [
+     "BB",
+     "岸波白野",
+     "爱尔奎特",
+     "埃列什基伽勒",
+     "月之珊瑚"
+    ]
+   }
+  },
+  {
+   "key": "grail_overflow_empty",
+   "file": "grail_overflow_empty.webp",
+   "chapter": "圣杯局",
+   "group": "圣杯局·器之五终",
+   "variant_type": "grail_vessel",
+   "title_zh": "器结局·满溢而空",
+   "motif_zh": "地下大圣坛中央的黄金圣杯倾泻出纯净浩瀚的金色魔力光流，随后杯身化作透明星尘消散于晨光",
+   "match_rule": {
+    "grailEnd": "满溢而空"
+   }
+  },
+  {
+   "key": "grail_aperture",
+   "file": "grail_aperture.webp",
+   "chapter": "圣杯局",
+   "group": "圣杯局·器之五终",
+   "variant_type": "grail_vessel",
+   "title_zh": "器结局·开孔（通往根源之径）",
+   "motif_zh": "大圣杯上方夜空云层静静洞开一道庄严神秘的银白光之圆环（根源之孔），万籁俱寂如宇宙初生",
+   "match_rule": {
+    "grailEnd": "开孔"
+   }
+  },
+  {
+   "key": "grail_sealed",
+   "file": "grail_sealed.webp",
+   "chapter": "圣杯局",
+   "group": "圣杯局·器之五终",
+   "variant_type": "grail_vessel",
+   "title_zh": "器结局·封存",
+   "motif_zh": "幽深石室祭坛上，黄金圣杯被洁白圣骸布与蔚蓝魔术锁链层层安稳封缄，尘埃落定归于沉睡",
+   "match_rule": {
+    "grailEnd": "封存"
+   }
+  },
+  {
+   "key": "grail_mud_spill",
+   "file": "grail_mud_spill.webp",
+   "chapter": "圣杯局",
+   "group": "圣杯局·器之五终",
+   "variant_type": "grail_vessel",
+   "title_zh": "器结局·泥溢",
+   "motif_zh": "倾倒在破碎石阶上的黄金圣杯涌出暗红黑泥漫过荒原，灰暗天际悬着一轮诡谲暗红残月",
+   "match_rule": {
+    "grailEnd": "泥溢"
+   }
+  },
+  {
+   "key": "grail_unclaimed",
+   "file": "grail_unclaimed.webp",
+   "chapter": "圣杯局",
+   "group": "圣杯局·器之五终",
+   "variant_type": "grail_vessel",
+   "title_zh": "器结局·无人握杯",
+   "motif_zh": "一切争斗平息后的破晓空旷神殿，完好无损的黄金圣杯孤零零立于中央水台，唯有晨风与飞鸟掠过",
+   "match_rule": {
+    "grailEnd": "无人握杯"
+   }
+  },
+  {
+   "key": "mode_blackgrail",
+   "file": "mode_blackgrail.webp",
+   "chapter": "此世全部之恶·浸染生存线",
+   "group": "特殊世界线与编纂",
+   "variant_type": "mode",
+   "title_zh": "浸染终焉·黑泥石缝的白花",
+   "motif_zh": "地下大圣杯祭坛溶洞内凝固剥落的黑泥残迹，裂开的穹顶投下一束救赎晨光照亮石缝白花",
+   "match_rule": {
+    "modeId": "blackgrail_survival",
+    "default": true
+   }
+  },
+  {
+   "key": "mode_hollow_loop",
+   "file": "mode_hollow_loop.webp",
+   "chapter": "四日虚妄回廊",
+   "group": "特殊世界线与编纂",
+   "variant_type": "mode",
+   "title_zh": "第五日的早晨（破除回廊）",
+   "motif_zh": "连接冬木两岸的朱红钢铁大桥迎来第五日真实的灿烂日出，半空镜面幻境碎片折射虹光悄然消融",
+   "match_rule": {
+    "modeId": "hollow_loop",
+    "default": true
+   }
+  },
+  {
+   "key": "custom_singularity",
+   "file": "custom_singularity.webp",
+   "chapter": "特异点编纂",
+   "group": "特殊世界线与编纂",
+   "variant_type": "mode",
+   "title_zh": "编纂收束·星海观测台",
+   "motif_zh": "星海之畔的观测者石砌露台，金色浑天仪缓缓停驻，羽毛笔与发光羊皮卷旁万千世界线收束为晨星",
+   "match_rule": {
+    "chapterPrefix": "特异点：",
+    "default": true
+   }
+  },
+  {
+   "key": "custom_singularity_miracle",
+   "file": "custom_singularity_miracle.webp",
+   "chapter": "特异点编纂",
+   "group": "特殊世界线与编纂",
+   "variant_type": "miracle_if",
+   "title_zh": "编纂奇迹·化蝶的新世界",
+   "motif_zh": "观测台上的自撰书页化作漫天璀璨金色光蝶，飞向云开雾散的蔚蓝大地与彩虹",
+   "match_rule": {
+    "chapterPrefix": "特异点：",
+    "feats": [
+     "nobody_lost",
+     "canon_death_averted"
+    ]
+   }
+  },
+  {
+   "key": "badend_black_mud",
+   "file": "badend_black_mud.webp",
+   "chapter": "通用·BAD_END",
+   "group": "BAD END·死因细分",
+   "variant_type": "bad_end",
+   "title_zh": "BAD END·此世之恶吞噬",
+   "motif_zh": "翻涌的漆黑与暗红泥潮淹没破碎的召唤阵，最后一丝令咒红光在深渊液面缓缓沉没熄灭",
+   "match_rule": {
+    "type": "BAD_END",
+    "causeCategory": "black_mud"
+   }
+  },
+  {
+   "key": "badend_battle_defeat",
+   "file": "badend_battle_defeat.webp",
+   "chapter": "通用·BAD_END",
+   "group": "BAD END·死因细分",
+   "variant_type": "bad_end",
+   "title_zh": "BAD END·折剑雨夜（战败）",
+   "motif_zh": "冰冷倾盆大雨中的深夜街巷，折断的剑刃斜插积水地面，金色灵子残光在雨幕中凄凉消散",
+   "match_rule": {
+    "type": "BAD_END",
+    "causeCategory": "battle_defeat"
+   }
+  },
+  {
+   "key": "badend_ritual_failure",
+   "file": "badend_ritual_failure.webp",
+   "chapter": "通用·BAD_END",
+   "group": "BAD END·死因细分",
+   "variant_type": "bad_end",
+   "title_zh": "BAD END·术式崩坏",
+   "motif_zh": "地下魔术工房的宝石与烧瓶尽数碎裂，失控的苍紫魔力裂隙在焦黑石墙间嘶鸣熄灭",
+   "match_rule": {
+    "type": "BAD_END",
+    "causeCategory": "ritual_failure"
+   }
+  },
+  {
+   "key": "badend_sacrifice",
+   "file": "badend_sacrifice.webp",
+   "chapter": "通用·BAD_END",
+   "group": "BAD END·死因细分",
+   "variant_type": "bad_end",
+   "title_zh": "BAD END·以身作薪的黎明（自我牺牲）",
+   "motif_zh": "漫天如白雪般升腾消散的温柔光粒中，焦土上只留下一枚裂开的护身吊坠，而远方天际已迎来被守住的朝阳",
+   "match_rule": {
+    "type": "BAD_END",
+    "causeCategory": "sacrifice"
+   }
+  },
+  {
+   "key": "badend_incineration",
+   "file": "badend_incineration.webp",
+   "chapter": "通用·BAD_END",
+   "group": "BAD END·死因细分",
+   "variant_type": "bad_end",
+   "title_zh": "BAD END·人理失落（迦勒底覆灭）",
+   "motif_zh": "警报红光渐熄的迦勒底管制室，巨大的地球投影彻底化作死寂苍白，空荡走廊覆满冰霜",
+   "match_rule": {
+    "type": "BAD_END",
+    "fgoOnly": true,
+    "keywords": [
+     "人理烧却",
+     "白纸化",
+     "迦勒底覆灭",
+     "全灭"
+    ]
+   }
+  },
+  {
+   "key": "epilogue_incarnated",
+   "file": "epilogue_incarnated.webp",
+   "chapter": "通用·分支与后日谈",
+   "group": "通用跨篇章分支",
+   "variant_type": "companion_other",
+   "title_zh": "受肉留存·共度四季的屋檐",
+   "motif_zh": "洒满春日下午暖阳的欧式木屋餐桌，并排两只红茶杯、烤苹果派与窗外盛开繁花的庭院",
+   "match_rule": {
+    "route": "Other",
+    "keywords": [
+     "受肉",
+     "留存",
+     "现界维持",
+     "定居",
+     "同居",
+     "余生"
+    ]
+   }
+  },
+  {
+   "key": "epilogue_journey",
+   "file": "epilogue_journey.webp",
+   "chapter": "通用·分支与后日谈",
+   "group": "通用跨篇章分支",
+   "variant_type": "companion_other",
+   "title_zh": "双人行囊·未完的旅途",
+   "motif_zh": "晨光微熹的山海观景驿站石椅，并肩靠着两份旅行皮包与斗篷，前方道路通向云海与远方城镇",
+   "match_rule": {
+    "route": "Other",
+    "keywords": [
+     "旅行",
+     "远行",
+     "离开",
+     "同行",
+     "旅途",
+     "周游"
+    ]
+   }
+  },
+  {
+   "key": "epilogue_peace",
+   "file": "epilogue_peace.webp",
+   "chapter": "通用·分支与后日谈",
+   "group": "通用跨篇章分支",
+   "variant_type": "miracle_if",
+   "title_zh": "放下的双剑·金麦田的黄昏",
+   "motif_zh": "夕阳染金的无垠麦浪原野上，两柄曾交锋的长剑安静并立地面，剑柄系着随风轻拂的白布条",
+   "match_rule": {
+    "feats": [
+     "enemy_spared"
+    ],
+    "keywords": [
+     "和解",
+     "停战",
+     "放过",
+     "盟约"
+    ]
+   }
+  },
+  {
+   "key": "fz_einzbern_snow",
+   "file": "fz_einzbern_snow.webp",
+   "chapter": "第四次圣杯战争篇",
+   "group": "型月本家与外传",
+   "variant_type": "companion_other",
+   "title_zh": "雪之城的银白摇篮",
+   "motif_zh": "德国冬季森林深处的爱因兹贝伦古堡中庭，瑞雪停歇后阳光照在温室盛开的红白玫瑰与雪人上",
+   "match_rule": {
+    "chapter": "第四次圣杯战争篇",
+    "keywords": [
+     "爱因兹贝伦",
+     "伊莉雅",
+     "古堡",
+     "德国",
+     "归家"
+    ]
+   }
+  },
+  {
+   "key": "fsn_ryudou_moon",
+   "file": "fsn_ryudou_moon.webp",
+   "chapter": "第五次圣杯战争·命运之夜篇",
+   "group": "第五次圣杯战争",
+   "variant_type": "companion_other",
+   "title_zh": "柳洞寺山门的清风明月",
+   "motif_zh": "战火平息后的柳洞寺长石阶与古老山门，清朗满月下夜樱飘落，石阶干净宁静如水",
+   "match_rule": {
+    "chapter": "第五次圣杯战争·命运之夜篇",
+    "feats": [
+     "gate_duel_survived",
+     "enemy_spared"
+    ],
+    "keywords": [
+     "柳洞寺",
+     "小次郎",
+     "美狄亚",
+     "山门"
+    ]
+   }
+  },
+  {
+   "key": "fsn_church_dawn",
+   "file": "fsn_church_dawn.webp",
+   "chapter": "第五次圣杯战争·命运之夜篇",
+   "group": "第五次圣杯战争",
+   "variant_type": "route",
+   "title_zh": "教会山丘的破晓钟声",
+   "motif_zh": "冬木言峰教会哥特礼拜堂外十字架沐浴在金色黎明中，积雪消融的石径两侧绿草初生",
+   "match_rule": {
+    "chapter": "第五次圣杯战争·命运之夜篇",
+    "feats": [
+     "church_survived",
+     "bazett_saved"
+    ],
+    "keywords": [
+     "教会",
+     "卡莲",
+     "巴泽特",
+     "言峰"
+    ]
+   }
+  },
+  {
+   "key": "mahoyo_starlit_bridge",
+   "file": "mahoyo_starlit_bridge.webp",
+   "chapter": "魔法使之夜篇",
+   "group": "型月本家与外传",
+   "variant_type": "companion_other",
+   "title_zh": "三咲市铁桥的冬夜双星",
+   "motif_zh": "冬夜三咲市安静的河川铁桥与温暖街灯，水面清晰倒映着漫天繁星与并排远去的淡淡脚印",
+   "match_rule": {
+    "chapter": "魔法使之夜篇",
+    "keywords": [
+     "草十郎",
+     "青子",
+     "有珠",
+     "三咲",
+     "归途"
+    ]
+   }
+  },
+  {
+   "key": "kara_mirai_fukuin",
+   "file": "kara_mirai_fukuin.webp",
+   "chapter": "空之境界篇",
+   "group": "型月本家与外传",
+   "variant_type": "companion_other",
+   "title_zh": "夏夜祭典的烟火余光（未来福音）",
+   "motif_zh": "观布子市夏夜河川敷远方绽放的绚烂花火倒映水面，石阶旁留着苹果糖与竹团扇，晚风温柔",
+   "match_rule": {
+    "chapter": "空之境界篇",
+    "keywords": [
+     "烟花",
+     "夏夜",
+     "祭典",
+     "未那",
+     "未来"
+    ]
+   }
+  },
+  {
+   "key": "fgo_camelot_avalon_tower",
+   "file": "fgo_camelot_avalon_tower.webp",
+   "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+   "group": "FGO·第一部",
+   "variant_type": "route",
+   "title_zh": "星之塔顶的花风",
+   "motif_zh": "高耸入云的洁白高塔窗台向外敞开，无数粉白花瓣顺着和煦晴风飘向一望无际的蔚蓝云海",
+   "match_rule": {
+    "chapter": "第六特异点·神圣圆桌领域·卡美洛篇",
+    "keywords": [
+     "梅林",
+     "高塔",
+     "圆桌全员",
+     "阿瓦隆"
+    ]
+   }
+  },
+  {
+   "key": "lb1_starlit_campfire",
+   "file": "lb1_starlit_campfire.webp",
+   "chapter": "Lostbelt No.1·永久冻土帝国·阿纳斯塔西娅篇",
+   "group": "FGO·第二部",
+   "variant_type": "route",
+   "title_zh": "雪林夜营的温暖篝火",
+   "motif_zh": "寒冷退去的针叶林雪地营地，温暖篝火上架着热汤铁锅，抬头便是清澈璀璨的北国星空",
+   "match_rule": {
+    "chapter": "Lostbelt No.1·永久冻土帝国·阿纳斯塔西娅篇",
+    "feats": [
+     "nobody_lost"
+    ],
+    "keywords": [
+     "营地",
+     "叛军",
+     "阿塔兰忒",
+     "贝奥武夫"
+    ]
+   }
+  },
+  {
+   "key": "lb6_fairy_train",
+   "file": "lb6_fairy_train.webp",
+   "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+   "group": "FGO·第二部",
+   "variant_type": "companion_other",
+   "title_zh": "索尔兹伯里的春风铁道",
+   "motif_zh": "开满黄水仙与风信子的英伦绿茵原野上，复古绿皮蒸汽列车吐着白烟驶向晴朗海岸与钟声",
+   "match_rule": {
+    "chapter": "Lostbelt No.6·妖精圆桌领域·阿瓦隆·勒·菲篇",
+    "keywords": [
+     "索尔兹伯里",
+     "列车",
+     "迈克",
+     "哈贝特洛特",
+     "新娘"
+    ]
+   }
+  },
+  {
+   "key": "oc3_golden_sea_bloom",
+   "file": "oc3_golden_sea_bloom.webp",
+   "chapter": "奏章Ⅲ·新灵长后继战·原型肇始篇",
+   "group": "FGO·奏章",
+   "variant_type": "route",
+   "title_zh": "新灵长的创世星海",
+   "motif_zh": "月面深处绽放的生命之树光流与漫天金色花雨，照亮通往未来的纯净星辰航道",
+   "match_rule": {
+    "chapter": "奏章Ⅲ·新灵长后继战·原型肇始篇",
+    "keywords": [
+     "新灵长",
+     "兽",
+     "艾蕾",
+     "安基",
+     "航道"
+    ]
+   }
+  }
+ ]
+}
