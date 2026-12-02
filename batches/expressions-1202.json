@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "phase": "incremental approved states only; missing expressions fall back",
+  "phase": "audited expression update; remaining states pending",
   "manifest": {
     "schema": 1,
     "base": "",
@@ -214,7 +214,9 @@
           "angry": "medusa_rider/angry.webp",
           "sad": "medusa_rider/sad.webp",
           "surprised": "medusa_rider/surprised.webp",
-          "frown": "medusa_rider/frown.webp"
+          "frown": "medusa_rider/frown.webp",
+          "puzzled": "medusa_rider/puzzled.webp",
+          "smirk": "medusa_rider/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -246,7 +248,9 @@
           "smug": "medea_caster/smug.webp",
           "smirk": "medea_caster/smirk.webp",
           "thinking": "medea_caster/thinking.webp",
-          "frown": "medea_caster/frown.webp"
+          "frown": "medea_caster/frown.webp",
+          "surprised": "medea_caster/surprised.webp",
+          "shy": "medea_caster/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -279,7 +283,8 @@
           "thinking": "cu_chulainn/thinking.webp",
           "shy": "cu_chulainn/shy.webp",
           "frown": "cu_chulainn/frown.webp",
-          "smug": "cu_chulainn/smug.webp"
+          "smug": "cu_chulainn/smug.webp",
+          "smirk": "cu_chulainn/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -345,7 +350,9 @@
           "smug": "kotomine_kirei/smug.webp",
           "smirk": "kotomine_kirei/smirk.webp",
           "thinking": "kotomine_kirei/thinking.webp",
-          "frown": "kotomine_kirei/frown.webp"
+          "frown": "kotomine_kirei/frown.webp",
+          "shy": "kotomine_kirei/shy.webp",
+          "happy": "kotomine_kirei/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -376,7 +383,8 @@
           "surprised": "matou_sakura_dark_hf/surprised.webp",
           "puzzled": "matou_sakura_dark_hf/puzzled.webp",
           "thinking": "matou_sakura_dark_hf/thinking.webp",
-          "frown": "matou_sakura_dark_hf/frown.webp"
+          "frown": "matou_sakura_dark_hf/frown.webp",
+          "shy": "matou_sakura_dark_hf/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -403,7 +411,8 @@
           "smirk": "aoko_aozaki_mahoyo/smirk.webp",
           "thinking": "aoko_aozaki_mahoyo/thinking.webp",
           "frown": "aoko_aozaki_mahoyo/frown.webp",
-          "shy": "aoko_aozaki_mahoyo/shy.webp"
+          "shy": "aoko_aozaki_mahoyo/shy.webp",
+          "smug": "aoko_aozaki_mahoyo/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -434,7 +443,8 @@
           "surprised": "artoria_pendragon_saber_alter/surprised.webp",
           "smirk": "artoria_pendragon_saber_alter/smirk.webp",
           "thinking": "artoria_pendragon_saber_alter/thinking.webp",
-          "frown": "artoria_pendragon_saber_alter/frown.webp"
+          "frown": "artoria_pendragon_saber_alter/frown.webp",
+          "puzzled": "artoria_pendragon_saber_alter/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -467,7 +477,8 @@
           "smirk": "emiya_shirou/smirk.webp",
           "thinking": "emiya_shirou/thinking.webp",
           "frown": "emiya_shirou/frown.webp",
-          "shy": "emiya_shirou/shy.webp"
+          "shy": "emiya_shirou/shy.webp",
+          "smug": "emiya_shirou/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -628,7 +639,9 @@
           "puzzled": "fgo_284/puzzled.webp",
           "smirk": "fgo_284/smirk.webp",
           "thinking": "fgo_284/thinking.webp",
-          "frown": "fgo_284/frown.webp"
+          "frown": "fgo_284/frown.webp",
+          "smug": "fgo_284/smug.webp",
+          "shy": "fgo_284/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -660,7 +673,9 @@
           "puzzled": "leysritt/puzzled.webp",
           "smug": "leysritt/smug.webp",
           "thinking": "leysritt/thinking.webp",
-          "frown": "leysritt/frown.webp"
+          "frown": "leysritt/frown.webp",
+          "shy": "leysritt/shy.webp",
+          "smirk": "leysritt/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -756,7 +771,8 @@
           "smirk": "luvia/smirk.webp",
           "thinking": "luvia/thinking.webp",
           "frown": "luvia/frown.webp",
-          "shy": "luvia/shy.webp"
+          "shy": "luvia/shy.webp",
+          "smug": "luvia/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -789,7 +805,8 @@
           "smirk": "shiki_tohno/smirk.webp",
           "thinking": "shiki_tohno/thinking.webp",
           "shy": "shiki_tohno/shy.webp",
-          "frown": "shiki_tohno/frown.webp"
+          "frown": "shiki_tohno/frown.webp",
+          "smug": "shiki_tohno/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -924,7 +941,8 @@
           "smirk": "matou_zouken/smirk.webp",
           "thinking": "matou_zouken/thinking.webp",
           "shy": "matou_zouken/shy.webp",
-          "frown": "matou_zouken/frown.webp"
+          "frown": "matou_zouken/frown.webp",
+          "smug": "matou_zouken/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -957,7 +975,8 @@
           "smug": "ciel/smug.webp",
           "thinking": "ciel/thinking.webp",
           "frown": "ciel/frown.webp",
-          "shy": "ciel/shy.webp"
+          "shy": "ciel/shy.webp",
+          "smirk": "ciel/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -990,7 +1009,8 @@
           "smug": "sasaki_kojirou/smug.webp",
           "smirk": "sasaki_kojirou/smirk.webp",
           "frown": "sasaki_kojirou/frown.webp",
-          "shy": "sasaki_kojirou/shy.webp"
+          "shy": "sasaki_kojirou/shy.webp",
+          "thinking": "sasaki_kojirou/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1023,7 +1043,8 @@
           "thinking": "kuzuki_souichirou/thinking.webp",
           "frown": "kuzuki_souichirou/frown.webp",
           "puzzled": "kuzuki_souichirou/puzzled.webp",
-          "smirk": "kuzuki_souichirou/smirk.webp"
+          "smirk": "kuzuki_souichirou/smirk.webp",
+          "shy": "kuzuki_souichirou/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1056,7 +1077,8 @@
           "smug": "alice_kuonji_mahoyo/smug.webp",
           "thinking": "alice_kuonji_mahoyo/thinking.webp",
           "frown": "alice_kuonji_mahoyo/frown.webp",
-          "shy": "alice_kuonji_mahoyo/shy.webp"
+          "shy": "alice_kuonji_mahoyo/shy.webp",
+          "smirk": "alice_kuonji_mahoyo/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1088,7 +1110,9 @@
           "puzzled": "ryuudou_issei/puzzled.webp",
           "smirk": "ryuudou_issei/smirk.webp",
           "thinking": "ryuudou_issei/thinking.webp",
-          "frown": "ryuudou_issei/frown.webp"
+          "frown": "ryuudou_issei/frown.webp",
+          "smug": "ryuudou_issei/smug.webp",
+          "shy": "ryuudou_issei/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1120,7 +1144,9 @@
           "puzzled": "tohsaka_rin_fz_child/puzzled.webp",
           "smirk": "tohsaka_rin_fz_child/smirk.webp",
           "frown": "tohsaka_rin_fz_child/frown.webp",
-          "shy": "tohsaka_rin_fz_child/shy.webp"
+          "shy": "tohsaka_rin_fz_child/shy.webp",
+          "smug": "tohsaka_rin_fz_child/smug.webp",
+          "thinking": "tohsaka_rin_fz_child/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1287,7 +1313,8 @@
           "smug": "ereshkigal/smug.webp",
           "smirk": "ereshkigal/smirk.webp",
           "thinking": "ereshkigal/thinking.webp",
-          "frown": "ereshkigal/frown.webp"
+          "frown": "ereshkigal/frown.webp",
+          "shy": "ereshkigal/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1320,7 +1347,8 @@
           "smirk": "fgo_413/smirk.webp",
           "thinking": "fgo_413/thinking.webp",
           "shy": "fgo_413/shy.webp",
-          "frown": "fgo_413/frown.webp"
+          "frown": "fgo_413/frown.webp",
+          "surprised": "fgo_413/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1351,7 +1379,8 @@
           "surprised": "hisau_maiya/surprised.webp",
           "puzzled": "hisau_maiya/puzzled.webp",
           "smug": "hisau_maiya/smug.webp",
-          "frown": "hisau_maiya/frown.webp"
+          "frown": "hisau_maiya/frown.webp",
+          "thinking": "hisau_maiya/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1417,7 +1446,9 @@
           "puzzled": "semiramis/puzzled.webp",
           "smirk": "semiramis/smirk.webp",
           "thinking": "semiramis/thinking.webp",
-          "frown": "semiramis/frown.webp"
+          "frown": "semiramis/frown.webp",
+          "shy": "semiramis/shy.webp",
+          "smug": "semiramis/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1450,7 +1481,8 @@
           "smug": "fgo_183/smug.webp",
           "smirk": "fgo_183/smirk.webp",
           "thinking": "fgo_183/thinking.webp",
-          "frown": "fgo_183/frown.webp"
+          "frown": "fgo_183/frown.webp",
+          "shy": "fgo_183/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1482,7 +1514,9 @@
           "puzzled": "fgo_145/puzzled.webp",
           "smug": "fgo_145/smug.webp",
           "smirk": "fgo_145/smirk.webp",
-          "frown": "fgo_145/frown.webp"
+          "frown": "fgo_145/frown.webp",
+          "shy": "fgo_145/shy.webp",
+          "thinking": "fgo_145/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1514,7 +1548,9 @@
           "puzzled": "irisviel/puzzled.webp",
           "smug": "irisviel/smug.webp",
           "thinking": "irisviel/thinking.webp",
-          "frown": "irisviel/frown.webp"
+          "frown": "irisviel/frown.webp",
+          "smirk": "irisviel/smirk.webp",
+          "shy": "irisviel/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1628,7 +1664,9 @@
           "surprised": "yuika_suse/surprised.webp",
           "puzzled": "yuika_suse/puzzled.webp",
           "smirk": "yuika_suse/smirk.webp",
-          "thinking": "yuika_suse/thinking.webp"
+          "thinking": "yuika_suse/thinking.webp",
+          "sad": "yuika_suse/sad.webp",
+          "frown": "yuika_suse/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1693,7 +1731,8 @@
           "puzzled": "fgo_239/puzzled.webp",
           "smug": "fgo_239/smug.webp",
           "smirk": "fgo_239/smirk.webp",
-          "frown": "fgo_239/frown.webp"
+          "frown": "fgo_239/frown.webp",
+          "surprised": "fgo_239/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1725,7 +1764,8 @@
           "smug": "tohsaka_tokiomi/smug.webp",
           "smirk": "tohsaka_tokiomi/smirk.webp",
           "thinking": "tohsaka_tokiomi/thinking.webp",
-          "shy": "tohsaka_tokiomi/shy.webp"
+          "shy": "tohsaka_tokiomi/shy.webp",
+          "frown": "tohsaka_tokiomi/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1791,7 +1831,9 @@
           "smug": "gray_fate/smug.webp",
           "smirk": "gray_fate/smirk.webp",
           "frown": "gray_fate/frown.webp",
-          "shy": "gray_fate/shy.webp"
+          "shy": "gray_fate/shy.webp",
+          "puzzled": "gray_fate/puzzled.webp",
+          "thinking": "gray_fate/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1822,7 +1864,9 @@
           "surprised": "fgo_127/surprised.webp",
           "smug": "fgo_127/smug.webp",
           "thinking": "fgo_127/thinking.webp",
-          "frown": "fgo_127/frown.webp"
+          "frown": "fgo_127/frown.webp",
+          "puzzled": "fgo_127/puzzled.webp",
+          "shy": "fgo_127/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -1955,7 +1999,8 @@
           "puzzled": "diarmuid/puzzled.webp",
           "smirk": "diarmuid/smirk.webp",
           "thinking": "diarmuid/thinking.webp",
-          "shy": "diarmuid/shy.webp"
+          "shy": "diarmuid/shy.webp",
+          "frown": "diarmuid/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2020,7 +2065,9 @@
           "smug": "fujino_asagami_knk/smug.webp",
           "thinking": "fujino_asagami_knk/thinking.webp",
           "frown": "fujino_asagami_knk/frown.webp",
-          "smirk": "fujino_asagami_knk/smirk.webp"
+          "smirk": "fujino_asagami_knk/smirk.webp",
+          "puzzled": "fujino_asagami_knk/puzzled.webp",
+          "shy": "fujino_asagami_knk/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2115,7 +2162,8 @@
           "smug": "olga_marie_fgo/smug.webp",
           "smirk": "olga_marie_fgo/smirk.webp",
           "thinking": "olga_marie_fgo/thinking.webp",
-          "frown": "olga_marie_fgo/frown.webp"
+          "frown": "olga_marie_fgo/frown.webp",
+          "shy": "olga_marie_fgo/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2146,7 +2194,9 @@
           "puzzled": "scathach/puzzled.webp",
           "smug": "scathach/smug.webp",
           "thinking": "scathach/thinking.webp",
-          "frown": "scathach/frown.webp"
+          "frown": "scathach/frown.webp",
+          "surprised": "scathach/surprised.webp",
+          "shy": "scathach/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2273,7 +2323,8 @@
           "surprised": "hisui/surprised.webp",
           "puzzled": "hisui/puzzled.webp",
           "thinking": "hisui/thinking.webp",
-          "frown": "hisui/frown.webp"
+          "frown": "hisui/frown.webp",
+          "shy": "hisui/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2304,7 +2355,9 @@
           "surprised": "azaka_kokutou/surprised.webp",
           "puzzled": "azaka_kokutou/puzzled.webp",
           "smirk": "azaka_kokutou/smirk.webp",
-          "frown": "azaka_kokutou/frown.webp"
+          "frown": "azaka_kokutou/frown.webp",
+          "thinking": "azaka_kokutou/thinking.webp",
+          "shy": "azaka_kokutou/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2334,7 +2387,10 @@
           "surprised": "kotomine_kirei_fz/surprised.webp",
           "puzzled": "kotomine_kirei_fz/puzzled.webp",
           "smirk": "kotomine_kirei_fz/smirk.webp",
-          "thinking": "kotomine_kirei_fz/thinking.webp"
+          "thinking": "kotomine_kirei_fz/thinking.webp",
+          "angry": "kotomine_kirei_fz/angry.webp",
+          "shy": "kotomine_kirei_fz/shy.webp",
+          "frown": "kotomine_kirei_fz/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2398,7 +2454,27 @@
           "smug": "mordred/smug.webp",
           "thinking": "mordred/thinking.webp",
           "shy": "mordred/shy.webp",
-          "frown": "mordred/frown.webp"
+          "frown": "mordred/frown.webp",
+          "normal": "mordred/normal.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.26,
+          "anchors": [
+            [
+              0.2969,
+              0.6,
+              0.0625,
+              0.025
+            ],
+            [
+              0.5508,
+              0.55,
+              0.0703,
+              0.025
+            ]
+          ]
         }
       },
       "soujuurou_shizuki_mahoyo.webp": {
@@ -2410,7 +2486,10 @@
           "surprised": "soujuurou_shizuki_mahoyo/surprised.webp",
           "puzzled": "soujuurou_shizuki_mahoyo/puzzled.webp",
           "smirk": "soujuurou_shizuki_mahoyo/smirk.webp",
-          "thinking": "soujuurou_shizuki_mahoyo/thinking.webp"
+          "thinking": "soujuurou_shizuki_mahoyo/thinking.webp",
+          "smug": "soujuurou_shizuki_mahoyo/smug.webp",
+          "shy": "soujuurou_shizuki_mahoyo/shy.webp",
+          "frown": "soujuurou_shizuki_mahoyo/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2442,7 +2521,9 @@
           "puzzled": "ayako_mitsuzuri/puzzled.webp",
           "smug": "ayako_mitsuzuri/smug.webp",
           "thinking": "ayako_mitsuzuri/thinking.webp",
-          "frown": "ayako_mitsuzuri/frown.webp"
+          "frown": "ayako_mitsuzuri/frown.webp",
+          "smirk": "ayako_mitsuzuri/smirk.webp",
+          "shy": "ayako_mitsuzuri/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2474,7 +2555,9 @@
           "puzzled": "fujimaru_ritsuka_male/puzzled.webp",
           "smirk": "fujimaru_ritsuka_male/smirk.webp",
           "thinking": "fujimaru_ritsuka_male/thinking.webp",
-          "frown": "fujimaru_ritsuka_male/frown.webp"
+          "frown": "fujimaru_ritsuka_male/frown.webp",
+          "smug": "fujimaru_ritsuka_male/smug.webp",
+          "shy": "fujimaru_ritsuka_male/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2499,7 +2582,9 @@
           "surprised": "romani_archaman_doctor/surprised.webp",
           "thinking": "romani_archaman_doctor/thinking.webp",
           "shy": "romani_archaman_doctor/shy.webp",
-          "frown": "romani_archaman_doctor/frown.webp"
+          "frown": "romani_archaman_doctor/frown.webp",
+          "puzzled": "romani_archaman_doctor/puzzled.webp",
+          "smug": "romani_archaman_doctor/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2529,7 +2614,10 @@
           "surprised": "fgo_302/surprised.webp",
           "smug": "fgo_302/smug.webp",
           "shy": "fgo_302/shy.webp",
-          "frown": "fgo_302/frown.webp"
+          "frown": "fgo_302/frown.webp",
+          "angry": "fgo_302/angry.webp",
+          "puzzled": "fgo_302/puzzled.webp",
+          "thinking": "fgo_302/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2561,7 +2649,8 @@
           "puzzled": "bazett/puzzled.webp",
           "smug": "bazett/smug.webp",
           "shy": "bazett/shy.webp",
-          "frown": "bazett/frown.webp"
+          "frown": "bazett/frown.webp",
+          "thinking": "bazett/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2626,7 +2715,8 @@
           "smug": "fgo_62/smug.webp",
           "thinking": "fgo_62/thinking.webp",
           "shy": "fgo_62/shy.webp",
-          "frown": "fgo_62/frown.webp"
+          "frown": "fgo_62/frown.webp",
+          "smirk": "fgo_62/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2712,7 +2802,8 @@
           "surprised": "matou_sakura_fz_child/surprised.webp",
           "puzzled": "matou_sakura_fz_child/puzzled.webp",
           "thinking": "matou_sakura_fz_child/thinking.webp",
-          "shy": "matou_sakura_fz_child/shy.webp"
+          "shy": "matou_sakura_fz_child/shy.webp",
+          "frown": "matou_sakura_fz_child/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2744,7 +2835,8 @@
           "puzzled": "touko_aozaki_mahoyo/puzzled.webp",
           "smirk": "touko_aozaki_mahoyo/smirk.webp",
           "thinking": "touko_aozaki_mahoyo/thinking.webp",
-          "frown": "touko_aozaki_mahoyo/frown.webp"
+          "frown": "touko_aozaki_mahoyo/frown.webp",
+          "shy": "touko_aozaki_mahoyo/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2777,7 +2869,8 @@
           "smug": "fgo_5/smug.webp",
           "smirk": "fgo_5/smirk.webp",
           "thinking": "fgo_5/thinking.webp",
-          "frown": "fgo_5/frown.webp"
+          "frown": "fgo_5/frown.webp",
+          "shy": "fgo_5/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2843,7 +2936,8 @@
           "smug": "fgo_123/smug.webp",
           "thinking": "fgo_123/thinking.webp",
           "shy": "fgo_123/shy.webp",
-          "frown": "fgo_123/frown.webp"
+          "frown": "fgo_123/frown.webp",
+          "smirk": "fgo_123/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2875,7 +2969,9 @@
           "puzzled": "fgo_136/puzzled.webp",
           "smug": "fgo_136/smug.webp",
           "smirk": "fgo_136/smirk.webp",
-          "frown": "fgo_136/frown.webp"
+          "frown": "fgo_136/frown.webp",
+          "thinking": "fgo_136/thinking.webp",
+          "shy": "fgo_136/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -2907,7 +3003,9 @@
           "puzzled": "fgo_150/puzzled.webp",
           "smirk": "fgo_150/smirk.webp",
           "thinking": "fgo_150/thinking.webp",
-          "shy": "fgo_150/shy.webp"
+          "shy": "fgo_150/shy.webp",
+          "smug": "fgo_150/smug.webp",
+          "frown": "fgo_150/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3035,7 +3133,8 @@
           "smirk": "fate_1129_809/smirk.webp",
           "thinking": "fate_1129_809/thinking.webp",
           "shy": "fate_1129_809/shy.webp",
-          "frown": "fate_1129_809/frown.webp"
+          "frown": "fate_1129_809/frown.webp",
+          "smug": "fate_1129_809/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3097,7 +3196,9 @@
           "sad": "fate_1129_856/sad.webp",
           "surprised": "fate_1129_856/surprised.webp",
           "shy": "fate_1129_856/shy.webp",
-          "frown": "fate_1129_856/frown.webp"
+          "frown": "fate_1129_856/frown.webp",
+          "smug": "fate_1129_856/smug.webp",
+          "thinking": "fate_1129_856/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3155,7 +3256,9 @@
           "smug": "fate_1129_936/smug.webp",
           "smirk": "fate_1129_936/smirk.webp",
           "thinking": "fate_1129_936/thinking.webp",
-          "frown": "fate_1129_936/frown.webp"
+          "frown": "fate_1129_936/frown.webp",
+          "angry": "fate_1129_936/angry.webp",
+          "shy": "fate_1129_936/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3179,7 +3282,10 @@
           "sad": "fgo_111/sad.webp",
           "surprised": "fgo_111/surprised.webp",
           "thinking": "fgo_111/thinking.webp",
-          "frown": "fgo_111/frown.webp"
+          "frown": "fgo_111/frown.webp",
+          "puzzled": "fgo_111/puzzled.webp",
+          "smug": "fgo_111/smug.webp",
+          "shy": "fgo_111/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3238,7 +3344,8 @@
           "smug": "fgo_137/smug.webp",
           "smirk": "fgo_137/smirk.webp",
           "shy": "fgo_137/shy.webp",
-          "frown": "fgo_137/frown.webp"
+          "frown": "fgo_137/frown.webp",
+          "thinking": "fgo_137/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3302,7 +3409,9 @@
           "puzzled": "fgo_174/puzzled.webp",
           "smug": "fgo_174/smug.webp",
           "smirk": "fgo_174/smirk.webp",
-          "thinking": "fgo_174/thinking.webp"
+          "thinking": "fgo_174/thinking.webp",
+          "shy": "fgo_174/shy.webp",
+          "frown": "fgo_174/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3333,7 +3442,9 @@
           "surprised": "fgo_184/surprised.webp",
           "puzzled": "fgo_184/puzzled.webp",
           "shy": "fgo_184/shy.webp",
-          "frown": "fgo_184/frown.webp"
+          "frown": "fgo_184/frown.webp",
+          "smug": "fgo_184/smug.webp",
+          "thinking": "fgo_184/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3364,7 +3475,8 @@
           "puzzled": "fgo_193/puzzled.webp",
           "smirk": "fgo_193/smirk.webp",
           "shy": "fgo_193/shy.webp",
-          "frown": "fgo_193/frown.webp"
+          "frown": "fgo_193/frown.webp",
+          "sad": "fgo_193/sad.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3396,7 +3508,9 @@
           "puzzled": "fgo_217/puzzled.webp",
           "smug": "fgo_217/smug.webp",
           "shy": "fgo_217/shy.webp",
-          "frown": "fgo_217/frown.webp"
+          "frown": "fgo_217/frown.webp",
+          "smirk": "fgo_217/smirk.webp",
+          "thinking": "fgo_217/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3427,7 +3541,9 @@
           "surprised": "fgo_236/surprised.webp",
           "smirk": "fgo_236/smirk.webp",
           "shy": "fgo_236/shy.webp",
-          "frown": "fgo_236/frown.webp"
+          "frown": "fgo_236/frown.webp",
+          "puzzled": "fgo_236/puzzled.webp",
+          "thinking": "fgo_236/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3455,7 +3571,9 @@
           "happy": "fgo_247/happy.webp",
           "sad": "fgo_247/sad.webp",
           "smug": "fgo_247/smug.webp",
-          "shy": "fgo_247/shy.webp"
+          "shy": "fgo_247/shy.webp",
+          "surprised": "fgo_247/surprised.webp",
+          "frown": "fgo_247/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3553,7 +3671,9 @@
           "puzzled": "fgo_276/puzzled.webp",
           "smirk": "fgo_276/smirk.webp",
           "thinking": "fgo_276/thinking.webp",
-          "frown": "fgo_276/frown.webp"
+          "frown": "fgo_276/frown.webp",
+          "smug": "fgo_276/smug.webp",
+          "shy": "fgo_276/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3585,7 +3705,8 @@
           "puzzled": "fgo_287/puzzled.webp",
           "smug": "fgo_287/smug.webp",
           "smirk": "fgo_287/smirk.webp",
-          "frown": "fgo_287/frown.webp"
+          "frown": "fgo_287/frown.webp",
+          "shy": "fgo_287/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3683,7 +3804,9 @@
           "puzzled": "fgo_318/puzzled.webp",
           "smirk": "fgo_318/smirk.webp",
           "thinking": "fgo_318/thinking.webp",
-          "frown": "fgo_318/frown.webp"
+          "frown": "fgo_318/frown.webp",
+          "smug": "fgo_318/smug.webp",
+          "shy": "fgo_318/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3716,7 +3839,8 @@
           "smug": "fgo_328/smug.webp",
           "thinking": "fgo_328/thinking.webp",
           "shy": "fgo_328/shy.webp",
-          "frown": "fgo_328/frown.webp"
+          "frown": "fgo_328/frown.webp",
+          "smirk": "fgo_328/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3741,7 +3865,9 @@
           "surprised": "fgo_340/surprised.webp",
           "puzzled": "fgo_340/puzzled.webp",
           "smug": "fgo_340/smug.webp",
-          "thinking": "fgo_340/thinking.webp"
+          "thinking": "fgo_340/thinking.webp",
+          "shy": "fgo_340/shy.webp",
+          "frown": "fgo_340/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3871,7 +3997,8 @@
           "smirk": "fate_1129_927/smirk.webp",
           "thinking": "fate_1129_927/thinking.webp",
           "shy": "fate_1129_927/shy.webp",
-          "frown": "fate_1129_927/frown.webp"
+          "frown": "fate_1129_927/frown.webp",
+          "puzzled": "fate_1129_927/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3898,7 +4025,8 @@
           "smirk": "fate_1129_937/smirk.webp",
           "thinking": "fate_1129_937/thinking.webp",
           "shy": "fate_1129_937/shy.webp",
-          "frown": "fate_1129_937/frown.webp"
+          "frown": "fate_1129_937/frown.webp",
+          "smug": "fate_1129_937/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -3930,7 +4058,9 @@
           "puzzled": "fgo_113/puzzled.webp",
           "smirk": "fgo_113/smirk.webp",
           "thinking": "fgo_113/thinking.webp",
-          "frown": "fgo_113/frown.webp"
+          "frown": "fgo_113/frown.webp",
+          "smug": "fgo_113/smug.webp",
+          "shy": "fgo_113/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4024,7 +4154,8 @@
           "surprised": "fgo_155/surprised.webp",
           "puzzled": "fgo_155/puzzled.webp",
           "thinking": "fgo_155/thinking.webp",
-          "shy": "fgo_155/shy.webp"
+          "shy": "fgo_155/shy.webp",
+          "happy": "fgo_155/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4049,7 +4180,8 @@
           "surprised": "fgo_164/surprised.webp",
           "puzzled": "fgo_164/puzzled.webp",
           "smug": "fgo_164/smug.webp",
-          "thinking": "fgo_164/thinking.webp"
+          "thinking": "fgo_164/thinking.webp",
+          "frown": "fgo_164/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4081,7 +4213,9 @@
           "puzzled": "fgo_175/puzzled.webp",
           "smirk": "fgo_175/smirk.webp",
           "shy": "fgo_175/shy.webp",
-          "frown": "fgo_175/frown.webp"
+          "frown": "fgo_175/frown.webp",
+          "smug": "fgo_175/smug.webp",
+          "thinking": "fgo_175/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4113,7 +4247,9 @@
           "puzzled": "fgo_57/puzzled.webp",
           "smirk": "fgo_57/smirk.webp",
           "shy": "fgo_57/shy.webp",
-          "frown": "fgo_57/frown.webp"
+          "frown": "fgo_57/frown.webp",
+          "smug": "fgo_57/smug.webp",
+          "thinking": "fgo_57/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4145,7 +4281,8 @@
           "puzzled": "fgo_9/puzzled.webp",
           "smirk": "fgo_9/smirk.webp",
           "thinking": "fgo_9/thinking.webp",
-          "frown": "fgo_9/frown.webp"
+          "frown": "fgo_9/frown.webp",
+          "smug": "fgo_9/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4177,7 +4314,9 @@
           "puzzled": "francis_drake/puzzled.webp",
           "smug": "francis_drake/smug.webp",
           "thinking": "francis_drake/thinking.webp",
-          "frown": "francis_drake/frown.webp"
+          "frown": "francis_drake/frown.webp",
+          "smirk": "francis_drake/smirk.webp",
+          "shy": "francis_drake/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4241,7 +4380,9 @@
           "puzzled": "hephaestion_casefiles/puzzled.webp",
           "smirk": "hephaestion_casefiles/smirk.webp",
           "thinking": "hephaestion_casefiles/thinking.webp",
-          "shy": "hephaestion_casefiles/shy.webp"
+          "shy": "hephaestion_casefiles/shy.webp",
+          "smug": "hephaestion_casefiles/smug.webp",
+          "frown": "hephaestion_casefiles/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4274,7 +4415,27 @@
           "smirk": "inui_arihiko_tsukihime_original_1109/smirk.webp",
           "thinking": "inui_arihiko_tsukihime_original_1109/thinking.webp",
           "shy": "inui_arihiko_tsukihime_original_1109/shy.webp",
-          "frown": "inui_arihiko_tsukihime_original_1109/frown.webp"
+          "frown": "inui_arihiko_tsukihime_original_1109/frown.webp",
+          "normal": "inui_arihiko_tsukihime_original_1109/normal.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.3711,
+              0.4437,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6797,
+              0.4406,
+              0.0664,
+              0.025
+            ]
+          ]
         }
       },
       "kaori_tachibana.webp": {
@@ -4320,7 +4481,8 @@
           "smug": "kiritsugu_child/smug.webp",
           "smirk": "kiritsugu_child/smirk.webp",
           "thinking": "kiritsugu_child/thinking.webp",
-          "shy": "kiritsugu_child/shy.webp"
+          "shy": "kiritsugu_child/shy.webp",
+          "frown": "kiritsugu_child/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4350,7 +4512,9 @@
           "surprised": "lio_shirazumi/surprised.webp",
           "puzzled": "lio_shirazumi/puzzled.webp",
           "smirk": "lio_shirazumi/smirk.webp",
-          "thinking": "lio_shirazumi/thinking.webp"
+          "thinking": "lio_shirazumi/thinking.webp",
+          "happy": "lio_shirazumi/happy.webp",
+          "frown": "lio_shirazumi/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4415,7 +4579,9 @@
           "surprised": "miymits/surprised.webp",
           "puzzled": "miymits/puzzled.webp",
           "smirk": "miymits/smirk.webp",
-          "thinking": "miymits/thinking.webp"
+          "thinking": "miymits/thinking.webp",
+          "smug": "miymits/smug.webp",
+          "frown": "miymits/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4447,7 +4613,9 @@
           "puzzled": "okita_souji/puzzled.webp",
           "smirk": "okita_souji/smirk.webp",
           "thinking": "okita_souji/thinking.webp",
-          "shy": "okita_souji/shy.webp"
+          "shy": "okita_souji/shy.webp",
+          "smug": "okita_souji/smug.webp",
+          "frown": "okita_souji/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4502,7 +4670,10 @@
           "sad": "risei_kotomine/sad.webp",
           "surprised": "risei_kotomine/surprised.webp",
           "puzzled": "risei_kotomine/puzzled.webp",
-          "frown": "risei_kotomine/frown.webp"
+          "frown": "risei_kotomine/frown.webp",
+          "smug": "risei_kotomine/smug.webp",
+          "thinking": "risei_kotomine/thinking.webp",
+          "shy": "risei_kotomine/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4528,7 +4699,9 @@
           "puzzled": "shanti_mukherjee/puzzled.webp",
           "smirk": "shanti_mukherjee/smirk.webp",
           "thinking": "shanti_mukherjee/thinking.webp",
-          "frown": "shanti_mukherjee/frown.webp"
+          "frown": "shanti_mukherjee/frown.webp",
+          "smug": "shanti_mukherjee/smug.webp",
+          "shy": "shanti_mukherjee/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4558,7 +4731,9 @@
           "sad": "849_ector_tintagel/sad.webp",
           "surprised": "849_ector_tintagel/surprised.webp",
           "puzzled": "849_ector_tintagel/puzzled.webp",
-          "smirk": "849_ector_tintagel/smirk.webp"
+          "smirk": "849_ector_tintagel/smirk.webp",
+          "thinking": "849_ector_tintagel/thinking.webp",
+          "frown": "849_ector_tintagel/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4615,7 +4790,8 @@
           "surprised": "fgo_351/surprised.webp",
           "thinking": "fgo_351/thinking.webp",
           "shy": "fgo_351/shy.webp",
-          "frown": "fgo_351/frown.webp"
+          "frown": "fgo_351/frown.webp",
+          "smug": "fgo_351/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4711,7 +4887,8 @@
           "puzzled": "ashley_southwick/puzzled.webp",
           "smirk": "ashley_southwick/smirk.webp",
           "shy": "ashley_southwick/shy.webp",
-          "frown": "ashley_southwick/frown.webp"
+          "frown": "ashley_southwick/frown.webp",
+          "thinking": "ashley_southwick/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4742,7 +4919,10 @@
           "surprised": "atlas_9945590_face/surprised.webp",
           "puzzled": "atlas_9945590_face/puzzled.webp",
           "smug": "atlas_9945590_face/smug.webp",
-          "smirk": "atlas_9945590_face/smirk.webp"
+          "smirk": "atlas_9945590_face/smirk.webp",
+          "thinking": "atlas_9945590_face/thinking.webp",
+          "shy": "atlas_9945590_face/shy.webp",
+          "frown": "atlas_9945590_face/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4765,7 +4945,10 @@
           "sad": "852_cuauhtemoc_ocelotl/sad.webp",
           "puzzled": "852_cuauhtemoc_ocelotl/puzzled.webp",
           "thinking": "852_cuauhtemoc_ocelotl/thinking.webp",
-          "shy": "852_cuauhtemoc_ocelotl/shy.webp"
+          "shy": "852_cuauhtemoc_ocelotl/shy.webp",
+          "surprised": "852_cuauhtemoc_ocelotl/surprised.webp",
+          "smug": "852_cuauhtemoc_ocelotl/smug.webp",
+          "smirk": "852_cuauhtemoc_ocelotl/smirk.webp"
         }
       },
       "angelica.webp": {
@@ -4778,7 +4961,8 @@
           "puzzled": "angelica/puzzled.webp",
           "smirk": "angelica/smirk.webp",
           "shy": "angelica/shy.webp",
-          "frown": "angelica/frown.webp"
+          "frown": "angelica/frown.webp",
+          "thinking": "angelica/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4843,7 +5027,8 @@
           "puzzled": "anne_bonny_rider/puzzled.webp",
           "smirk": "anne_bonny_rider/smirk.webp",
           "thinking": "anne_bonny_rider/thinking.webp",
-          "frown": "anne_bonny_rider/frown.webp"
+          "frown": "anne_bonny_rider/frown.webp",
+          "shy": "anne_bonny_rider/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -4986,7 +5171,8 @@
           "smug": "848_gareth_lostbelt/smug.webp",
           "thinking": "848_gareth_lostbelt/thinking.webp",
           "shy": "848_gareth_lostbelt/shy.webp",
-          "frown": "848_gareth_lostbelt/frown.webp"
+          "frown": "848_gareth_lostbelt/frown.webp",
+          "smirk": "848_gareth_lostbelt/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5080,7 +5266,8 @@
           "surprised": "character_uid_165/surprised.webp",
           "puzzled": "character_uid_165/puzzled.webp",
           "smug": "character_uid_165/smug.webp",
-          "frown": "character_uid_165/frown.webp"
+          "frown": "character_uid_165/frown.webp",
+          "shy": "character_uid_165/shy.webp"
         }
       },
       "cn.webp": {
@@ -5092,7 +5279,8 @@
           "puzzled": "cn/puzzled.webp",
           "smirk": "cn/smirk.webp",
           "thinking": "cn/thinking.webp",
-          "frown": "cn/frown.webp"
+          "frown": "cn/frown.webp",
+          "happy": "cn/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5125,7 +5313,8 @@
           "smirk": "emiya_kiritsugu_fsn_late/smirk.webp",
           "thinking": "emiya_kiritsugu_fsn_late/thinking.webp",
           "shy": "emiya_kiritsugu_fsn_late/shy.webp",
-          "frown": "emiya_kiritsugu_fsn_late/frown.webp"
+          "frown": "emiya_kiritsugu_fsn_late/frown.webp",
+          "smug": "emiya_kiritsugu_fsn_late/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5158,7 +5347,8 @@
           "smug": "fate_1129_816/smug.webp",
           "smirk": "fate_1129_816/smirk.webp",
           "thinking": "fate_1129_816/thinking.webp",
-          "shy": "fate_1129_816/shy.webp"
+          "shy": "fate_1129_816/shy.webp",
+          "frown": "fate_1129_816/frown.webp"
         }
       },
       "fate_1129_844.webp": {
@@ -5171,7 +5361,8 @@
           "puzzled": "fate_1129_844/puzzled.webp",
           "smug": "fate_1129_844/smug.webp",
           "thinking": "fate_1129_844/thinking.webp",
-          "frown": "fate_1129_844/frown.webp"
+          "frown": "fate_1129_844/frown.webp",
+          "shy": "fate_1129_844/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5204,7 +5395,8 @@
           "smug": "atalanta/smug.webp",
           "smirk": "atalanta/smirk.webp",
           "shy": "atalanta/shy.webp",
-          "frown": "atalanta/frown.webp"
+          "frown": "atalanta/frown.webp",
+          "thinking": "atalanta/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5236,7 +5428,8 @@
           "puzzled": "beatrice/puzzled.webp",
           "smug": "beatrice/smug.webp",
           "shy": "beatrice/shy.webp",
-          "frown": "beatrice/frown.webp"
+          "frown": "beatrice/frown.webp",
+          "smirk": "beatrice/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5268,7 +5461,9 @@
           "puzzled": "character_uid_144/puzzled.webp",
           "thinking": "character_uid_144/thinking.webp",
           "shy": "character_uid_144/shy.webp",
-          "frown": "character_uid_144/frown.webp"
+          "frown": "character_uid_144/frown.webp",
+          "smug": "character_uid_144/smug.webp",
+          "smirk": "character_uid_144/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5332,7 +5527,9 @@
           "puzzled": "cornelius_alba/puzzled.webp",
           "thinking": "cornelius_alba/thinking.webp",
           "shy": "cornelius_alba/shy.webp",
-          "frown": "cornelius_alba/frown.webp"
+          "frown": "cornelius_alba/frown.webp",
+          "sad": "cornelius_alba/sad.webp",
+          "smug": "cornelius_alba/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5399,7 +5596,8 @@
           "smirk": "800_saint_germain/smirk.webp",
           "thinking": "800_saint_germain/thinking.webp",
           "shy": "800_saint_germain/shy.webp",
-          "frown": "800_saint_germain/frown.webp"
+          "frown": "800_saint_germain/frown.webp",
+          "angry": "800_saint_germain/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5498,7 +5696,8 @@
           "smirk": "atlas_1102200_face/smirk.webp",
           "thinking": "atlas_1102200_face/thinking.webp",
           "shy": "atlas_1102200_face/shy.webp",
-          "frown": "atlas_1102200_face/frown.webp"
+          "frown": "atlas_1102200_face/frown.webp",
+          "smug": "atlas_1102200_face/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5531,7 +5730,8 @@
           "smirk": "atlas_9946280_face/smirk.webp",
           "thinking": "atlas_9946280_face/thinking.webp",
           "shy": "atlas_9946280_face/shy.webp",
-          "frown": "atlas_9946280_face/frown.webp"
+          "frown": "atlas_9946280_face/frown.webp",
+          "angry": "atlas_9946280_face/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5725,7 +5925,9 @@
           "smug": "atlas_200200_face_1109/smug.webp",
           "smirk": "atlas_200200_face_1109/smirk.webp",
           "shy": "atlas_200200_face_1109/shy.webp",
-          "frown": "atlas_200200_face_1109/frown.webp"
+          "frown": "atlas_200200_face_1109/frown.webp",
+          "puzzled": "atlas_200200_face_1109/puzzled.webp",
+          "thinking": "atlas_200200_face_1109/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5757,7 +5959,27 @@
           "smug": "atlas_9946760_face/smug.webp",
           "smirk": "atlas_9946760_face/smirk.webp",
           "thinking": "atlas_9946760_face/thinking.webp",
-          "frown": "atlas_9946760_face/frown.webp"
+          "frown": "atlas_9946760_face/frown.webp",
+          "normal": "atlas_9946760_face/normal.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.18,
+          "anchors": [
+            [
+              0.3906,
+              0.4781,
+              0.0547,
+              0.0219
+            ],
+            [
+              0.625,
+              0.5188,
+              0.0625,
+              0.025
+            ]
+          ]
         }
       },
       "brynhildr.webp": {
@@ -5799,7 +6021,8 @@
           "smirk": "character_uid_146/smirk.webp",
           "thinking": "character_uid_146/thinking.webp",
           "shy": "character_uid_146/shy.webp",
-          "frown": "character_uid_146/frown.webp"
+          "frown": "character_uid_146/frown.webp",
+          "smug": "character_uid_146/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5831,7 +6054,8 @@
           "puzzled": "character_uid_168/puzzled.webp",
           "smug": "character_uid_168/smug.webp",
           "thinking": "character_uid_168/thinking.webp",
-          "shy": "character_uid_168/shy.webp"
+          "shy": "character_uid_168/shy.webp",
+          "frown": "character_uid_168/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5862,7 +6086,10 @@
           "surprised": "daisuke_akimi/surprised.webp",
           "puzzled": "daisuke_akimi/puzzled.webp",
           "smug": "daisuke_akimi/smug.webp",
-          "thinking": "daisuke_akimi/thinking.webp"
+          "thinking": "daisuke_akimi/thinking.webp",
+          "smirk": "daisuke_akimi/smirk.webp",
+          "shy": "daisuke_akimi/shy.webp",
+          "frown": "daisuke_akimi/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5894,7 +6121,8 @@
           "puzzled": "erika/puzzled.webp",
           "smug": "erika/smug.webp",
           "thinking": "erika/thinking.webp",
-          "shy": "erika/shy.webp"
+          "shy": "erika/shy.webp",
+          "frown": "erika/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -5992,7 +6220,9 @@
           "puzzled": "annie_cuiron/puzzled.webp",
           "smug": "annie_cuiron/smug.webp",
           "shy": "annie_cuiron/shy.webp",
-          "frown": "annie_cuiron/frown.webp"
+          "frown": "annie_cuiron/frown.webp",
+          "smirk": "annie_cuiron/smirk.webp",
+          "thinking": "annie_cuiron/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6147,7 +6377,8 @@
           "smug": "character_uid_169/smug.webp",
           "thinking": "character_uid_169/thinking.webp",
           "shy": "character_uid_169/shy.webp",
-          "frown": "character_uid_169/frown.webp"
+          "frown": "character_uid_169/frown.webp",
+          "smirk": "character_uid_169/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6177,7 +6408,9 @@
           "sad": "darius/sad.webp",
           "surprised": "darius/surprised.webp",
           "puzzled": "darius/puzzled.webp",
-          "frown": "darius/frown.webp"
+          "frown": "darius/frown.webp",
+          "thinking": "darius/thinking.webp",
+          "shy": "darius/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6330,7 +6563,9 @@
           "surprised": "atlas_2801200_face_1109/surprised.webp",
           "puzzled": "atlas_2801200_face_1109/puzzled.webp",
           "smirk": "atlas_2801200_face_1109/smirk.webp",
-          "thinking": "atlas_2801200_face_1109/thinking.webp"
+          "thinking": "atlas_2801200_face_1109/thinking.webp",
+          "shy": "atlas_2801200_face_1109/shy.webp",
+          "frown": "atlas_2801200_face_1109/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6394,7 +6629,9 @@
           "puzzled": "cashura/puzzled.webp",
           "smirk": "cashura/smirk.webp",
           "shy": "cashura/shy.webp",
-          "frown": "cashura/frown.webp"
+          "frown": "cashura/frown.webp",
+          "smug": "cashura/smug.webp",
+          "thinking": "cashura/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6557,7 +6794,8 @@
           "smug": "character_uid_150/smug.webp",
           "smirk": "character_uid_150/smirk.webp",
           "thinking": "character_uid_150/thinking.webp",
-          "shy": "character_uid_150/shy.webp"
+          "shy": "character_uid_150/shy.webp",
+          "frown": "character_uid_150/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6634,7 +6872,8 @@
           "smug": "fate_1129_808/smug.webp",
           "smirk": "fate_1129_808/smirk.webp",
           "shy": "fate_1129_808/shy.webp",
-          "frown": "fate_1129_808/frown.webp"
+          "frown": "fate_1129_808/frown.webp",
+          "thinking": "fate_1129_808/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6665,7 +6904,9 @@
           "surprised": "fate_1129_840/surprised.webp",
           "smug": "fate_1129_840/smug.webp",
           "smirk": "fate_1129_840/smirk.webp",
-          "frown": "fate_1129_840/frown.webp"
+          "frown": "fate_1129_840/frown.webp",
+          "puzzled": "fate_1129_840/puzzled.webp",
+          "thinking": "fate_1129_840/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6764,7 +7005,8 @@
           "smirk": "character_uid_152/smirk.webp",
           "thinking": "character_uid_152/thinking.webp",
           "shy": "character_uid_152/shy.webp",
-          "frown": "character_uid_152/frown.webp"
+          "frown": "character_uid_152/frown.webp",
+          "smug": "character_uid_152/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6796,7 +7038,9 @@
           "smirk": "chiron/smirk.webp",
           "thinking": "chiron/thinking.webp",
           "shy": "chiron/shy.webp",
-          "frown": "chiron/frown.webp"
+          "frown": "chiron/frown.webp",
+          "puzzled": "chiron/puzzled.webp",
+          "smug": "chiron/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6829,7 +7073,8 @@
           "smug": "ayaka_sajyou/smug.webp",
           "smirk": "ayaka_sajyou/smirk.webp",
           "thinking": "ayaka_sajyou/thinking.webp",
-          "frown": "ayaka_sajyou/frown.webp"
+          "frown": "ayaka_sajyou/frown.webp",
+          "shy": "ayaka_sajyou/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6861,7 +7106,9 @@
           "puzzled": "character_uid_141/puzzled.webp",
           "smug": "character_uid_141/smug.webp",
           "smirk": "character_uid_141/smirk.webp",
-          "shy": "character_uid_141/shy.webp"
+          "shy": "character_uid_141/shy.webp",
+          "thinking": "character_uid_141/thinking.webp",
+          "frown": "character_uid_141/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6961,7 +7208,9 @@
           "puzzled": "edward_hyde/puzzled.webp",
           "smirk": "edward_hyde/smirk.webp",
           "shy": "edward_hyde/shy.webp",
-          "frown": "edward_hyde/frown.webp"
+          "frown": "edward_hyde/frown.webp",
+          "smug": "edward_hyde/smug.webp",
+          "thinking": "edward_hyde/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -6994,7 +7243,8 @@
           "smirk": "fate_1129_810/smirk.webp",
           "thinking": "fate_1129_810/thinking.webp",
           "shy": "fate_1129_810/shy.webp",
-          "frown": "fate_1129_810/frown.webp"
+          "frown": "fate_1129_810/frown.webp",
+          "smug": "fate_1129_810/smug.webp"
         }
       },
       "fgo_362.webp": {
@@ -7007,7 +7257,8 @@
           "puzzled": "fgo_362/puzzled.webp",
           "smirk": "fgo_362/smirk.webp",
           "thinking": "fgo_362/thinking.webp",
-          "frown": "fgo_362/frown.webp"
+          "frown": "fgo_362/frown.webp",
+          "shy": "fgo_362/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7035,7 +7286,9 @@
           "angry": "fgo_372/angry.webp",
           "sad": "fgo_372/sad.webp",
           "surprised": "fgo_372/surprised.webp",
-          "thinking": "fgo_372/thinking.webp"
+          "thinking": "fgo_372/thinking.webp",
+          "puzzled": "fgo_372/puzzled.webp",
+          "smirk": "fgo_372/smirk.webp"
         }
       },
       "fgo_381.webp": {
@@ -7049,7 +7302,8 @@
           "smug": "fgo_381/smug.webp",
           "smirk": "fgo_381/smirk.webp",
           "thinking": "fgo_381/thinking.webp",
-          "frown": "fgo_381/frown.webp"
+          "frown": "fgo_381/frown.webp",
+          "shy": "fgo_381/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7110,7 +7364,9 @@
           "surprised": "fgo_400/surprised.webp",
           "puzzled": "fgo_400/puzzled.webp",
           "smirk": "fgo_400/smirk.webp",
-          "thinking": "fgo_400/thinking.webp"
+          "thinking": "fgo_400/thinking.webp",
+          "shy": "fgo_400/shy.webp",
+          "frown": "fgo_400/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7173,7 +7429,9 @@
           "surprised": "fgo_423/surprised.webp",
           "puzzled": "fgo_423/puzzled.webp",
           "smirk": "fgo_423/smirk.webp",
-          "thinking": "fgo_423/thinking.webp"
+          "thinking": "fgo_423/thinking.webp",
+          "smug": "fgo_423/smug.webp",
+          "frown": "fgo_423/frown.webp"
         }
       },
       "fgo_433.webp": {
@@ -7184,7 +7442,9 @@
           "sad": "fgo_433/sad.webp",
           "surprised": "fgo_433/surprised.webp",
           "puzzled": "fgo_433/puzzled.webp",
-          "frown": "fgo_433/frown.webp"
+          "frown": "fgo_433/frown.webp",
+          "thinking": "fgo_433/thinking.webp",
+          "shy": "fgo_433/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7281,7 +7541,8 @@
           "puzzled": "fgo_363/puzzled.webp",
           "smirk": "fgo_363/smirk.webp",
           "shy": "fgo_363/shy.webp",
-          "frown": "fgo_363/frown.webp"
+          "frown": "fgo_363/frown.webp",
+          "thinking": "fgo_363/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7346,7 +7607,8 @@
           "puzzled": "fgo_382/puzzled.webp",
           "smug": "fgo_382/smug.webp",
           "smirk": "fgo_382/smirk.webp",
-          "shy": "fgo_382/shy.webp"
+          "shy": "fgo_382/shy.webp",
+          "thinking": "fgo_382/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7379,7 +7641,8 @@
           "smirk": "fgo_392/smirk.webp",
           "thinking": "fgo_392/thinking.webp",
           "shy": "fgo_392/shy.webp",
-          "frown": "fgo_392/frown.webp"
+          "frown": "fgo_392/frown.webp",
+          "smug": "fgo_392/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7441,7 +7704,8 @@
           "surprised": "fgo_410/surprised.webp",
           "puzzled": "fgo_410/puzzled.webp",
           "smirk": "fgo_410/smirk.webp",
-          "shy": "fgo_410/shy.webp"
+          "shy": "fgo_410/shy.webp",
+          "thinking": "fgo_410/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7503,7 +7767,8 @@
           "puzzled": "fgo_434/puzzled.webp",
           "smirk": "fgo_434/smirk.webp",
           "thinking": "fgo_434/thinking.webp",
-          "frown": "fgo_434/frown.webp"
+          "frown": "fgo_434/frown.webp",
+          "happy": "fgo_434/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7696,7 +7961,8 @@
           "smirk": "fgo_393/smirk.webp",
           "thinking": "fgo_393/thinking.webp",
           "shy": "fgo_393/shy.webp",
-          "frown": "fgo_393/frown.webp"
+          "frown": "fgo_393/frown.webp",
+          "smug": "fgo_393/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7758,7 +8024,8 @@
           "surprised": "fgo_414/surprised.webp",
           "puzzled": "fgo_414/puzzled.webp",
           "thinking": "fgo_414/thinking.webp",
-          "frown": "fgo_414/frown.webp"
+          "frown": "fgo_414/frown.webp",
+          "shy": "fgo_414/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7789,7 +8056,8 @@
           "surprised": "fgo_425/surprised.webp",
           "puzzled": "fgo_425/puzzled.webp",
           "thinking": "fgo_425/thinking.webp",
-          "frown": "fgo_425/frown.webp"
+          "frown": "fgo_425/frown.webp",
+          "smug": "fgo_425/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7945,7 +8213,10 @@
           "surprised": "fgo_365/surprised.webp",
           "puzzled": "fgo_365/puzzled.webp",
           "smirk": "fgo_365/smirk.webp",
-          "shy": "fgo_365/shy.webp"
+          "shy": "fgo_365/shy.webp",
+          "happy": "fgo_365/happy.webp",
+          "thinking": "fgo_365/thinking.webp",
+          "frown": "fgo_365/frown.webp"
         }
       },
       "fgo_375.webp": {
@@ -7958,7 +8229,9 @@
           "smirk": "fgo_375/smirk.webp",
           "thinking": "fgo_375/thinking.webp",
           "shy": "fgo_375/shy.webp",
-          "frown": "fgo_375/frown.webp"
+          "frown": "fgo_375/frown.webp",
+          "puzzled": "fgo_375/puzzled.webp",
+          "smug": "fgo_375/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -7983,7 +8256,9 @@
           "surprised": "fgo_384/surprised.webp",
           "puzzled": "fgo_384/puzzled.webp",
           "smirk": "fgo_384/smirk.webp",
-          "thinking": "fgo_384/thinking.webp"
+          "thinking": "fgo_384/thinking.webp",
+          "shy": "fgo_384/shy.webp",
+          "frown": "fgo_384/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8044,7 +8319,9 @@
           "sad": "fgo_403/sad.webp",
           "surprised": "fgo_403/surprised.webp",
           "smirk": "fgo_403/smirk.webp",
-          "shy": "fgo_403/shy.webp"
+          "shy": "fgo_403/shy.webp",
+          "puzzled": "fgo_403/puzzled.webp",
+          "thinking": "fgo_403/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8107,7 +8384,9 @@
           "puzzled": "fgo_426/puzzled.webp",
           "smirk": "fgo_426/smirk.webp",
           "shy": "fgo_426/shy.webp",
-          "frown": "fgo_426/frown.webp"
+          "frown": "fgo_426/frown.webp",
+          "smug": "fgo_426/smug.webp",
+          "thinking": "fgo_426/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8152,7 +8431,8 @@
           "smirk": "fgo_448/smirk.webp",
           "thinking": "fgo_448/thinking.webp",
           "shy": "fgo_448/shy.webp",
-          "frown": "fgo_448/frown.webp"
+          "frown": "fgo_448/frown.webp",
+          "smug": "fgo_448/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8215,7 +8495,9 @@
           "puzzled": "fgo_366/puzzled.webp",
           "smirk": "fgo_366/smirk.webp",
           "shy": "fgo_366/shy.webp",
-          "frown": "fgo_366/frown.webp"
+          "frown": "fgo_366/frown.webp",
+          "smug": "fgo_366/smug.webp",
+          "thinking": "fgo_366/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8247,7 +8529,8 @@
           "puzzled": "fgo_376/puzzled.webp",
           "smug": "fgo_376/smug.webp",
           "shy": "fgo_376/shy.webp",
-          "frown": "fgo_376/frown.webp"
+          "frown": "fgo_376/frown.webp",
+          "smirk": "fgo_376/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8280,7 +8563,8 @@
           "smirk": "fgo_385/smirk.webp",
           "thinking": "fgo_385/thinking.webp",
           "shy": "fgo_385/shy.webp",
-          "frown": "fgo_385/frown.webp"
+          "frown": "fgo_385/frown.webp",
+          "smug": "fgo_385/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8312,7 +8596,9 @@
           "puzzled": "fgo_395/puzzled.webp",
           "smirk": "fgo_395/smirk.webp",
           "thinking": "fgo_395/thinking.webp",
-          "shy": "fgo_395/shy.webp"
+          "shy": "fgo_395/shy.webp",
+          "smug": "fgo_395/smug.webp",
+          "frown": "fgo_395/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8339,7 +8625,8 @@
           "smirk": "fgo_404/smirk.webp",
           "thinking": "fgo_404/thinking.webp",
           "shy": "fgo_404/shy.webp",
-          "frown": "fgo_404/frown.webp"
+          "frown": "fgo_404/frown.webp",
+          "smug": "fgo_404/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8372,7 +8659,8 @@
           "smug": "fgo_418/smug.webp",
           "smirk": "fgo_418/smirk.webp",
           "thinking": "fgo_418/thinking.webp",
-          "shy": "fgo_418/shy.webp"
+          "shy": "fgo_418/shy.webp",
+          "frown": "fgo_418/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8404,7 +8692,9 @@
           "puzzled": "fgo_427/puzzled.webp",
           "smug": "fgo_427/smug.webp",
           "thinking": "fgo_427/thinking.webp",
-          "shy": "fgo_427/shy.webp"
+          "shy": "fgo_427/shy.webp",
+          "smirk": "fgo_427/smirk.webp",
+          "frown": "fgo_427/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8470,7 +8760,8 @@
           "puzzled": "fgo_449/puzzled.webp",
           "smirk": "fgo_449/smirk.webp",
           "thinking": "fgo_449/thinking.webp",
-          "shy": "fgo_449/shy.webp"
+          "shy": "fgo_449/shy.webp",
+          "frown": "fgo_449/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8497,7 +8788,9 @@
           "normal": "fgo_49/normal.webp",
           "sad": "fgo_49/sad.webp",
           "smug": "fgo_49/smug.webp",
-          "smirk": "fgo_49/smirk.webp"
+          "smirk": "fgo_49/smirk.webp",
+          "surprised": "fgo_49/surprised.webp",
+          "frown": "fgo_49/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8629,7 +8922,8 @@
           "smirk": "fgo_386/smirk.webp",
           "thinking": "fgo_386/thinking.webp",
           "shy": "fgo_386/shy.webp",
-          "frown": "fgo_386/frown.webp"
+          "frown": "fgo_386/frown.webp",
+          "puzzled": "fgo_386/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8756,7 +9050,8 @@
           "puzzled": "fgo_439/puzzled.webp",
           "thinking": "fgo_439/thinking.webp",
           "shy": "fgo_439/shy.webp",
-          "frown": "fgo_439/frown.webp"
+          "frown": "fgo_439/frown.webp",
+          "smirk": "fgo_439/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8824,7 +9119,9 @@
           "puzzled": "fgo_378/puzzled.webp",
           "smug": "fgo_378/smug.webp",
           "smirk": "fgo_378/smirk.webp",
-          "thinking": "fgo_378/thinking.webp"
+          "thinking": "fgo_378/thinking.webp",
+          "shy": "fgo_378/shy.webp",
+          "frown": "fgo_378/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8857,7 +9154,8 @@
           "smug": "fgo_387/smug.webp",
           "thinking": "fgo_387/thinking.webp",
           "shy": "fgo_387/shy.webp",
-          "frown": "fgo_387/frown.webp"
+          "frown": "fgo_387/frown.webp",
+          "smirk": "fgo_387/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8957,7 +9255,8 @@
           "puzzled": "fgo_42/puzzled.webp",
           "smirk": "fgo_42/smirk.webp",
           "thinking": "fgo_42/thinking.webp",
-          "frown": "fgo_42/frown.webp"
+          "frown": "fgo_42/frown.webp",
+          "shy": "fgo_42/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -8989,7 +9288,8 @@
           "smug": "fgo_429/smug.webp",
           "thinking": "fgo_429/thinking.webp",
           "shy": "fgo_429/shy.webp",
-          "frown": "fgo_429/frown.webp"
+          "frown": "fgo_429/frown.webp",
+          "puzzled": "fgo_429/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9032,7 +9332,8 @@
           "puzzled": "fgo_450/puzzled.webp",
           "thinking": "fgo_450/thinking.webp",
           "shy": "fgo_450/shy.webp",
-          "frown": "fgo_450/frown.webp"
+          "frown": "fgo_450/frown.webp",
+          "smug": "fgo_450/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9094,7 +9395,8 @@
           "puzzled": "fgo_369/puzzled.webp",
           "smug": "fgo_369/smug.webp",
           "thinking": "fgo_369/thinking.webp",
-          "frown": "fgo_369/frown.webp"
+          "frown": "fgo_369/frown.webp",
+          "smirk": "fgo_369/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9160,7 +9462,8 @@
           "smirk": "fgo_388/smirk.webp",
           "thinking": "fgo_388/thinking.webp",
           "shy": "fgo_388/shy.webp",
-          "frown": "fgo_388/frown.webp"
+          "frown": "fgo_388/frown.webp",
+          "smug": "fgo_388/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9223,7 +9526,10 @@
           "sad": "fgo_407/sad.webp",
           "surprised": "fgo_407/surprised.webp",
           "puzzled": "fgo_407/puzzled.webp",
-          "thinking": "fgo_407/thinking.webp"
+          "thinking": "fgo_407/thinking.webp",
+          "smug": "fgo_407/smug.webp",
+          "shy": "fgo_407/shy.webp",
+          "frown": "fgo_407/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9254,7 +9560,9 @@
           "surprised": "fgo_420/surprised.webp",
           "smug": "fgo_420/smug.webp",
           "thinking": "fgo_420/thinking.webp",
-          "frown": "fgo_420/frown.webp"
+          "frown": "fgo_420/frown.webp",
+          "puzzled": "fgo_420/puzzled.webp",
+          "shy": "fgo_420/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9318,7 +9626,8 @@
           "puzzled": "fgo_440/puzzled.webp",
           "smug": "fgo_440/smug.webp",
           "thinking": "fgo_440/thinking.webp",
-          "frown": "fgo_440/frown.webp"
+          "frown": "fgo_440/frown.webp",
+          "smirk": "fgo_440/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9351,7 +9660,8 @@
           "smug": "fgo_451/smug.webp",
           "thinking": "fgo_451/thinking.webp",
           "shy": "fgo_451/shy.webp",
-          "frown": "fgo_451/frown.webp"
+          "frown": "fgo_451/frown.webp",
+          "smirk": "fgo_451/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9417,7 +9727,8 @@
           "smug": "fgo_37/smug.webp",
           "smirk": "fgo_37/smirk.webp",
           "thinking": "fgo_37/thinking.webp",
-          "shy": "fgo_37/shy.webp"
+          "shy": "fgo_37/shy.webp",
+          "frown": "fgo_37/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9447,7 +9758,9 @@
           "sad": "fgo_38/sad.webp",
           "surprised": "fgo_38/surprised.webp",
           "puzzled": "fgo_38/puzzled.webp",
-          "thinking": "fgo_38/thinking.webp"
+          "thinking": "fgo_38/thinking.webp",
+          "shy": "fgo_38/shy.webp",
+          "frown": "fgo_38/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9621,7 +9934,8 @@
           "surprised": "fgo_441/surprised.webp",
           "smirk": "fgo_441/smirk.webp",
           "shy": "fgo_441/shy.webp",
-          "frown": "fgo_441/frown.webp"
+          "frown": "fgo_441/frown.webp",
+          "puzzled": "fgo_441/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9646,7 +9960,9 @@
           "surprised": "fgo_452/surprised.webp",
           "puzzled": "fgo_452/puzzled.webp",
           "thinking": "fgo_452/thinking.webp",
-          "shy": "fgo_452/shy.webp"
+          "shy": "fgo_452/shy.webp",
+          "smug": "fgo_452/smug.webp",
+          "frown": "fgo_452/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9678,7 +9994,9 @@
           "puzzled": "amakusa_shirou_apocrypha_priest/puzzled.webp",
           "smug": "amakusa_shirou_apocrypha_priest/smug.webp",
           "thinking": "amakusa_shirou_apocrypha_priest/thinking.webp",
-          "frown": "amakusa_shirou_apocrypha_priest/frown.webp"
+          "frown": "amakusa_shirou_apocrypha_priest/frown.webp",
+          "smirk": "amakusa_shirou_apocrypha_priest/smirk.webp",
+          "shy": "amakusa_shirou_apocrypha_priest/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9709,7 +10027,9 @@
           "surprised": "asha_fgo_yuga/surprised.webp",
           "puzzled": "asha_fgo_yuga/puzzled.webp",
           "thinking": "asha_fgo_yuga/thinking.webp",
-          "frown": "asha_fgo_yuga/frown.webp"
+          "frown": "asha_fgo_yuga/frown.webp",
+          "smug": "asha_fgo_yuga/smug.webp",
+          "smirk": "asha_fgo_yuga/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9742,7 +10062,8 @@
           "smug": "atlas_9941730_face/smug.webp",
           "smirk": "atlas_9941730_face/smirk.webp",
           "shy": "atlas_9941730_face/shy.webp",
-          "frown": "atlas_9941730_face/frown.webp"
+          "frown": "atlas_9941730_face/frown.webp",
+          "thinking": "atlas_9941730_face/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9775,7 +10096,8 @@
           "smug": "ayus_paper_moon/smug.webp",
           "thinking": "ayus_paper_moon/thinking.webp",
           "shy": "ayus_paper_moon/shy.webp",
-          "frown": "ayus_paper_moon/frown.webp"
+          "frown": "ayus_paper_moon/frown.webp",
+          "smirk": "ayus_paper_moon/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9835,7 +10157,11 @@
           "happy": "character_uid_164/happy.webp",
           "angry": "character_uid_164/angry.webp",
           "surprised": "character_uid_164/surprised.webp",
-          "frown": "character_uid_164/frown.webp"
+          "frown": "character_uid_164/frown.webp",
+          "puzzled": "character_uid_164/puzzled.webp",
+          "smug": "character_uid_164/smug.webp",
+          "thinking": "character_uid_164/thinking.webp",
+          "shy": "character_uid_164/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9865,7 +10191,9 @@
           "surprised": "claudia_ortensia/surprised.webp",
           "smirk": "claudia_ortensia/smirk.webp",
           "shy": "claudia_ortensia/shy.webp",
-          "frown": "claudia_ortensia/frown.webp"
+          "frown": "claudia_ortensia/frown.webp",
+          "puzzled": "claudia_ortensia/puzzled.webp",
+          "thinking": "claudia_ortensia/thinking.webp"
         }
       },
       "eiri_fumizuka.webp": {
@@ -9909,7 +10237,11 @@
           "sad": "fate_1129_812/sad.webp",
           "surprised": "fate_1129_812/surprised.webp",
           "smug": "fate_1129_812/smug.webp",
-          "shy": "fate_1129_812/shy.webp"
+          "shy": "fate_1129_812/shy.webp",
+          "puzzled": "fate_1129_812/puzzled.webp",
+          "smirk": "fate_1129_812/smirk.webp",
+          "thinking": "fate_1129_812/thinking.webp",
+          "frown": "fate_1129_812/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -9938,7 +10270,8 @@
           "angry": "fate_1129_843/angry.webp",
           "sad": "fate_1129_843/sad.webp",
           "surprised": "fate_1129_843/surprised.webp",
-          "thinking": "fate_1129_843/thinking.webp"
+          "thinking": "fate_1129_843/thinking.webp",
+          "puzzled": "fate_1129_843/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10103,7 +10436,9 @@
           "puzzled": "fgo_128/puzzled.webp",
           "thinking": "fgo_128/thinking.webp",
           "shy": "fgo_128/shy.webp",
-          "frown": "fgo_128/frown.webp"
+          "frown": "fgo_128/frown.webp",
+          "smug": "fgo_128/smug.webp",
+          "smirk": "fgo_128/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10135,7 +10470,8 @@
           "smirk": "fgo_139/smirk.webp",
           "thinking": "fgo_139/thinking.webp",
           "shy": "fgo_139/shy.webp",
-          "frown": "fgo_139/frown.webp"
+          "frown": "fgo_139/frown.webp",
+          "surprised": "fgo_139/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10167,7 +10503,8 @@
           "puzzled": "fgo_156/puzzled.webp",
           "smug": "fgo_156/smug.webp",
           "thinking": "fgo_156/thinking.webp",
-          "shy": "fgo_156/shy.webp"
+          "shy": "fgo_156/shy.webp",
+          "smirk": "fgo_156/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10259,7 +10596,9 @@
           "sad": "fgo_186/sad.webp",
           "surprised": "fgo_186/surprised.webp",
           "thinking": "fgo_186/thinking.webp",
-          "shy": "fgo_186/shy.webp"
+          "shy": "fgo_186/shy.webp",
+          "puzzled": "fgo_186/puzzled.webp",
+          "smug": "fgo_186/smug.webp"
         }
       },
       "fgo_195.webp": {
@@ -10271,7 +10610,9 @@
           "surprised": "fgo_195/surprised.webp",
           "smug": "fgo_195/smug.webp",
           "shy": "fgo_195/shy.webp",
-          "frown": "fgo_195/frown.webp"
+          "frown": "fgo_195/frown.webp",
+          "puzzled": "fgo_195/puzzled.webp",
+          "thinking": "fgo_195/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10332,7 +10673,8 @@
           "surprised": "fgo_219/surprised.webp",
           "smug": "fgo_219/smug.webp",
           "thinking": "fgo_219/thinking.webp",
-          "frown": "fgo_219/frown.webp"
+          "frown": "fgo_219/frown.webp",
+          "puzzled": "fgo_219/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10397,7 +10739,8 @@
           "smug": "fgo_238/smug.webp",
           "thinking": "fgo_238/thinking.webp",
           "shy": "fgo_238/shy.webp",
-          "frown": "fgo_238/frown.webp"
+          "frown": "fgo_238/frown.webp",
+          "smirk": "fgo_238/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10436,7 +10779,8 @@
           "smirk": "fgo_259/smirk.webp",
           "thinking": "fgo_259/thinking.webp",
           "shy": "fgo_259/shy.webp",
-          "frown": "fgo_259/frown.webp"
+          "frown": "fgo_259/frown.webp",
+          "smug": "fgo_259/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10469,7 +10813,8 @@
           "smirk": "fgo_269/smirk.webp",
           "thinking": "fgo_269/thinking.webp",
           "shy": "fgo_269/shy.webp",
-          "frown": "fgo_269/frown.webp"
+          "frown": "fgo_269/frown.webp",
+          "smug": "fgo_269/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10500,7 +10845,9 @@
           "surprised": "fgo_279/surprised.webp",
           "puzzled": "fgo_279/puzzled.webp",
           "thinking": "fgo_279/thinking.webp",
-          "frown": "fgo_279/frown.webp"
+          "frown": "fgo_279/frown.webp",
+          "smug": "fgo_279/smug.webp",
+          "smirk": "fgo_279/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10565,7 +10912,9 @@
           "puzzled": "fgo_298/puzzled.webp",
           "smug": "fgo_298/smug.webp",
           "shy": "fgo_298/shy.webp",
-          "frown": "fgo_298/frown.webp"
+          "frown": "fgo_298/frown.webp",
+          "smirk": "fgo_298/smirk.webp",
+          "thinking": "fgo_298/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10598,7 +10947,8 @@
           "smug": "fgo_308/smug.webp",
           "smirk": "fgo_308/smirk.webp",
           "shy": "fgo_308/shy.webp",
-          "frown": "fgo_308/frown.webp"
+          "frown": "fgo_308/frown.webp",
+          "thinking": "fgo_308/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10663,7 +11013,9 @@
           "smirk": "fgo_33/smirk.webp",
           "thinking": "fgo_33/thinking.webp",
           "shy": "fgo_33/shy.webp",
-          "frown": "fgo_33/frown.webp"
+          "frown": "fgo_33/frown.webp",
+          "puzzled": "fgo_33/puzzled.webp",
+          "smug": "fgo_33/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10891,7 +11243,8 @@
           "smirk": "fgo_129/smirk.webp",
           "thinking": "fgo_129/thinking.webp",
           "shy": "fgo_129/shy.webp",
-          "frown": "fgo_129/frown.webp"
+          "frown": "fgo_129/frown.webp",
+          "smug": "fgo_129/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10923,7 +11276,8 @@
           "smirk": "fgo_140/smirk.webp",
           "thinking": "fgo_140/thinking.webp",
           "shy": "fgo_140/shy.webp",
-          "frown": "fgo_140/frown.webp"
+          "frown": "fgo_140/frown.webp",
+          "puzzled": "fgo_140/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -10980,7 +11334,9 @@
           "smirk": "fgo_166/smirk.webp",
           "thinking": "fgo_166/thinking.webp",
           "shy": "fgo_166/shy.webp",
-          "frown": "fgo_166/frown.webp"
+          "frown": "fgo_166/frown.webp",
+          "angry": "fgo_166/angry.webp",
+          "smug": "fgo_166/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11013,7 +11369,8 @@
           "smirk": "fgo_177/smirk.webp",
           "thinking": "fgo_177/thinking.webp",
           "shy": "fgo_177/shy.webp",
-          "frown": "fgo_177/frown.webp"
+          "frown": "fgo_177/frown.webp",
+          "smug": "fgo_177/smug.webp"
         }
       },
       "fgo_187.webp": {
@@ -11057,7 +11414,9 @@
           "puzzled": "fgo_197/puzzled.webp",
           "smug": "fgo_197/smug.webp",
           "thinking": "fgo_197/thinking.webp",
-          "shy": "fgo_197/shy.webp"
+          "shy": "fgo_197/shy.webp",
+          "smirk": "fgo_197/smirk.webp",
+          "frown": "fgo_197/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11126,7 +11485,9 @@
           "smirk": "fgo_229/smirk.webp",
           "thinking": "fgo_229/thinking.webp",
           "shy": "fgo_229/shy.webp",
-          "frown": "fgo_229/frown.webp"
+          "frown": "fgo_229/frown.webp",
+          "sad": "fgo_229/sad.webp",
+          "smug": "fgo_229/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11191,7 +11552,8 @@
           "smug": "fgo_25/smug.webp",
           "smirk": "fgo_25/smirk.webp",
           "thinking": "fgo_25/thinking.webp",
-          "shy": "fgo_25/shy.webp"
+          "shy": "fgo_25/shy.webp",
+          "frown": "fgo_25/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11322,7 +11684,8 @@
           "smug": "fgo_29/smug.webp",
           "thinking": "fgo_29/thinking.webp",
           "shy": "fgo_29/shy.webp",
-          "frown": "fgo_29/frown.webp"
+          "frown": "fgo_29/frown.webp",
+          "smirk": "fgo_29/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11355,7 +11718,8 @@
           "smug": "fgo_299/smug.webp",
           "smirk": "fgo_299/smirk.webp",
           "thinking": "fgo_299/thinking.webp",
-          "frown": "fgo_299/frown.webp"
+          "frown": "fgo_299/frown.webp",
+          "shy": "fgo_299/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11416,7 +11780,9 @@
           "surprised": "fgo_321/surprised.webp",
           "thinking": "fgo_321/thinking.webp",
           "shy": "fgo_321/shy.webp",
-          "frown": "fgo_321/frown.webp"
+          "frown": "fgo_321/frown.webp",
+          "puzzled": "fgo_321/puzzled.webp",
+          "smug": "fgo_321/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11446,7 +11812,10 @@
           "surprised": "fgo_330/surprised.webp",
           "puzzled": "fgo_330/puzzled.webp",
           "thinking": "fgo_330/thinking.webp",
-          "frown": "fgo_330/frown.webp"
+          "frown": "fgo_330/frown.webp",
+          "angry": "fgo_330/angry.webp",
+          "smug": "fgo_330/smug.webp",
+          "shy": "fgo_330/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11511,7 +11880,8 @@
           "smirk": "fgo_354/smirk.webp",
           "thinking": "fgo_354/thinking.webp",
           "shy": "fgo_354/shy.webp",
-          "frown": "fgo_354/frown.webp"
+          "frown": "fgo_354/frown.webp",
+          "smug": "fgo_354/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11544,7 +11914,8 @@
           "smug": "fate_1129_818/smug.webp",
           "thinking": "fate_1129_818/thinking.webp",
           "shy": "fate_1129_818/shy.webp",
-          "frown": "fate_1129_818/frown.webp"
+          "frown": "fate_1129_818/frown.webp",
+          "smirk": "fate_1129_818/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11575,7 +11946,8 @@
           "surprised": "fate_1129_845/surprised.webp",
           "thinking": "fate_1129_845/thinking.webp",
           "shy": "fate_1129_845/shy.webp",
-          "frown": "fate_1129_845/frown.webp"
+          "frown": "fate_1129_845/frown.webp",
+          "puzzled": "fate_1129_845/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11608,7 +11980,8 @@
           "smug": "fate_1129_921/smug.webp",
           "smirk": "fate_1129_921/smirk.webp",
           "shy": "fate_1129_921/shy.webp",
-          "frown": "fate_1129_921/frown.webp"
+          "frown": "fate_1129_921/frown.webp",
+          "thinking": "fate_1129_921/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11639,7 +12012,9 @@
           "surprised": "fate_1129_930/surprised.webp",
           "thinking": "fate_1129_930/thinking.webp",
           "shy": "fate_1129_930/shy.webp",
-          "frown": "fate_1129_930/frown.webp"
+          "frown": "fate_1129_930/frown.webp",
+          "puzzled": "fate_1129_930/puzzled.webp",
+          "smirk": "fate_1129_930/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11672,7 +12047,8 @@
           "smug": "fgo_101/smug.webp",
           "smirk": "fgo_101/smirk.webp",
           "shy": "fgo_101/shy.webp",
-          "frown": "fgo_101/frown.webp"
+          "frown": "fgo_101/frown.webp",
+          "thinking": "fgo_101/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11700,7 +12076,9 @@
           "happy": "fgo_117/happy.webp",
           "sad": "fgo_117/sad.webp",
           "surprised": "fgo_117/surprised.webp",
-          "smirk": "fgo_117/smirk.webp"
+          "smirk": "fgo_117/smirk.webp",
+          "puzzled": "fgo_117/puzzled.webp",
+          "frown": "fgo_117/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11732,7 +12110,8 @@
           "smirk": "fgo_13/smirk.webp",
           "thinking": "fgo_13/thinking.webp",
           "shy": "fgo_13/shy.webp",
-          "frown": "fgo_13/frown.webp"
+          "frown": "fgo_13/frown.webp",
+          "sad": "fgo_13/sad.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11763,7 +12142,10 @@
           "smug": "fgo_141/smug.webp",
           "thinking": "fgo_141/thinking.webp",
           "shy": "fgo_141/shy.webp",
-          "frown": "fgo_141/frown.webp"
+          "frown": "fgo_141/frown.webp",
+          "angry": "fgo_141/angry.webp",
+          "puzzled": "fgo_141/puzzled.webp",
+          "smirk": "fgo_141/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11897,7 +12279,8 @@
           "smirk": "fgo_198/smirk.webp",
           "thinking": "fgo_198/thinking.webp",
           "shy": "fgo_198/shy.webp",
-          "frown": "fgo_198/frown.webp"
+          "frown": "fgo_198/frown.webp",
+          "sad": "fgo_198/sad.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11927,7 +12310,9 @@
           "puzzled": "fgo_210/puzzled.webp",
           "smug": "fgo_210/smug.webp",
           "thinking": "fgo_210/thinking.webp",
-          "frown": "fgo_210/frown.webp"
+          "frown": "fgo_210/frown.webp",
+          "smirk": "fgo_210/smirk.webp",
+          "shy": "fgo_210/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -11953,7 +12338,8 @@
           "puzzled": "fgo_220/puzzled.webp",
           "smug": "fgo_220/smug.webp",
           "thinking": "fgo_220/thinking.webp",
-          "frown": "fgo_220/frown.webp"
+          "frown": "fgo_220/frown.webp",
+          "shy": "fgo_220/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12016,7 +12402,9 @@
           "smug": "fgo_241/smug.webp",
           "thinking": "fgo_241/thinking.webp",
           "shy": "fgo_241/shy.webp",
-          "frown": "fgo_241/frown.webp"
+          "frown": "fgo_241/frown.webp",
+          "angry": "fgo_241/angry.webp",
+          "puzzled": "fgo_241/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12112,7 +12500,8 @@
           "smirk": "fgo_270/smirk.webp",
           "thinking": "fgo_270/thinking.webp",
           "shy": "fgo_270/shy.webp",
-          "frown": "fgo_270/frown.webp"
+          "frown": "fgo_270/frown.webp",
+          "smug": "fgo_270/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12143,7 +12532,8 @@
           "smug": "fgo_280/smug.webp",
           "smirk": "fgo_280/smirk.webp",
           "shy": "fgo_280/shy.webp",
-          "frown": "fgo_280/frown.webp"
+          "frown": "fgo_280/frown.webp",
+          "puzzled": "fgo_280/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12175,7 +12565,9 @@
           "smug": "fgo_290/smug.webp",
           "thinking": "fgo_290/thinking.webp",
           "shy": "fgo_290/shy.webp",
-          "frown": "fgo_290/frown.webp"
+          "frown": "fgo_290/frown.webp",
+          "angry": "fgo_290/angry.webp",
+          "smirk": "fgo_290/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12207,7 +12599,9 @@
           "puzzled": "fgo_30/puzzled.webp",
           "smirk": "fgo_30/smirk.webp",
           "shy": "fgo_30/shy.webp",
-          "frown": "fgo_30/frown.webp"
+          "frown": "fgo_30/frown.webp",
+          "smug": "fgo_30/smug.webp",
+          "thinking": "fgo_30/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12240,7 +12634,8 @@
           "smirk": "fgo_311/smirk.webp",
           "thinking": "fgo_311/thinking.webp",
           "shy": "fgo_311/shy.webp",
-          "frown": "fgo_311/frown.webp"
+          "frown": "fgo_311/frown.webp",
+          "angry": "fgo_311/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12272,7 +12667,8 @@
           "smug": "fgo_322/smug.webp",
           "thinking": "fgo_322/thinking.webp",
           "shy": "fgo_322/shy.webp",
-          "frown": "fgo_322/frown.webp"
+          "frown": "fgo_322/frown.webp",
+          "angry": "fgo_322/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12304,7 +12700,8 @@
           "puzzled": "fgo_331/puzzled.webp",
           "smirk": "fgo_331/smirk.webp",
           "thinking": "fgo_331/thinking.webp",
-          "frown": "fgo_331/frown.webp"
+          "frown": "fgo_331/frown.webp",
+          "shy": "fgo_331/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12401,7 +12798,8 @@
           "puzzled": "fate_1129_819/puzzled.webp",
           "smirk": "fate_1129_819/smirk.webp",
           "thinking": "fate_1129_819/thinking.webp",
-          "frown": "fate_1129_819/frown.webp"
+          "frown": "fate_1129_819/frown.webp",
+          "smug": "fate_1129_819/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12459,7 +12857,8 @@
           "smirk": "fate_1129_922/smirk.webp",
           "thinking": "fate_1129_922/thinking.webp",
           "shy": "fate_1129_922/shy.webp",
-          "frown": "fate_1129_922/frown.webp"
+          "frown": "fate_1129_922/frown.webp",
+          "smug": "fate_1129_922/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12492,7 +12891,8 @@
           "smirk": "fate_1129_931/smirk.webp",
           "thinking": "fate_1129_931/thinking.webp",
           "shy": "fate_1129_931/shy.webp",
-          "frown": "fate_1129_931/frown.webp"
+          "frown": "fate_1129_931/frown.webp",
+          "smug": "fate_1129_931/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12587,7 +12987,9 @@
           "smirk": "fgo_130/smirk.webp",
           "thinking": "fgo_130/thinking.webp",
           "shy": "fgo_130/shy.webp",
-          "frown": "fgo_130/frown.webp"
+          "frown": "fgo_130/frown.webp",
+          "happy": "fgo_130/happy.webp",
+          "angry": "fgo_130/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12615,7 +13017,9 @@
           "happy": "fgo_144/happy.webp",
           "angry": "fgo_144/angry.webp",
           "surprised": "fgo_144/surprised.webp",
-          "puzzled": "fgo_144/puzzled.webp"
+          "puzzled": "fgo_144/puzzled.webp",
+          "sad": "fgo_144/sad.webp",
+          "shy": "fgo_144/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12680,7 +13084,8 @@
           "puzzled": "fgo_169/puzzled.webp",
           "thinking": "fgo_169/thinking.webp",
           "shy": "fgo_169/shy.webp",
-          "frown": "fgo_169/frown.webp"
+          "frown": "fgo_169/frown.webp",
+          "smug": "fgo_169/smug.webp"
         }
       },
       "fgo_179.webp": {
@@ -12694,7 +13099,8 @@
           "smug": "fgo_179/smug.webp",
           "thinking": "fgo_179/thinking.webp",
           "shy": "fgo_179/shy.webp",
-          "frown": "fgo_179/frown.webp"
+          "frown": "fgo_179/frown.webp",
+          "smirk": "fgo_179/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12793,7 +13199,8 @@
           "smug": "fgo_211/smug.webp",
           "thinking": "fgo_211/thinking.webp",
           "shy": "fgo_211/shy.webp",
-          "frown": "fgo_211/frown.webp"
+          "frown": "fgo_211/frown.webp",
+          "smirk": "fgo_211/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12856,7 +13263,8 @@
           "surprised": "fgo_231/surprised.webp",
           "puzzled": "fgo_231/puzzled.webp",
           "smug": "fgo_231/smug.webp",
-          "thinking": "fgo_231/thinking.webp"
+          "thinking": "fgo_231/thinking.webp",
+          "frown": "fgo_231/frown.webp"
         }
       },
       "fgo_242.webp": {
@@ -12868,7 +13276,9 @@
           "smirk": "fgo_242/smirk.webp",
           "thinking": "fgo_242/thinking.webp",
           "shy": "fgo_242/shy.webp",
-          "frown": "fgo_242/frown.webp"
+          "frown": "fgo_242/frown.webp",
+          "angry": "fgo_242/angry.webp",
+          "puzzled": "fgo_242/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12904,7 +13314,10 @@
           "smirk": "fgo_261/smirk.webp",
           "thinking": "fgo_261/thinking.webp",
           "shy": "fgo_261/shy.webp",
-          "frown": "fgo_261/frown.webp"
+          "frown": "fgo_261/frown.webp",
+          "sad": "fgo_261/sad.webp",
+          "puzzled": "fgo_261/puzzled.webp",
+          "smug": "fgo_261/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12936,7 +13349,9 @@
           "puzzled": "fgo_271/puzzled.webp",
           "smug": "fgo_271/smug.webp",
           "smirk": "fgo_271/smirk.webp",
-          "thinking": "fgo_271/thinking.webp"
+          "thinking": "fgo_271/thinking.webp",
+          "shy": "fgo_271/shy.webp",
+          "frown": "fgo_271/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -12968,7 +13383,8 @@
           "puzzled": "fgo_281/puzzled.webp",
           "thinking": "fgo_281/thinking.webp",
           "shy": "fgo_281/shy.webp",
-          "frown": "fgo_281/frown.webp"
+          "frown": "fgo_281/frown.webp",
+          "smug": "fgo_281/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13001,7 +13417,8 @@
           "smirk": "fgo_291/smirk.webp",
           "thinking": "fgo_291/thinking.webp",
           "shy": "fgo_291/shy.webp",
-          "frown": "fgo_291/frown.webp"
+          "frown": "fgo_291/frown.webp",
+          "puzzled": "fgo_291/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13032,7 +13449,9 @@
           "puzzled": "fgo_300/puzzled.webp",
           "smirk": "fgo_300/smirk.webp",
           "thinking": "fgo_300/thinking.webp",
-          "shy": "fgo_300/shy.webp"
+          "shy": "fgo_300/shy.webp",
+          "happy": "fgo_300/happy.webp",
+          "smug": "fgo_300/smug.webp"
         }
       },
       "fgo_312.webp": {
@@ -13042,7 +13461,11 @@
           "sad": "fgo_312/sad.webp",
           "surprised": "fgo_312/surprised.webp",
           "smirk": "fgo_312/smirk.webp",
-          "frown": "fgo_312/frown.webp"
+          "frown": "fgo_312/frown.webp",
+          "happy": "fgo_312/happy.webp",
+          "puzzled": "fgo_312/puzzled.webp",
+          "thinking": "fgo_312/thinking.webp",
+          "shy": "fgo_312/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13074,7 +13497,9 @@
           "puzzled": "fgo_323/puzzled.webp",
           "smirk": "fgo_323/smirk.webp",
           "thinking": "fgo_323/thinking.webp",
-          "frown": "fgo_323/frown.webp"
+          "frown": "fgo_323/frown.webp",
+          "smug": "fgo_323/smug.webp",
+          "shy": "fgo_323/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13105,7 +13530,9 @@
           "surprised": "fgo_332/surprised.webp",
           "thinking": "fgo_332/thinking.webp",
           "shy": "fgo_332/shy.webp",
-          "frown": "fgo_332/frown.webp"
+          "frown": "fgo_332/frown.webp",
+          "smug": "fgo_332/smug.webp",
+          "smirk": "fgo_332/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13135,7 +13562,9 @@
           "sad": "fgo_345/sad.webp",
           "surprised": "fgo_345/surprised.webp",
           "puzzled": "fgo_345/puzzled.webp",
-          "frown": "fgo_345/frown.webp"
+          "frown": "fgo_345/frown.webp",
+          "thinking": "fgo_345/thinking.webp",
+          "shy": "fgo_345/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13198,7 +13627,9 @@
           "surprised": "fate_1129_834/surprised.webp",
           "puzzled": "fate_1129_834/puzzled.webp",
           "smirk": "fate_1129_834/smirk.webp",
-          "shy": "fate_1129_834/shy.webp"
+          "shy": "fate_1129_834/shy.webp",
+          "smug": "fate_1129_834/smug.webp",
+          "thinking": "fate_1129_834/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13231,7 +13662,8 @@
           "smirk": "fate_1129_847/smirk.webp",
           "thinking": "fate_1129_847/thinking.webp",
           "shy": "fate_1129_847/shy.webp",
-          "frown": "fate_1129_847/frown.webp"
+          "frown": "fate_1129_847/frown.webp",
+          "angry": "fate_1129_847/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13295,7 +13727,9 @@
           "surprised": "fate_1129_932/surprised.webp",
           "puzzled": "fate_1129_932/puzzled.webp",
           "thinking": "fate_1129_932/thinking.webp",
-          "frown": "fate_1129_932/frown.webp"
+          "frown": "fate_1129_932/frown.webp",
+          "smug": "fate_1129_932/smug.webp",
+          "smirk": "fate_1129_932/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13341,7 +13775,8 @@
           "smug": "fgo_120/smug.webp",
           "thinking": "fgo_120/thinking.webp",
           "shy": "fgo_120/shy.webp",
-          "frown": "fgo_120/frown.webp"
+          "frown": "fgo_120/frown.webp",
+          "angry": "fgo_120/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13373,7 +13808,9 @@
           "smug": "fgo_132/smug.webp",
           "thinking": "fgo_132/thinking.webp",
           "shy": "fgo_132/shy.webp",
-          "frown": "fgo_132/frown.webp"
+          "frown": "fgo_132/frown.webp",
+          "angry": "fgo_132/angry.webp",
+          "smirk": "fgo_132/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13404,7 +13841,9 @@
           "surprised": "fgo_146/surprised.webp",
           "thinking": "fgo_146/thinking.webp",
           "shy": "fgo_146/shy.webp",
-          "frown": "fgo_146/frown.webp"
+          "frown": "fgo_146/frown.webp",
+          "smug": "fgo_146/smug.webp",
+          "smirk": "fgo_146/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13469,7 +13908,8 @@
           "smug": "fgo_170/smug.webp",
           "thinking": "fgo_170/thinking.webp",
           "shy": "fgo_170/shy.webp",
-          "frown": "fgo_170/frown.webp"
+          "frown": "fgo_170/frown.webp",
+          "angry": "fgo_170/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13535,7 +13975,9 @@
           "smug": "fgo_19/smug.webp",
           "smirk": "fgo_19/smirk.webp",
           "shy": "fgo_19/shy.webp",
-          "frown": "fgo_19/frown.webp"
+          "frown": "fgo_19/frown.webp",
+          "puzzled": "fgo_19/puzzled.webp",
+          "thinking": "fgo_19/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13564,7 +14006,10 @@
           "angry": "fgo_200/angry.webp",
           "sad": "fgo_200/sad.webp",
           "surprised": "fgo_200/surprised.webp",
-          "puzzled": "fgo_200/puzzled.webp"
+          "puzzled": "fgo_200/puzzled.webp",
+          "thinking": "fgo_200/thinking.webp",
+          "shy": "fgo_200/shy.webp",
+          "frown": "fgo_200/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13621,7 +14066,10 @@
       "fgo_222.webp": {
         "exprs": {
           "normal": "fgo_222/normal.webp",
-          "sad": "fgo_222/sad.webp"
+          "sad": "fgo_222/sad.webp",
+          "happy": "fgo_222/happy.webp",
+          "angry": "fgo_222/angry.webp",
+          "surprised": "fgo_222/surprised.webp"
         }
       },
       "fgo_232.webp": {
@@ -13699,7 +14147,8 @@
           "smug": "fgo_252/smug.webp",
           "smirk": "fgo_252/smirk.webp",
           "thinking": "fgo_252/thinking.webp",
-          "shy": "fgo_252/shy.webp"
+          "shy": "fgo_252/shy.webp",
+          "puzzled": "fgo_252/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13731,7 +14180,9 @@
           "puzzled": "fgo_262/puzzled.webp",
           "smirk": "fgo_262/smirk.webp",
           "thinking": "fgo_262/thinking.webp",
-          "frown": "fgo_262/frown.webp"
+          "frown": "fgo_262/frown.webp",
+          "smug": "fgo_262/smug.webp",
+          "shy": "fgo_262/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13792,7 +14243,11 @@
           "angry": "fgo_282/angry.webp",
           "sad": "fgo_282/sad.webp",
           "surprised": "fgo_282/surprised.webp",
-          "smug": "fgo_282/smug.webp"
+          "smug": "fgo_282/smug.webp",
+          "happy": "fgo_282/happy.webp",
+          "puzzled": "fgo_282/puzzled.webp",
+          "smirk": "fgo_282/smirk.webp",
+          "thinking": "fgo_282/thinking.webp"
         }
       },
       "fgo_292.webp": {
@@ -13804,7 +14259,10 @@
           "puzzled": "fgo_292/puzzled.webp",
           "thinking": "fgo_292/thinking.webp",
           "shy": "fgo_292/shy.webp",
-          "frown": "fgo_292/frown.webp"
+          "frown": "fgo_292/frown.webp",
+          "surprised": "fgo_292/surprised.webp",
+          "smug": "fgo_292/smug.webp",
+          "smirk": "fgo_292/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13927,7 +14385,8 @@
           "puzzled": "fgo_334/puzzled.webp",
           "smug": "fgo_334/smug.webp",
           "thinking": "fgo_334/thinking.webp",
-          "frown": "fgo_334/frown.webp"
+          "frown": "fgo_334/frown.webp",
+          "shy": "fgo_334/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -13959,7 +14418,8 @@
           "puzzled": "fgo_346/puzzled.webp",
           "smug": "fgo_346/smug.webp",
           "thinking": "fgo_346/thinking.webp",
-          "shy": "fgo_346/shy.webp"
+          "shy": "fgo_346/shy.webp",
+          "smirk": "fgo_346/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14053,7 +14513,10 @@
           "surprised": "fate_1129_848/surprised.webp",
           "smug": "fate_1129_848/smug.webp",
           "smirk": "fate_1129_848/smirk.webp",
-          "shy": "fate_1129_848/shy.webp"
+          "shy": "fate_1129_848/shy.webp",
+          "angry": "fate_1129_848/angry.webp",
+          "puzzled": "fate_1129_848/puzzled.webp",
+          "thinking": "fate_1129_848/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14120,7 +14583,8 @@
           "smug": "fate_1129_933/smug.webp",
           "smirk": "fate_1129_933/smirk.webp",
           "thinking": "fate_1129_933/thinking.webp",
-          "frown": "fate_1129_933/frown.webp"
+          "frown": "fate_1129_933/frown.webp",
+          "shy": "fate_1129_933/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14153,7 +14617,8 @@
           "smug": "fgo_104/smug.webp",
           "smirk": "fgo_104/smirk.webp",
           "shy": "fgo_104/shy.webp",
-          "frown": "fgo_104/frown.webp"
+          "frown": "fgo_104/frown.webp",
+          "thinking": "fgo_104/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14282,7 +14747,9 @@
           "sad": "fgo_160/sad.webp",
           "surprised": "fgo_160/surprised.webp",
           "thinking": "fgo_160/thinking.webp",
-          "frown": "fgo_160/frown.webp"
+          "frown": "fgo_160/frown.webp",
+          "puzzled": "fgo_160/puzzled.webp",
+          "shy": "fgo_160/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14314,7 +14781,9 @@
           "puzzled": "fgo_171/puzzled.webp",
           "thinking": "fgo_171/thinking.webp",
           "shy": "fgo_171/shy.webp",
-          "frown": "fgo_171/frown.webp"
+          "frown": "fgo_171/frown.webp",
+          "smug": "fgo_171/smug.webp",
+          "smirk": "fgo_171/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14340,7 +14809,14 @@
         "exprs": {
           "normal": "fgo_180/normal.webp",
           "sad": "fgo_180/sad.webp",
-          "shy": "fgo_180/shy.webp"
+          "shy": "fgo_180/shy.webp",
+          "happy": "fgo_180/happy.webp",
+          "angry": "fgo_180/angry.webp",
+          "surprised": "fgo_180/surprised.webp",
+          "puzzled": "fgo_180/puzzled.webp",
+          "smug": "fgo_180/smug.webp",
+          "thinking": "fgo_180/thinking.webp",
+          "frown": "fgo_180/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14370,7 +14846,10 @@
           "sad": "fgo_190/sad.webp",
           "thinking": "fgo_190/thinking.webp",
           "shy": "fgo_190/shy.webp",
-          "frown": "fgo_190/frown.webp"
+          "frown": "fgo_190/frown.webp",
+          "surprised": "fgo_190/surprised.webp",
+          "puzzled": "fgo_190/puzzled.webp",
+          "smug": "fgo_190/smug.webp"
         }
       },
       "fgo_201.webp": {
@@ -14412,7 +14891,10 @@
           "angry": "fgo_213/angry.webp",
           "sad": "fgo_213/sad.webp",
           "surprised": "fgo_213/surprised.webp",
-          "smirk": "fgo_213/smirk.webp"
+          "smirk": "fgo_213/smirk.webp",
+          "smug": "fgo_213/smug.webp",
+          "thinking": "fgo_213/thinking.webp",
+          "shy": "fgo_213/shy.webp"
         }
       },
       "fgo_223.webp": {
@@ -14424,7 +14906,9 @@
           "puzzled": "fgo_223/puzzled.webp",
           "smug": "fgo_223/smug.webp",
           "thinking": "fgo_223/thinking.webp",
-          "frown": "fgo_223/frown.webp"
+          "frown": "fgo_223/frown.webp",
+          "angry": "fgo_223/angry.webp",
+          "shy": "fgo_223/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14457,7 +14941,8 @@
           "smug": "fgo_233/smug.webp",
           "smirk": "fgo_233/smirk.webp",
           "thinking": "fgo_233/thinking.webp",
-          "shy": "fgo_233/shy.webp"
+          "shy": "fgo_233/shy.webp",
+          "frown": "fgo_233/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14483,7 +14968,10 @@
         "exprs": {
           "normal": "fgo_244/normal.webp",
           "sad": "fgo_244/sad.webp",
-          "shy": "fgo_244/shy.webp"
+          "shy": "fgo_244/shy.webp",
+          "angry": "fgo_244/angry.webp",
+          "surprised": "fgo_244/surprised.webp",
+          "frown": "fgo_244/frown.webp"
         }
       },
       "fgo_254.webp": {
@@ -14589,7 +15077,9 @@
           "smug": "fgo_283/smug.webp",
           "thinking": "fgo_283/thinking.webp",
           "shy": "fgo_283/shy.webp",
-          "frown": "fgo_283/frown.webp"
+          "frown": "fgo_283/frown.webp",
+          "puzzled": "fgo_283/puzzled.webp",
+          "smirk": "fgo_283/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14622,7 +15112,8 @@
           "smug": "fgo_293/smug.webp",
           "thinking": "fgo_293/thinking.webp",
           "shy": "fgo_293/shy.webp",
-          "frown": "fgo_293/frown.webp"
+          "frown": "fgo_293/frown.webp",
+          "smirk": "fgo_293/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14651,7 +15142,8 @@
           "angry": "fgo_303/angry.webp",
           "sad": "fgo_303/sad.webp",
           "surprised": "fgo_303/surprised.webp",
-          "shy": "fgo_303/shy.webp"
+          "shy": "fgo_303/shy.webp",
+          "frown": "fgo_303/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14682,7 +15174,10 @@
           "smug": "fgo_314/smug.webp",
           "thinking": "fgo_314/thinking.webp",
           "shy": "fgo_314/shy.webp",
-          "frown": "fgo_314/frown.webp"
+          "frown": "fgo_314/frown.webp",
+          "surprised": "fgo_314/surprised.webp",
+          "puzzled": "fgo_314/puzzled.webp",
+          "smirk": "fgo_314/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14746,7 +15241,8 @@
           "puzzled": "fgo_336/puzzled.webp",
           "smirk": "fgo_336/smirk.webp",
           "thinking": "fgo_336/thinking.webp",
-          "frown": "fgo_336/frown.webp"
+          "frown": "fgo_336/frown.webp",
+          "shy": "fgo_336/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14776,7 +15272,8 @@
           "sad": "fgo_347/sad.webp",
           "surprised": "fgo_347/surprised.webp",
           "puzzled": "fgo_347/puzzled.webp",
-          "thinking": "fgo_347/thinking.webp"
+          "thinking": "fgo_347/thinking.webp",
+          "shy": "fgo_347/shy.webp"
         }
       },
       "character_uid_170.webp": {
@@ -14817,7 +15314,8 @@
           "sad": "daybit_sem_void_fgo/sad.webp",
           "surprised": "daybit_sem_void_fgo/surprised.webp",
           "thinking": "daybit_sem_void_fgo/thinking.webp",
-          "frown": "daybit_sem_void_fgo/frown.webp"
+          "frown": "daybit_sem_void_fgo/frown.webp",
+          "puzzled": "daybit_sem_void_fgo/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14848,7 +15346,9 @@
           "surprised": "fate_1129_807/surprised.webp",
           "puzzled": "fate_1129_807/puzzled.webp",
           "shy": "fate_1129_807/shy.webp",
-          "frown": "fate_1129_807/frown.webp"
+          "frown": "fate_1129_807/frown.webp",
+          "smug": "fate_1129_807/smug.webp",
+          "thinking": "fate_1129_807/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -14913,7 +15413,9 @@
           "surprised": "fate_1129_850/surprised.webp",
           "puzzled": "fate_1129_850/puzzled.webp",
           "smirk": "fate_1129_850/smirk.webp",
-          "frown": "fate_1129_850/frown.webp"
+          "frown": "fate_1129_850/frown.webp",
+          "thinking": "fate_1129_850/thinking.webp",
+          "shy": "fate_1129_850/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15012,7 +15514,9 @@
           "puzzled": "fgo_105/puzzled.webp",
           "smug": "fgo_105/smug.webp",
           "thinking": "fgo_105/thinking.webp",
-          "shy": "fgo_105/shy.webp"
+          "shy": "fgo_105/shy.webp",
+          "smirk": "fgo_105/smirk.webp",
+          "frown": "fgo_105/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15078,7 +15582,8 @@
           "smug": "fgo_134/smug.webp",
           "thinking": "fgo_134/thinking.webp",
           "shy": "fgo_134/shy.webp",
-          "frown": "fgo_134/frown.webp"
+          "frown": "fgo_134/frown.webp",
+          "smirk": "fgo_134/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15224,7 +15729,10 @@
           "surprised": "fgo_191/surprised.webp",
           "puzzled": "fgo_191/puzzled.webp",
           "smug": "fgo_191/smug.webp",
-          "smirk": "fgo_191/smirk.webp"
+          "smirk": "fgo_191/smirk.webp",
+          "sad": "fgo_191/sad.webp",
+          "thinking": "fgo_191/thinking.webp",
+          "frown": "fgo_191/frown.webp"
         }
       },
       "fgo_202.webp": {
@@ -15264,7 +15772,10 @@
           "surprised": "fgo_215/surprised.webp",
           "smug": "fgo_215/smug.webp",
           "smirk": "fgo_215/smirk.webp",
-          "frown": "fgo_215/frown.webp"
+          "frown": "fgo_215/frown.webp",
+          "happy": "fgo_215/happy.webp",
+          "puzzled": "fgo_215/puzzled.webp",
+          "thinking": "fgo_215/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15295,7 +15806,10 @@
           "smug": "fgo_224/smug.webp",
           "smirk": "fgo_224/smirk.webp",
           "thinking": "fgo_224/thinking.webp",
-          "shy": "fgo_224/shy.webp"
+          "shy": "fgo_224/shy.webp",
+          "angry": "fgo_224/angry.webp",
+          "surprised": "fgo_224/surprised.webp",
+          "frown": "fgo_224/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15325,7 +15839,9 @@
           "puzzled": "fgo_234/puzzled.webp",
           "smug": "fgo_234/smug.webp",
           "smirk": "fgo_234/smirk.webp",
-          "frown": "fgo_234/frown.webp"
+          "frown": "fgo_234/frown.webp",
+          "happy": "fgo_234/happy.webp",
+          "thinking": "fgo_234/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15357,7 +15873,8 @@
           "puzzled": "fgo_245/puzzled.webp",
           "smug": "fgo_245/smug.webp",
           "thinking": "fgo_245/thinking.webp",
-          "shy": "fgo_245/shy.webp"
+          "shy": "fgo_245/shy.webp",
+          "frown": "fgo_245/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15389,7 +15906,8 @@
           "puzzled": "fgo_255/puzzled.webp",
           "thinking": "fgo_255/thinking.webp",
           "shy": "fgo_255/shy.webp",
-          "frown": "fgo_255/frown.webp"
+          "frown": "fgo_255/frown.webp",
+          "smug": "fgo_255/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15453,7 +15971,8 @@
           "smirk": "fgo_274/smirk.webp",
           "thinking": "fgo_274/thinking.webp",
           "shy": "fgo_274/shy.webp",
-          "frown": "fgo_274/frown.webp"
+          "frown": "fgo_274/frown.webp",
+          "smug": "fgo_274/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15486,7 +16005,8 @@
           "smug": "fgo_285/smug.webp",
           "smirk": "fgo_285/smirk.webp",
           "thinking": "fgo_285/thinking.webp",
-          "shy": "fgo_285/shy.webp"
+          "shy": "fgo_285/shy.webp",
+          "frown": "fgo_285/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15582,7 +16102,9 @@
           "smug": "fgo_315/smug.webp",
           "smirk": "fgo_315/smirk.webp",
           "thinking": "fgo_315/thinking.webp",
-          "frown": "fgo_315/frown.webp"
+          "frown": "fgo_315/frown.webp",
+          "angry": "fgo_315/angry.webp",
+          "shy": "fgo_315/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15645,7 +16167,9 @@
           "puzzled": "fgo_338/puzzled.webp",
           "thinking": "fgo_338/thinking.webp",
           "shy": "fgo_338/shy.webp",
-          "frown": "fgo_338/frown.webp"
+          "frown": "fgo_338/frown.webp",
+          "angry": "fgo_338/angry.webp",
+          "smug": "fgo_338/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15806,7 +16330,8 @@
           "puzzled": "uryuu_ryuunosuke/puzzled.webp",
           "smug": "uryuu_ryuunosuke/smug.webp",
           "thinking": "uryuu_ryuunosuke/thinking.webp",
-          "shy": "uryuu_ryuunosuke/shy.webp"
+          "shy": "uryuu_ryuunosuke/shy.webp",
+          "frown": "uryuu_ryuunosuke/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15837,7 +16362,8 @@
           "surprised": "yurihiko_tokitsuki/surprised.webp",
           "puzzled": "yurihiko_tokitsuki/puzzled.webp",
           "thinking": "yurihiko_tokitsuki/thinking.webp",
-          "frown": "yurihiko_tokitsuki/frown.webp"
+          "frown": "yurihiko_tokitsuki/frown.webp",
+          "smug": "yurihiko_tokitsuki/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15897,7 +16423,8 @@
           "puzzled": "izcalli_fgo/puzzled.webp",
           "smug": "izcalli_fgo/smug.webp",
           "thinking": "izcalli_fgo/thinking.webp",
-          "frown": "izcalli_fgo/frown.webp"
+          "frown": "izcalli_fgo/frown.webp",
+          "shy": "izcalli_fgo/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15952,7 +16479,9 @@
           "surprised": "fgo_91/surprised.webp",
           "puzzled": "fgo_91/puzzled.webp",
           "smirk": "fgo_91/smirk.webp",
-          "frown": "fgo_91/frown.webp"
+          "frown": "fgo_91/frown.webp",
+          "smug": "fgo_91/smug.webp",
+          "thinking": "fgo_91/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -15981,7 +16510,10 @@
           "sad": "frankenstein/sad.webp",
           "surprised": "frankenstein/surprised.webp",
           "smug": "frankenstein/smug.webp",
-          "frown": "frankenstein/frown.webp"
+          "frown": "frankenstein/frown.webp",
+          "angry": "frankenstein/angry.webp",
+          "puzzled": "frankenstein/puzzled.webp",
+          "thinking": "frankenstein/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16013,7 +16545,9 @@
           "puzzled": "han_xin_lostbelt3_reference_1109_v2/puzzled.webp",
           "smug": "han_xin_lostbelt3_reference_1109_v2/smug.webp",
           "thinking": "han_xin_lostbelt3_reference_1109_v2/thinking.webp",
-          "frown": "han_xin_lostbelt3_reference_1109_v2/frown.webp"
+          "frown": "han_xin_lostbelt3_reference_1109_v2/frown.webp",
+          "smirk": "han_xin_lostbelt3_reference_1109_v2/smirk.webp",
+          "shy": "han_xin_lostbelt3_reference_1109_v2/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16045,7 +16579,8 @@
           "puzzled": "hibino_hibiki_alterego/puzzled.webp",
           "smirk": "hibino_hibiki_alterego/smirk.webp",
           "thinking": "hibino_hibiki_alterego/thinking.webp",
-          "shy": "hibino_hibiki_alterego/shy.webp"
+          "shy": "hibino_hibiki_alterego/shy.webp",
+          "frown": "hibino_hibiki_alterego/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16077,7 +16612,8 @@
           "smug": "katia_campbell/smug.webp",
           "thinking": "katia_campbell/thinking.webp",
           "shy": "katia_campbell/shy.webp",
-          "frown": "katia_campbell/frown.webp"
+          "frown": "katia_campbell/frown.webp",
+          "smirk": "katia_campbell/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16109,7 +16645,9 @@
           "puzzled": "kiyohime/puzzled.webp",
           "smug": "kiyohime/smug.webp",
           "thinking": "kiyohime/thinking.webp",
-          "shy": "kiyohime/shy.webp"
+          "shy": "kiyohime/shy.webp",
+          "smirk": "kiyohime/smirk.webp",
+          "frown": "kiyohime/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16141,7 +16679,8 @@
           "puzzled": "lugh_beowulf/puzzled.webp",
           "smirk": "lugh_beowulf/smirk.webp",
           "thinking": "lugh_beowulf/thinking.webp",
-          "shy": "lugh_beowulf/shy.webp"
+          "shy": "lugh_beowulf/shy.webp",
+          "smug": "lugh_beowulf/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16204,7 +16743,10 @@
           "surprised": "miyubrother/surprised.webp",
           "puzzled": "miyubrother/puzzled.webp",
           "smug": "miyubrother/smug.webp",
-          "thinking": "miyubrother/thinking.webp"
+          "thinking": "miyubrother/thinking.webp",
+          "smirk": "miyubrother/smirk.webp",
+          "shy": "miyubrother/shy.webp",
+          "frown": "miyubrother/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16236,7 +16778,9 @@
           "smug": "ori/smug.webp",
           "thinking": "ori/thinking.webp",
           "shy": "ori/shy.webp",
-          "frown": "ori/frown.webp"
+          "frown": "ori/frown.webp",
+          "sad": "ori/sad.webp",
+          "smirk": "ori/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16268,7 +16812,9 @@
           "puzzled": "prisma_tanaka/puzzled.webp",
           "smug": "prisma_tanaka/smug.webp",
           "shy": "prisma_tanaka/shy.webp",
-          "frown": "prisma_tanaka/frown.webp"
+          "frown": "prisma_tanaka/frown.webp",
+          "smirk": "prisma_tanaka/smirk.webp",
+          "thinking": "prisma_tanaka/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16299,7 +16845,9 @@
           "surprised": "robin/surprised.webp",
           "puzzled": "robin/puzzled.webp",
           "smug": "robin/smug.webp",
-          "frown": "robin/frown.webp"
+          "frown": "robin/frown.webp",
+          "smirk": "robin/smirk.webp",
+          "shy": "robin/shy.webp"
         }
       },
       "atlas_9945600_face.png": {
@@ -16311,7 +16859,27 @@
           "puzzled": "atlas_9945600_face/puzzled.webp",
           "smug": "atlas_9945600_face/smug.webp",
           "smirk": "atlas_9945600_face/smirk.webp",
-          "shy": "atlas_9945600_face/shy.webp"
+          "shy": "atlas_9945600_face/shy.webp",
+          "normal": "atlas_9945600_face/normal.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.17,
+          "anchors": [
+            [
+              0.375,
+              0.4219,
+              0.0469,
+              0.0187
+            ],
+            [
+              0.5664,
+              0.4719,
+              0.0508,
+              0.0219
+            ]
+          ]
         }
       },
       "846_boggart.webp": {
@@ -16323,7 +16891,9 @@
           "surprised": "846_boggart/surprised.webp",
           "puzzled": "846_boggart/puzzled.webp",
           "shy": "846_boggart/shy.webp",
-          "frown": "846_boggart/frown.webp"
+          "frown": "846_boggart/frown.webp",
+          "smug": "846_boggart/smug.webp",
+          "thinking": "846_boggart/thinking.webp"
         }
       },
       "atlas_3300200_face.png": {
@@ -16397,7 +16967,27 @@
           "smug": "francois_prelati/smug.webp",
           "smirk": "francois_prelati/smirk.webp",
           "thinking": "francois_prelati/thinking.webp",
-          "frown": "francois_prelati/frown.webp"
+          "frown": "francois_prelati/frown.webp",
+          "normal": "francois_prelati/normal.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.23,
+          "anchors": [
+            [
+              0.4961,
+              0.4031,
+              0.0664,
+              0.025
+            ],
+            [
+              0.6562,
+              0.4125,
+              0.0391,
+              0.0187
+            ]
+          ]
         }
       },
       "shizune.webp": {
@@ -16409,7 +16999,9 @@
           "puzzled": "shizune/puzzled.webp",
           "smug": "shizune/smug.webp",
           "thinking": "shizune/thinking.webp",
-          "shy": "shizune/shy.webp"
+          "shy": "shizune/shy.webp",
+          "happy": "shizune/happy.webp",
+          "frown": "shizune/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16452,7 +17044,8 @@
           "surprised": "tiamat_beast_ii/surprised.webp",
           "puzzled": "tiamat_beast_ii/puzzled.webp",
           "thinking": "tiamat_beast_ii/thinking.webp",
-          "shy": "tiamat_beast_ii/shy.webp"
+          "shy": "tiamat_beast_ii/shy.webp",
+          "frown": "tiamat_beast_ii/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16484,7 +17077,9 @@
           "puzzled": "viola_walstrom/puzzled.webp",
           "smirk": "viola_walstrom/smirk.webp",
           "thinking": "viola_walstrom/thinking.webp",
-          "shy": "viola_walstrom/shy.webp"
+          "shy": "viola_walstrom/shy.webp",
+          "smug": "viola_walstrom/smug.webp",
+          "frown": "viola_walstrom/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16516,7 +17111,8 @@
           "smug": "yvette_l_lehrman/smug.webp",
           "thinking": "yvette_l_lehrman/thinking.webp",
           "shy": "yvette_l_lehrman/shy.webp",
-          "frown": "yvette_l_lehrman/frown.webp"
+          "frown": "yvette_l_lehrman/frown.webp",
+          "puzzled": "yvette_l_lehrman/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16572,7 +17168,9 @@
           "sad": "fgo_8/sad.webp",
           "surprised": "fgo_8/surprised.webp",
           "puzzled": "fgo_8/puzzled.webp",
-          "thinking": "fgo_8/thinking.webp"
+          "thinking": "fgo_8/thinking.webp",
+          "shy": "fgo_8/shy.webp",
+          "frown": "fgo_8/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16603,7 +17201,8 @@
           "puzzled": "fgo_92/puzzled.webp",
           "smirk": "fgo_92/smirk.webp",
           "thinking": "fgo_92/thinking.webp",
-          "frown": "fgo_92/frown.webp"
+          "frown": "fgo_92/frown.webp",
+          "happy": "fgo_92/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16659,7 +17258,10 @@
           "puzzled": "hansa_cervantes/puzzled.webp",
           "smug": "hansa_cervantes/smug.webp",
           "thinking": "hansa_cervantes/thinking.webp",
-          "shy": "hansa_cervantes/shy.webp"
+          "shy": "hansa_cervantes/shy.webp",
+          "sad": "hansa_cervantes/sad.webp",
+          "smirk": "hansa_cervantes/smirk.webp",
+          "frown": "hansa_cervantes/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16690,7 +17292,8 @@
           "puzzled": "hideo_hayama/puzzled.webp",
           "smug": "hideo_hayama/smug.webp",
           "thinking": "hideo_hayama/thinking.webp",
-          "shy": "hideo_hayama/shy.webp"
+          "shy": "hideo_hayama/shy.webp",
+          "happy": "hideo_hayama/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16722,7 +17325,9 @@
           "puzzled": "jack_the_ripper/puzzled.webp",
           "smug": "jack_the_ripper/smug.webp",
           "smirk": "jack_the_ripper/smirk.webp",
-          "thinking": "jack_the_ripper/thinking.webp"
+          "thinking": "jack_the_ripper/thinking.webp",
+          "shy": "jack_the_ripper/shy.webp",
+          "frown": "jack_the_ripper/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16748,7 +17353,9 @@
           "puzzled": "katsuragi_chikagi_alterego/puzzled.webp",
           "smug": "katsuragi_chikagi_alterego/smug.webp",
           "smirk": "katsuragi_chikagi_alterego/smirk.webp",
-          "thinking": "katsuragi_chikagi_alterego/thinking.webp"
+          "thinking": "katsuragi_chikagi_alterego/thinking.webp",
+          "shy": "katsuragi_chikagi_alterego/shy.webp",
+          "frown": "katsuragi_chikagi_alterego/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16778,7 +17385,8 @@
           "sad": "knk_still/sad.webp",
           "surprised": "knk_still/surprised.webp",
           "puzzled": "knk_still/puzzled.webp",
-          "thinking": "knk_still/thinking.webp"
+          "thinking": "knk_still/thinking.webp",
+          "frown": "knk_still/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16803,7 +17411,9 @@
           "puzzled": "makiri_young_paper_moon/puzzled.webp",
           "smirk": "makiri_young_paper_moon/smirk.webp",
           "thinking": "makiri_young_paper_moon/thinking.webp",
-          "frown": "makiri_young_paper_moon/frown.webp"
+          "frown": "makiri_young_paper_moon/frown.webp",
+          "angry": "makiri_young_paper_moon/angry.webp",
+          "shy": "makiri_young_paper_moon/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16835,7 +17445,8 @@
           "smirk": "michael_roa_valdamjong/smirk.webp",
           "thinking": "michael_roa_valdamjong/thinking.webp",
           "shy": "michael_roa_valdamjong/shy.webp",
-          "frown": "michael_roa_valdamjong/frown.webp"
+          "frown": "michael_roa_valdamjong/frown.webp",
+          "puzzled": "michael_roa_valdamjong/puzzled.webp"
         }
       },
       "ortlinde_lancer.webp": {
@@ -16847,7 +17458,10 @@
           "surprised": "ortlinde_lancer/surprised.webp",
           "smirk": "ortlinde_lancer/smirk.webp",
           "thinking": "ortlinde_lancer/thinking.webp",
-          "shy": "ortlinde_lancer/shy.webp"
+          "shy": "ortlinde_lancer/shy.webp",
+          "puzzled": "ortlinde_lancer/puzzled.webp",
+          "smug": "ortlinde_lancer/smug.webp",
+          "frown": "ortlinde_lancer/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16880,7 +17494,8 @@
           "smirk": "rushd_fgo/smirk.webp",
           "thinking": "rushd_fgo/thinking.webp",
           "shy": "rushd_fgo/shy.webp",
-          "frown": "rushd_fgo/frown.webp"
+          "frown": "rushd_fgo/frown.webp",
+          "smug": "rushd_fgo/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16910,7 +17525,10 @@
           "sad": "space_ishtar/sad.webp",
           "surprised": "space_ishtar/surprised.webp",
           "puzzled": "space_ishtar/puzzled.webp",
-          "smug": "space_ishtar/smug.webp"
+          "smug": "space_ishtar/smug.webp",
+          "thinking": "space_ishtar/thinking.webp",
+          "shy": "space_ishtar/shy.webp",
+          "frown": "space_ishtar/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -16939,7 +17557,10 @@
           "sad": "vlad_iii/sad.webp",
           "surprised": "vlad_iii/surprised.webp",
           "smug": "vlad_iii/smug.webp",
-          "thinking": "vlad_iii/thinking.webp"
+          "thinking": "vlad_iii/thinking.webp",
+          "angry": "vlad_iii/angry.webp",
+          "puzzled": "vlad_iii/puzzled.webp",
+          "shy": "vlad_iii/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17004,7 +17625,8 @@
           "smug": "fgo_93/smug.webp",
           "thinking": "fgo_93/thinking.webp",
           "shy": "fgo_93/shy.webp",
-          "frown": "fgo_93/frown.webp"
+          "frown": "fgo_93/frown.webp",
+          "puzzled": "fgo_93/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17168,7 +17790,8 @@
           "smirk": "oryou_lancer/smirk.webp",
           "thinking": "oryou_lancer/thinking.webp",
           "shy": "oryou_lancer/shy.webp",
-          "frown": "oryou_lancer/frown.webp"
+          "frown": "oryou_lancer/frown.webp",
+          "surprised": "oryou_lancer/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17201,7 +17824,8 @@
           "smirk": "ryougi_shiki_knk_highschool/smirk.webp",
           "thinking": "ryougi_shiki_knk_highschool/thinking.webp",
           "shy": "ryougi_shiki_knk_highschool/shy.webp",
-          "frown": "ryougi_shiki_knk_highschool/frown.webp"
+          "frown": "ryougi_shiki_knk_highschool/frown.webp",
+          "smug": "ryougi_shiki_knk_highschool/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17232,7 +17856,10 @@
           "puzzled": "spartacus/puzzled.webp",
           "smug": "spartacus/smug.webp",
           "smirk": "spartacus/smirk.webp",
-          "shy": "spartacus/shy.webp"
+          "shy": "spartacus/shy.webp",
+          "surprised": "spartacus/surprised.webp",
+          "thinking": "spartacus/thinking.webp",
+          "frown": "spartacus/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17263,7 +17890,8 @@
           "surprised": "vlov/surprised.webp",
           "thinking": "vlov/thinking.webp",
           "shy": "vlov/shy.webp",
-          "frown": "vlov/frown.webp"
+          "frown": "vlov/frown.webp",
+          "puzzled": "vlov/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17329,7 +17957,9 @@
           "smug": "fgo_51/smug.webp",
           "thinking": "fgo_51/thinking.webp",
           "shy": "fgo_51/shy.webp",
-          "frown": "fgo_51/frown.webp"
+          "frown": "fgo_51/frown.webp",
+          "puzzled": "fgo_51/puzzled.webp",
+          "smirk": "fgo_51/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17427,7 +18057,9 @@
           "puzzled": "hippolyta/puzzled.webp",
           "smug": "hippolyta/smug.webp",
           "smirk": "hippolyta/smirk.webp",
-          "frown": "hippolyta/frown.webp"
+          "frown": "hippolyta/frown.webp",
+          "thinking": "hippolyta/thinking.webp",
+          "shy": "hippolyta/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17459,7 +18091,8 @@
           "smirk": "kazuki_yamashiro/smirk.webp",
           "thinking": "kazuki_yamashiro/thinking.webp",
           "shy": "kazuki_yamashiro/shy.webp",
-          "frown": "kazuki_yamashiro/frown.webp"
+          "frown": "kazuki_yamashiro/frown.webp",
+          "happy": "kazuki_yamashiro/happy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17521,7 +18154,9 @@
           "sad": "natalia_kaminski/sad.webp",
           "surprised": "natalia_kaminski/surprised.webp",
           "thinking": "natalia_kaminski/thinking.webp",
-          "frown": "natalia_kaminski/frown.webp"
+          "frown": "natalia_kaminski/frown.webp",
+          "puzzled": "natalia_kaminski/puzzled.webp",
+          "shy": "natalia_kaminski/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17584,7 +18219,9 @@
           "puzzled": "siegfried/puzzled.webp",
           "smug": "siegfried/smug.webp",
           "thinking": "siegfried/thinking.webp",
-          "frown": "siegfried/frown.webp"
+          "frown": "siegfried/frown.webp",
+          "smirk": "siegfried/smirk.webp",
+          "shy": "siegfried/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17617,7 +18254,8 @@
           "smug": "tomoe_enjou/smug.webp",
           "thinking": "tomoe_enjou/thinking.webp",
           "shy": "tomoe_enjou/shy.webp",
-          "frown": "tomoe_enjou/frown.webp"
+          "frown": "tomoe_enjou/frown.webp",
+          "smirk": "tomoe_enjou/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17649,7 +18287,8 @@
           "puzzled": "fgo_52/puzzled.webp",
           "smirk": "fgo_52/smirk.webp",
           "thinking": "fgo_52/thinking.webp",
-          "shy": "fgo_52/shy.webp"
+          "shy": "fgo_52/shy.webp",
+          "frown": "fgo_52/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17679,7 +18318,8 @@
           "sad": "fgo_84/sad.webp",
           "surprised": "fgo_84/surprised.webp",
           "smirk": "fgo_84/smirk.webp",
-          "thinking": "fgo_84/thinking.webp"
+          "thinking": "fgo_84/thinking.webp",
+          "puzzled": "fgo_84/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17712,7 +18352,8 @@
           "smug": "gilgamesh_fz_armor/smug.webp",
           "smirk": "gilgamesh_fz_armor/smirk.webp",
           "thinking": "gilgamesh_fz_armor/thinking.webp",
-          "shy": "gilgamesh_fz_armor/shy.webp"
+          "shy": "gilgamesh_fz_armor/shy.webp",
+          "frown": "gilgamesh_fz_armor/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17744,7 +18385,9 @@
           "smirk": "hishiri_adashino/smirk.webp",
           "thinking": "hishiri_adashino/thinking.webp",
           "shy": "hishiri_adashino/shy.webp",
-          "frown": "hishiri_adashino/frown.webp"
+          "frown": "hishiri_adashino/frown.webp",
+          "puzzled": "hishiri_adashino/puzzled.webp",
+          "smug": "hishiri_adashino/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17777,7 +18420,8 @@
           "smirk": "keita_minato/smirk.webp",
           "thinking": "keita_minato/thinking.webp",
           "shy": "keita_minato/shy.webp",
-          "frown": "keita_minato/frown.webp"
+          "frown": "keita_minato/frown.webp",
+          "surprised": "keita_minato/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17807,7 +18451,9 @@
           "sad": "marisbury_animusphere_fgo/sad.webp",
           "surprised": "marisbury_animusphere_fgo/surprised.webp",
           "thinking": "marisbury_animusphere_fgo/thinking.webp",
-          "frown": "marisbury_animusphere_fgo/frown.webp"
+          "frown": "marisbury_animusphere_fgo/frown.webp",
+          "puzzled": "marisbury_animusphere_fgo/puzzled.webp",
+          "shy": "marisbury_animusphere_fgo/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17868,7 +18514,8 @@
           "puzzled": "raynor_gusion_paper_moon/puzzled.webp",
           "smirk": "raynor_gusion_paper_moon/smirk.webp",
           "thinking": "raynor_gusion_paper_moon/thinking.webp",
-          "shy": "raynor_gusion_paper_moon/shy.webp"
+          "shy": "raynor_gusion_paper_moon/shy.webp",
+          "surprised": "raynor_gusion_paper_moon/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -17932,7 +18579,9 @@
           "smug": "trung_nhi_saber/smug.webp",
           "thinking": "trung_nhi_saber/thinking.webp",
           "shy": "trung_nhi_saber/shy.webp",
-          "frown": "trung_nhi_saber/frown.webp"
+          "frown": "trung_nhi_saber/frown.webp",
+          "puzzled": "trung_nhi_saber/puzzled.webp",
+          "smirk": "trung_nhi_saber/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18002,7 +18651,8 @@
           "smug": "gilles_de_rais/smug.webp",
           "thinking": "gilles_de_rais/thinking.webp",
           "shy": "gilles_de_rais/shy.webp",
-          "frown": "gilles_de_rais/frown.webp"
+          "frown": "gilles_de_rais/frown.webp",
+          "smirk": "gilles_de_rais/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18069,7 +18719,8 @@
           "smug": "kingu/smug.webp",
           "smirk": "kingu/smirk.webp",
           "thinking": "kingu/thinking.webp",
-          "frown": "kingu/frown.webp"
+          "frown": "kingu/frown.webp",
+          "shy": "kingu/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18134,7 +18785,9 @@
           "surprised": "no_name_assassin/surprised.webp",
           "puzzled": "no_name_assassin/puzzled.webp",
           "smirk": "no_name_assassin/smirk.webp",
-          "thinking": "no_name_assassin/thinking.webp"
+          "thinking": "no_name_assassin/thinking.webp",
+          "shy": "no_name_assassin/shy.webp",
+          "frown": "no_name_assassin/frown.webp"
         }
       },
       "renri_kuruoka.webp": {
@@ -18147,7 +18800,9 @@
           "puzzled": "renri_kuruoka/puzzled.webp",
           "smug": "renri_kuruoka/smug.webp",
           "thinking": "renri_kuruoka/thinking.webp",
-          "frown": "renri_kuruoka/frown.webp"
+          "frown": "renri_kuruoka/frown.webp",
+          "smirk": "renri_kuruoka/smirk.webp",
+          "shy": "renri_kuruoka/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18179,7 +18834,8 @@
           "puzzled": "sion_child_paper_moon/puzzled.webp",
           "smirk": "sion_child_paper_moon/smirk.webp",
           "thinking": "sion_child_paper_moon/thinking.webp",
-          "frown": "sion_child_paper_moon/frown.webp"
+          "frown": "sion_child_paper_moon/frown.webp",
+          "smug": "sion_child_paper_moon/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18346,7 +19002,8 @@
           "smug": "mary_read_archer/smug.webp",
           "smirk": "mary_read_archer/smirk.webp",
           "shy": "mary_read_archer/shy.webp",
-          "frown": "mary_read_archer/frown.webp"
+          "frown": "mary_read_archer/frown.webp",
+          "thinking": "mary_read_archer/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18376,7 +19033,10 @@
           "sad": "nrvnqsr_chaos/sad.webp",
           "surprised": "nrvnqsr_chaos/surprised.webp",
           "smirk": "nrvnqsr_chaos/smirk.webp",
-          "thinking": "nrvnqsr_chaos/thinking.webp"
+          "thinking": "nrvnqsr_chaos/thinking.webp",
+          "puzzled": "nrvnqsr_chaos/puzzled.webp",
+          "shy": "nrvnqsr_chaos/shy.webp",
+          "frown": "nrvnqsr_chaos/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18474,7 +19134,8 @@
           "smug": "tsubaki_kuruoka/smug.webp",
           "smirk": "tsubaki_kuruoka/smirk.webp",
           "thinking": "tsubaki_kuruoka/thinking.webp",
-          "frown": "tsubaki_kuruoka/frown.webp"
+          "frown": "tsubaki_kuruoka/frown.webp",
+          "shy": "tsubaki_kuruoka/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18505,7 +19166,8 @@
           "surprised": "fgo_361/surprised.webp",
           "puzzled": "fgo_361/puzzled.webp",
           "thinking": "fgo_361/thinking.webp",
-          "frown": "fgo_361/frown.webp"
+          "frown": "fgo_361/frown.webp",
+          "smug": "fgo_361/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18601,7 +19263,9 @@
           "surprised": "fgo_422/surprised.webp",
           "smirk": "fgo_422/smirk.webp",
           "shy": "fgo_422/shy.webp",
-          "frown": "fgo_422/frown.webp"
+          "frown": "fgo_422/frown.webp",
+          "puzzled": "fgo_422/puzzled.webp",
+          "smug": "fgo_422/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18630,7 +19294,10 @@
           "sad": "fgo_442/sad.webp",
           "surprised": "fgo_442/surprised.webp",
           "smirk": "fgo_442/smirk.webp",
-          "shy": "fgo_442/shy.webp"
+          "shy": "fgo_442/shy.webp",
+          "angry": "fgo_442/angry.webp",
+          "puzzled": "fgo_442/puzzled.webp",
+          "frown": "fgo_442/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18702,7 +19369,8 @@
           "smug": "goetia_solomon_london/smug.webp",
           "smirk": "goetia_solomon_london/smirk.webp",
           "shy": "goetia_solomon_london/shy.webp",
-          "frown": "goetia_solomon_london/frown.webp"
+          "frown": "goetia_solomon_london/frown.webp",
+          "thinking": "goetia_solomon_london/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18928,7 +19596,9 @@
           "smirk": "fgo_216/smirk.webp",
           "thinking": "fgo_216/thinking.webp",
           "shy": "fgo_216/shy.webp",
-          "frown": "fgo_216/frown.webp"
+          "frown": "fgo_216/frown.webp",
+          "happy": "fgo_216/happy.webp",
+          "sad": "fgo_216/sad.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -18992,7 +19662,8 @@
           "smug": "fgo_256/smug.webp",
           "thinking": "fgo_256/thinking.webp",
           "shy": "fgo_256/shy.webp",
-          "frown": "fgo_256/frown.webp"
+          "frown": "fgo_256/frown.webp",
+          "smirk": "fgo_256/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19059,7 +19730,8 @@
           "smirk": "fgo_295/smirk.webp",
           "thinking": "fgo_295/thinking.webp",
           "shy": "fgo_295/shy.webp",
-          "frown": "fgo_295/frown.webp"
+          "frown": "fgo_295/frown.webp",
+          "smug": "fgo_295/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19085,7 +19757,9 @@
           "puzzled": "fgo_317/puzzled.webp",
           "smirk": "fgo_317/smirk.webp",
           "shy": "fgo_317/shy.webp",
-          "frown": "fgo_317/frown.webp"
+          "frown": "fgo_317/frown.webp",
+          "smug": "fgo_317/smug.webp",
+          "thinking": "fgo_317/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19150,7 +19824,9 @@
           "surprised": "fgo_185/surprised.webp",
           "puzzled": "fgo_185/puzzled.webp",
           "shy": "fgo_185/shy.webp",
-          "frown": "fgo_185/frown.webp"
+          "frown": "fgo_185/frown.webp",
+          "smug": "fgo_185/smug.webp",
+          "thinking": "fgo_185/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19177,7 +19853,8 @@
           "smirk": "fgo_208/smirk.webp",
           "thinking": "fgo_208/thinking.webp",
           "shy": "fgo_208/shy.webp",
-          "frown": "fgo_208/frown.webp"
+          "frown": "fgo_208/frown.webp",
+          "smug": "fgo_208/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19208,7 +19885,27 @@
           "surprised": "fgo_227/surprised.webp",
           "smug": "fgo_227/smug.webp",
           "thinking": "fgo_227/thinking.webp",
-          "shy": "fgo_227/shy.webp"
+          "shy": "fgo_227/shy.webp",
+          "puzzled": "fgo_227/puzzled.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.18,
+          "anchors": [
+            [
+              0.4141,
+              0.6219,
+              0.0508,
+              0.0219
+            ],
+            [
+              0.5898,
+              0.6281,
+              0.043,
+              0.0219
+            ]
+          ]
         }
       },
       "fgo_248.webp": {
@@ -19223,6 +19920,19 @@
           "smirk": "fgo_248/smirk.webp",
           "thinking": "fgo_248/thinking.webp",
           "frown": "fgo_248/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.21,
+          "anchors": [
+            [
+              0.4414,
+              0.4437,
+              0.0898,
+              0.0312
+            ]
+          ]
         }
       },
       "fgo_267.webp": {
@@ -19238,6 +19948,25 @@
           "thinking": "fgo_267/thinking.webp",
           "shy": "fgo_267/shy.webp",
           "frown": "fgo_267/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.27,
+          "anchors": [
+            [
+              0.4023,
+              0.5219,
+              0.0664,
+              0.0281
+            ],
+            [
+              0.6367,
+              0.5125,
+              0.0664,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_288.webp": {
@@ -19252,6 +19981,25 @@
           "thinking": "fgo_288/thinking.webp",
           "shy": "fgo_288/shy.webp",
           "frown": "fgo_288/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.28,
+          "anchors": [
+            [
+              0.4258,
+              0.4906,
+              0.0664,
+              0.0281
+            ],
+            [
+              0.6055,
+              0.4469,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_307.webp": {
@@ -19266,6 +20014,25 @@
           "thinking": "fgo_307/thinking.webp",
           "shy": "fgo_307/shy.webp",
           "frown": "fgo_307/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.27,
+          "anchors": [
+            [
+              0.3828,
+              0.45,
+              0.0547,
+              0.025
+            ],
+            [
+              0.5664,
+              0.4344,
+              0.0625,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_329.webp": {
@@ -19280,6 +20047,25 @@
           "thinking": "fgo_329/thinking.webp",
           "shy": "fgo_329/shy.webp",
           "frown": "fgo_329/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.4219,
+              0.4469,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6289,
+              0.3844,
+              0.0508,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_350.webp": {
@@ -19304,6 +20090,25 @@
           "thinking": "fgo_77/thinking.webp",
           "shy": "fgo_77/shy.webp",
           "frown": "fgo_77/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.21,
+          "anchors": [
+            [
+              0.3789,
+              0.3219,
+              0.0586,
+              0.025
+            ],
+            [
+              0.6172,
+              0.3125,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "gorgon.webp": {
@@ -19315,6 +20120,25 @@
           "surprised": "gorgon/surprised.webp",
           "thinking": "gorgon/thinking.webp",
           "shy": "gorgon/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.23,
+          "anchors": [
+            [
+              0.4648,
+              0.4188,
+              0.0547,
+              0.0219
+            ],
+            [
+              0.6406,
+              0.4156,
+              0.0352,
+              0.0187
+            ]
+          ]
         }
       },
       "kirschtaria_wodime_fgo.webp": {
@@ -19328,6 +20152,25 @@
           "thinking": "kirschtaria_wodime_fgo/thinking.webp",
           "shy": "kirschtaria_wodime_fgo/shy.webp",
           "frown": "kirschtaria_wodime_fgo/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.2,
+          "anchors": [
+            [
+              0.4414,
+              0.4531,
+              0.0547,
+              0.025
+            ],
+            [
+              0.5859,
+              0.4594,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "maycia_kuo.webp": {
@@ -19341,6 +20184,25 @@
           "smirk": "maycia_kuo/smirk.webp",
           "thinking": "maycia_kuo/thinking.webp",
           "frown": "maycia_kuo/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.332,
+              0.5125,
+              0.0469,
+              0.0187
+            ],
+            [
+              0.5156,
+              0.5031,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "ophelia_phamrsolone_fgo.webp": {
@@ -19353,7 +20215,21 @@
           "puzzled": "ophelia_phamrsolone_fgo/puzzled.webp",
           "thinking": "ophelia_phamrsolone_fgo/thinking.webp",
           "shy": "ophelia_phamrsolone_fgo/shy.webp",
-          "frown": "ophelia_phamrsolone_fgo/frown.webp"
+          "frown": "ophelia_phamrsolone_fgo/frown.webp",
+          "smug": "ophelia_phamrsolone_fgo/smug.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.5898,
+              0.4781,
+              0.0742,
+              0.0281
+            ]
+          ]
         }
       },
       "ritsuka_suse.webp": {
@@ -19369,6 +20245,25 @@
           "thinking": "ritsuka_suse/thinking.webp",
           "shy": "ritsuka_suse/shy.webp",
           "frown": "ritsuka_suse/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.26,
+          "anchors": [
+            [
+              0.3906,
+              0.5156,
+              0.0586,
+              0.025
+            ],
+            [
+              0.6289,
+              0.4844,
+              0.0625,
+              0.0281
+            ]
+          ]
         }
       },
       "solomon_grand_caster.webp": {
@@ -19383,6 +20278,25 @@
           "thinking": "solomon_grand_caster/thinking.webp",
           "shy": "solomon_grand_caster/shy.webp",
           "frown": "solomon_grand_caster/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.3477,
+              0.4156,
+              0.0391,
+              0.0187
+            ],
+            [
+              0.5508,
+              0.4062,
+              0.0547,
+              0.025
+            ]
+          ]
         }
       },
       "vera_levitt.webp": {
@@ -19395,7 +20309,27 @@
           "puzzled": "vera_levitt/puzzled.webp",
           "smug": "vera_levitt/smug.webp",
           "thinking": "vera_levitt/thinking.webp",
-          "shy": "vera_levitt/shy.webp"
+          "shy": "vera_levitt/shy.webp",
+          "frown": "vera_levitt/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.4297,
+              0.5031,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6328,
+              0.5406,
+              0.0547,
+              0.025
+            ]
+          ]
         }
       },
       "scandinavia_peperoncino_fgo.webp": {
@@ -19408,7 +20342,27 @@
           "puzzled": "scandinavia_peperoncino_fgo/puzzled.webp",
           "smirk": "scandinavia_peperoncino_fgo/smirk.webp",
           "shy": "scandinavia_peperoncino_fgo/shy.webp",
-          "frown": "scandinavia_peperoncino_fgo/frown.webp"
+          "frown": "scandinavia_peperoncino_fgo/frown.webp",
+          "thinking": "scandinavia_peperoncino_fgo/thinking.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.26,
+          "anchors": [
+            [
+              0.3047,
+              0.4844,
+              0.0547,
+              0.025
+            ],
+            [
+              0.6016,
+              0.3937,
+              0.0781,
+              0.0281
+            ]
+          ]
         }
       },
       "tatsuko.webp": {
@@ -19424,6 +20378,25 @@
           "thinking": "tatsuko/thinking.webp",
           "shy": "tatsuko/shy.webp",
           "frown": "tatsuko/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.29,
+          "anchors": [
+            [
+              0.3516,
+              0.5969,
+              0.0742,
+              0.0312
+            ],
+            [
+              0.6523,
+              0.5875,
+              0.0664,
+              0.0281
+            ]
+          ]
         }
       },
       "yukika_saegusa.webp": {
@@ -19438,6 +20411,25 @@
           "thinking": "yukika_saegusa/thinking.webp",
           "shy": "yukika_saegusa/shy.webp",
           "frown": "yukika_saegusa/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.29,
+          "anchors": [
+            [
+              0.4258,
+              0.5813,
+              0.0742,
+              0.0281
+            ],
+            [
+              0.6875,
+              0.5594,
+              0.0703,
+              0.0312
+            ]
+          ]
         }
       },
       "muryan_fgo.webp": {
@@ -19483,7 +20475,8 @@
           "smirk": "qin_liangyu/smirk.webp",
           "thinking": "qin_liangyu/thinking.webp",
           "shy": "qin_liangyu/shy.webp",
-          "frown": "qin_liangyu/frown.webp"
+          "frown": "qin_liangyu/frown.webp",
+          "puzzled": "qin_liangyu/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19514,7 +20507,9 @@
           "smug": "shuten_douji/smug.webp",
           "thinking": "shuten_douji/thinking.webp",
           "shy": "shuten_douji/shy.webp",
-          "frown": "shuten_douji/frown.webp"
+          "frown": "shuten_douji/frown.webp",
+          "sad": "shuten_douji/sad.webp",
+          "smirk": "shuten_douji/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19571,7 +20566,11 @@
           "surprised": "zelretch/surprised.webp",
           "puzzled": "zelretch/puzzled.webp",
           "thinking": "zelretch/thinking.webp",
-          "frown": "zelretch/frown.webp"
+          "frown": "zelretch/frown.webp",
+          "sad": "zelretch/sad.webp",
+          "smug": "zelretch/smug.webp",
+          "smirk": "zelretch/smirk.webp",
+          "shy": "zelretch/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19638,7 +20637,9 @@
           "puzzled": "hildr_lancer/puzzled.webp",
           "smug": "hildr_lancer/smug.webp",
           "shy": "hildr_lancer/shy.webp",
-          "frown": "hildr_lancer/frown.webp"
+          "frown": "hildr_lancer/frown.webp",
+          "happy": "hildr_lancer/happy.webp",
+          "thinking": "hildr_lancer/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19670,7 +20671,9 @@
           "smug": "kayneth/smug.webp",
           "smirk": "kayneth/smirk.webp",
           "thinking": "kayneth/thinking.webp",
-          "frown": "kayneth/frown.webp"
+          "frown": "kayneth/frown.webp",
+          "surprised": "kayneth/surprised.webp",
+          "shy": "kayneth/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19703,7 +20706,8 @@
           "smirk": "makiri_zolgen_fgo_london/smirk.webp",
           "thinking": "makiri_zolgen_fgo_london/thinking.webp",
           "shy": "makiri_zolgen_fgo_london/shy.webp",
-          "frown": "makiri_zolgen_fgo_london/frown.webp"
+          "frown": "makiri_zolgen_fgo_london/frown.webp",
+          "angry": "makiri_zolgen_fgo_london/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19734,7 +20738,9 @@
           "surprised": "nanaki/surprised.webp",
           "puzzled": "nanaki/puzzled.webp",
           "smirk": "nanaki/smirk.webp",
-          "frown": "nanaki/frown.webp"
+          "frown": "nanaki/frown.webp",
+          "smug": "nanaki/smug.webp",
+          "shy": "nanaki/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19797,7 +20803,8 @@
           "surprised": "siduri_fgo/surprised.webp",
           "puzzled": "siduri_fgo/puzzled.webp",
           "thinking": "siduri_fgo/thinking.webp",
-          "frown": "siduri_fgo/frown.webp"
+          "frown": "siduri_fgo/frown.webp",
+          "happy": "siduri_fgo/happy.webp"
         }
       },
       "tohsaka_aoi.webp": {
@@ -19809,7 +20816,9 @@
           "puzzled": "tohsaka_aoi/puzzled.webp",
           "smirk": "tohsaka_aoi/smirk.webp",
           "shy": "tohsaka_aoi/shy.webp",
-          "frown": "tohsaka_aoi/frown.webp"
+          "frown": "tohsaka_aoi/frown.webp",
+          "angry": "tohsaka_aoi/angry.webp",
+          "thinking": "tohsaka_aoi/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19838,7 +20847,9 @@
           "sad": "zeus_lb5_humanoid/sad.webp",
           "smirk": "zeus_lb5_humanoid/smirk.webp",
           "thinking": "zeus_lb5_humanoid/thinking.webp",
-          "frown": "zeus_lb5_humanoid/frown.webp"
+          "frown": "zeus_lb5_humanoid/frown.webp",
+          "angry": "zeus_lb5_humanoid/angry.webp",
+          "surprised": "zeus_lb5_humanoid/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -19935,7 +20946,9 @@
           "puzzled": "fgo_95/puzzled.webp",
           "smug": "fgo_95/smug.webp",
           "shy": "fgo_95/shy.webp",
-          "frown": "fgo_95/frown.webp"
+          "frown": "fgo_95/frown.webp",
+          "smirk": "fgo_95/smirk.webp",
+          "thinking": "fgo_95/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20103,7 +21116,8 @@
           "smug": "ryougi_shiki_knk_origin/smug.webp",
           "thinking": "ryougi_shiki_knk_origin/thinking.webp",
           "shy": "ryougi_shiki_knk_origin/shy.webp",
-          "frown": "ryougi_shiki_knk_origin/frown.webp"
+          "frown": "ryougi_shiki_knk_origin/frown.webp",
+          "smirk": "ryougi_shiki_knk_origin/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20167,7 +21181,9 @@
           "smug": "werner_caesarmund/smug.webp",
           "thinking": "werner_caesarmund/thinking.webp",
           "shy": "werner_caesarmund/shy.webp",
-          "frown": "werner_caesarmund/frown.webp"
+          "frown": "werner_caesarmund/frown.webp",
+          "puzzled": "werner_caesarmund/puzzled.webp",
+          "smirk": "werner_caesarmund/smirk.webp"
         }
       },
       "fgo_67.webp": {
@@ -20180,7 +21196,8 @@
           "puzzled": "fgo_67/puzzled.webp",
           "thinking": "fgo_67/thinking.webp",
           "shy": "fgo_67/shy.webp",
-          "frown": "fgo_67/frown.webp"
+          "frown": "fgo_67/frown.webp",
+          "smug": "fgo_67/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20211,7 +21228,8 @@
           "smug": "fgo_96/smug.webp",
           "smirk": "fgo_96/smirk.webp",
           "shy": "fgo_96/shy.webp",
-          "frown": "fgo_96/frown.webp"
+          "frown": "fgo_96/frown.webp",
+          "puzzled": "fgo_96/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20240,7 +21258,9 @@
           "sad": "kadoc_zemlupus_fgo/sad.webp",
           "surprised": "kadoc_zemlupus_fgo/surprised.webp",
           "smirk": "kadoc_zemlupus_fgo/smirk.webp",
-          "frown": "kadoc_zemlupus_fgo/frown.webp"
+          "frown": "kadoc_zemlupus_fgo/frown.webp",
+          "puzzled": "kadoc_zemlupus_fgo/puzzled.webp",
+          "shy": "kadoc_zemlupus_fgo/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20312,7 +21332,8 @@
           "smug": "otoko_hotaruzuka/smug.webp",
           "thinking": "otoko_hotaruzuka/thinking.webp",
           "shy": "otoko_hotaruzuka/shy.webp",
-          "frown": "otoko_hotaruzuka/frown.webp"
+          "frown": "otoko_hotaruzuka/frown.webp",
+          "smirk": "otoko_hotaruzuka/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20479,7 +21500,8 @@
           "smug": "kaede_makidera/smug.webp",
           "smirk": "kaede_makidera/smirk.webp",
           "shy": "kaede_makidera/shy.webp",
-          "frown": "kaede_makidera/frown.webp"
+          "frown": "kaede_makidera/frown.webp",
+          "thinking": "kaede_makidera/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20514,7 +21536,9 @@
           "surprised": "misaya_ouji/surprised.webp",
           "puzzled": "misaya_ouji/puzzled.webp",
           "smug": "misaya_ouji/smug.webp",
-          "frown": "misaya_ouji/frown.webp"
+          "frown": "misaya_ouji/frown.webp",
+          "angry": "misaya_ouji/angry.webp",
+          "thinking": "misaya_ouji/thinking.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20546,7 +21570,8 @@
           "smirk": "sakura_tohsaka_pre_adoption_reference_1109/smirk.webp",
           "thinking": "sakura_tohsaka_pre_adoption_reference_1109/thinking.webp",
           "shy": "sakura_tohsaka_pre_adoption_reference_1109/shy.webp",
-          "frown": "sakura_tohsaka_pre_adoption_reference_1109/frown.webp"
+          "frown": "sakura_tohsaka_pre_adoption_reference_1109/frown.webp",
+          "puzzled": "sakura_tohsaka_pre_adoption_reference_1109/puzzled.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20579,7 +21604,8 @@
           "smirk": "suzuka/smirk.webp",
           "thinking": "suzuka/thinking.webp",
           "shy": "suzuka/shy.webp",
-          "frown": "suzuka/frown.webp"
+          "frown": "suzuka/frown.webp",
+          "smug": "suzuka/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20608,7 +21634,8 @@
           "angry": "woodwose_fgo/angry.webp",
           "sad": "woodwose_fgo/sad.webp",
           "surprised": "woodwose_fgo/surprised.webp",
-          "smirk": "woodwose_fgo/smirk.webp"
+          "smirk": "woodwose_fgo/smirk.webp",
+          "frown": "woodwose_fgo/frown.webp"
         }
       },
       "fgo_72.webp": {
@@ -20688,7 +21715,8 @@
           "sad": "kairi_sisigou/sad.webp",
           "surprised": "kairi_sisigou/surprised.webp",
           "puzzled": "kairi_sisigou/puzzled.webp",
-          "smug": "kairi_sisigou/smug.webp"
+          "smug": "kairi_sisigou/smug.webp",
+          "smirk": "kairi_sisigou/smirk.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20719,7 +21747,8 @@
           "puzzled": "lavinia_whateley_salem_reference_1109/puzzled.webp",
           "thinking": "lavinia_whateley_salem_reference_1109/thinking.webp",
           "shy": "lavinia_whateley_salem_reference_1109/shy.webp",
-          "frown": "lavinia_whateley_salem_reference_1109/frown.webp"
+          "frown": "lavinia_whateley_salem_reference_1109/frown.webp",
+          "angry": "lavinia_whateley_salem_reference_1109/angry.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20752,7 +21781,8 @@
           "smirk": "miyako/smirk.webp",
           "thinking": "miyako/thinking.webp",
           "shy": "miyako/shy.webp",
-          "frown": "miyako/frown.webp"
+          "frown": "miyako/frown.webp",
+          "smug": "miyako/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20783,7 +21813,9 @@
           "surprised": "patxi/surprised.webp",
           "smug": "patxi/smug.webp",
           "thinking": "patxi/thinking.webp",
-          "frown": "patxi/frown.webp"
+          "frown": "patxi/frown.webp",
+          "smirk": "patxi/smirk.webp",
+          "shy": "patxi/shy.webp"
         }
       },
       "satsuki_kurogiri.webp": {
@@ -20794,7 +21826,9 @@
           "sad": "satsuki_kurogiri/sad.webp",
           "surprised": "satsuki_kurogiri/surprised.webp",
           "puzzled": "satsuki_kurogiri/puzzled.webp",
-          "thinking": "satsuki_kurogiri/thinking.webp"
+          "thinking": "satsuki_kurogiri/thinking.webp",
+          "shy": "satsuki_kurogiri/shy.webp",
+          "frown": "satsuki_kurogiri/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20827,7 +21861,8 @@
           "smirk": "svin_glascheit_selfmade_256/smirk.webp",
           "thinking": "svin_glascheit_selfmade_256/thinking.webp",
           "shy": "svin_glascheit_selfmade_256/shy.webp",
-          "frown": "svin_glascheit_selfmade_256/frown.webp"
+          "frown": "svin_glascheit_selfmade_256/frown.webp",
+          "smug": "svin_glascheit_selfmade_256/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -20920,7 +21955,9 @@
           "surprised": "fgo_390/surprised.webp",
           "puzzled": "fgo_390/puzzled.webp",
           "shy": "fgo_390/shy.webp",
-          "frown": "fgo_390/frown.webp"
+          "frown": "fgo_390/frown.webp",
+          "smug": "fgo_390/smug.webp",
+          "thinking": "fgo_390/thinking.webp"
         }
       },
       "fgo_409.webp": {
@@ -21004,7 +22041,9 @@
           "smug": "fgo_73/smug.webp",
           "smirk": "fgo_73/smirk.webp",
           "thinking": "fgo_73/thinking.webp",
-          "frown": "fgo_73/frown.webp"
+          "frown": "fgo_73/frown.webp",
+          "puzzled": "fgo_73/puzzled.webp",
+          "shy": "fgo_73/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21035,7 +22074,9 @@
           "surprised": "fou_cath_palug/surprised.webp",
           "smug": "fou_cath_palug/smug.webp",
           "shy": "fou_cath_palug/shy.webp",
-          "frown": "fou_cath_palug/frown.webp"
+          "frown": "fou_cath_palug/frown.webp",
+          "puzzled": "fou_cath_palug/puzzled.webp",
+          "thinking": "fou_cath_palug/thinking.webp"
         }
       },
       "helena_blavatsky.webp": {
@@ -21080,7 +22121,9 @@
           "surprised": "kane_himuro/surprised.webp",
           "thinking": "kane_himuro/thinking.webp",
           "shy": "kane_himuro/shy.webp",
-          "frown": "kane_himuro/frown.webp"
+          "frown": "kane_himuro/frown.webp",
+          "puzzled": "kane_himuro/puzzled.webp",
+          "smug": "kane_himuro/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21139,7 +22182,8 @@
           "smug": "miyamoto_musashi/smug.webp",
           "smirk": "miyamoto_musashi/smirk.webp",
           "thinking": "miyamoto_musashi/thinking.webp",
-          "shy": "miyamoto_musashi/shy.webp"
+          "shy": "miyamoto_musashi/shy.webp",
+          "frown": "miyamoto_musashi/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21240,7 +22284,8 @@
           "smug": "fgo_225/smug.webp",
           "smirk": "fgo_225/smirk.webp",
           "thinking": "fgo_225/thinking.webp",
-          "frown": "fgo_225/frown.webp"
+          "frown": "fgo_225/frown.webp",
+          "shy": "fgo_225/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21306,6 +22351,25 @@
           "smirk": "fgo_265/smirk.webp",
           "shy": "fgo_265/shy.webp",
           "frown": "fgo_265/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.23,
+          "anchors": [
+            [
+              0.3594,
+              0.5406,
+              0.0508,
+              0.025
+            ],
+            [
+              0.5703,
+              0.5156,
+              0.0703,
+              0.0281
+            ]
+          ]
         }
       },
       "fgo_286.webp": {
@@ -21320,6 +22384,25 @@
           "smirk": "fgo_286/smirk.webp",
           "shy": "fgo_286/shy.webp",
           "frown": "fgo_286/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.27,
+          "anchors": [
+            [
+              0.3984,
+              0.5312,
+              0.0664,
+              0.0281
+            ],
+            [
+              0.6758,
+              0.4844,
+              0.0703,
+              0.0281
+            ]
+          ]
         }
       },
       "fgo_305.webp": {
@@ -21332,7 +22415,28 @@
           "puzzled": "fgo_305/puzzled.webp",
           "smirk": "fgo_305/smirk.webp",
           "thinking": "fgo_305/thinking.webp",
-          "frown": "fgo_305/frown.webp"
+          "frown": "fgo_305/frown.webp",
+          "smug": "fgo_305/smug.webp",
+          "shy": "fgo_305/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.29,
+          "anchors": [
+            [
+              0.3594,
+              0.4969,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6289,
+              0.4688,
+              0.0547,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_327.webp": {
@@ -21346,7 +22450,27 @@
           "smirk": "fgo_327/smirk.webp",
           "thinking": "fgo_327/thinking.webp",
           "shy": "fgo_327/shy.webp",
-          "frown": "fgo_327/frown.webp"
+          "frown": "fgo_327/frown.webp",
+          "normal": "fgo_327/normal.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.23,
+          "anchors": [
+            [
+              0.4102,
+              0.5687,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6172,
+              0.5312,
+              0.0625,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_349.webp": {
@@ -21359,7 +22483,27 @@
           "smug": "fgo_349/smug.webp",
           "thinking": "fgo_349/thinking.webp",
           "shy": "fgo_349/shy.webp",
-          "frown": "fgo_349/frown.webp"
+          "frown": "fgo_349/frown.webp",
+          "angry": "fgo_349/angry.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.24,
+          "anchors": [
+            [
+              0.4023,
+              0.5844,
+              0.0586,
+              0.025
+            ],
+            [
+              0.5781,
+              0.5531,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_194.webp": {
@@ -21373,6 +22517,25 @@
           "smirk": "fgo_194/smirk.webp",
           "thinking": "fgo_194/thinking.webp",
           "frown": "fgo_194/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.24,
+          "anchors": [
+            [
+              0.5,
+              0.6031,
+              0.0703,
+              0.0312
+            ],
+            [
+              0.6992,
+              0.5938,
+              0.043,
+              0.0219
+            ]
+          ]
         }
       },
       "fgo_218.webp": {
@@ -21388,6 +22551,25 @@
           "thinking": "fgo_218/thinking.webp",
           "shy": "fgo_218/shy.webp",
           "frown": "fgo_218/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.3789,
+              0.6344,
+              0.0586,
+              0.025
+            ],
+            [
+              0.6172,
+              0.5906,
+              0.0703,
+              0.0281
+            ]
+          ]
         }
       },
       "fgo_237.webp": {
@@ -21400,7 +22582,28 @@
           "puzzled": "fgo_237/puzzled.webp",
           "smug": "fgo_237/smug.webp",
           "smirk": "fgo_237/smirk.webp",
-          "frown": "fgo_237/frown.webp"
+          "frown": "fgo_237/frown.webp",
+          "thinking": "fgo_237/thinking.webp",
+          "shy": "fgo_237/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.4258,
+              0.5031,
+              0.0508,
+              0.0219
+            ],
+            [
+              0.5117,
+              0.5219,
+              0.043,
+              0.0187
+            ]
+          ]
         }
       },
       "fgo_258.webp": {
@@ -21413,7 +22616,27 @@
           "puzzled": "fgo_258/puzzled.webp",
           "smirk": "fgo_258/smirk.webp",
           "thinking": "fgo_258/thinking.webp",
-          "shy": "fgo_258/shy.webp"
+          "shy": "fgo_258/shy.webp",
+          "frown": "fgo_258/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.4023,
+              0.5469,
+              0.0586,
+              0.025
+            ],
+            [
+              0.6055,
+              0.5469,
+              0.0469,
+              0.0219
+            ]
+          ]
         }
       },
       "fgo_277.webp": {
@@ -21428,6 +22651,25 @@
           "smirk": "fgo_277/smirk.webp",
           "thinking": "fgo_277/thinking.webp",
           "shy": "fgo_277/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.24,
+          "anchors": [
+            [
+              0.4336,
+              0.4688,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6523,
+              0.4688,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_297.webp": {
@@ -21442,6 +22684,25 @@
           "thinking": "fgo_297/thinking.webp",
           "shy": "fgo_297/shy.webp",
           "frown": "fgo_297/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.24,
+          "anchors": [
+            [
+              0.4297,
+              0.4313,
+              0.0703,
+              0.025
+            ],
+            [
+              0.6328,
+              0.4406,
+              0.0508,
+              0.0219
+            ]
+          ]
         }
       },
       "fgo_319.webp": {
@@ -21455,7 +22716,27 @@
           "smug": "fgo_319/smug.webp",
           "smirk": "fgo_319/smirk.webp",
           "thinking": "fgo_319/thinking.webp",
-          "frown": "fgo_319/frown.webp"
+          "frown": "fgo_319/frown.webp",
+          "shy": "fgo_319/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.27,
+          "anchors": [
+            [
+              0.4648,
+              0.5188,
+              0.0547,
+              0.025
+            ],
+            [
+              0.625,
+              0.4625,
+              0.0625,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_341.webp": {
@@ -21470,6 +22751,25 @@
           "smirk": "fgo_341/smirk.webp",
           "shy": "fgo_341/shy.webp",
           "frown": "fgo_341/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.28,
+          "anchors": [
+            [
+              0.3711,
+              0.5344,
+              0.0547,
+              0.025
+            ],
+            [
+              0.6328,
+              0.5,
+              0.0781,
+              0.0281
+            ]
+          ]
         }
       },
       "fgo_58.webp": {
@@ -21483,7 +22783,27 @@
           "smug": "fgo_58/smug.webp",
           "smirk": "fgo_58/smirk.webp",
           "shy": "fgo_58/shy.webp",
-          "frown": "fgo_58/frown.webp"
+          "frown": "fgo_58/frown.webp",
+          "thinking": "fgo_58/thinking.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.28,
+          "anchors": [
+            [
+              0.5859,
+              0.5813,
+              0.0664,
+              0.025
+            ],
+            [
+              0.7422,
+              0.5312,
+              0.0508,
+              0.025
+            ]
+          ]
         }
       },
       "fgo_90.webp": {
@@ -21499,6 +22819,25 @@
           "thinking": "fgo_90/thinking.webp",
           "shy": "fgo_90/shy.webp",
           "frown": "fgo_90/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.26,
+          "anchors": [
+            [
+              0.3984,
+              0.6031,
+              0.0469,
+              0.0219
+            ],
+            [
+              0.6367,
+              0.5281,
+              0.0703,
+              0.0281
+            ]
+          ]
         }
       },
       "kasuga_no_tsubone_ooku.webp": {
@@ -21511,7 +22850,27 @@
           "puzzled": "kasuga_no_tsubone_ooku/puzzled.webp",
           "thinking": "kasuga_no_tsubone_ooku/thinking.webp",
           "shy": "kasuga_no_tsubone_ooku/shy.webp",
-          "frown": "kasuga_no_tsubone_ooku/frown.webp"
+          "frown": "kasuga_no_tsubone_ooku/frown.webp",
+          "smug": "kasuga_no_tsubone_ooku/smug.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.28,
+          "anchors": [
+            [
+              0.3203,
+              0.5437,
+              0.0547,
+              0.025
+            ],
+            [
+              0.582,
+              0.4813,
+              0.0781,
+              0.0281
+            ]
+          ]
         }
       },
       "lion_king_camelot.webp": {
@@ -21525,6 +22884,25 @@
           "smirk": "lion_king_camelot/smirk.webp",
           "thinking": "lion_king_camelot/thinking.webp",
           "frown": "lion_king_camelot/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.19,
+          "anchors": [
+            [
+              0.4219,
+              0.5375,
+              0.0625,
+              0.025
+            ],
+            [
+              0.6406,
+              0.5219,
+              0.0508,
+              0.025
+            ]
+          ]
         }
       },
       "miyu_s.webp": {
@@ -21537,7 +22915,27 @@
           "puzzled": "miyu_s/puzzled.webp",
           "smirk": "miyu_s/smirk.webp",
           "shy": "miyu_s/shy.webp",
-          "frown": "miyu_s/frown.webp"
+          "frown": "miyu_s/frown.webp",
+          "thinking": "miyu_s/thinking.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.25,
+          "anchors": [
+            [
+              0.3203,
+              0.5687,
+              0.0508,
+              0.025
+            ],
+            [
+              0.582,
+              0.5594,
+              0.0703,
+              0.0281
+            ]
+          ]
         }
       },
       "pollux_saber.webp": {
@@ -21552,6 +22950,25 @@
           "thinking": "pollux_saber/thinking.webp",
           "shy": "pollux_saber/shy.webp",
           "frown": "pollux_saber/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.25,
+          "anchors": [
+            [
+              0.5156,
+              0.4656,
+              0.0664,
+              0.0281
+            ],
+            [
+              0.7031,
+              0.4656,
+              0.0469,
+              0.0219
+            ]
+          ]
         }
       },
       "shiro.webp": {
@@ -21566,6 +22983,25 @@
           "thinking": "shiro/thinking.webp",
           "shy": "shiro/shy.webp",
           "frown": "shiro/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.24,
+          "anchors": [
+            [
+              0.3867,
+              0.5219,
+              0.0703,
+              0.0281
+            ],
+            [
+              0.6602,
+              0.4938,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "thrud_lancer.webp": {
@@ -21578,6 +23014,25 @@
           "puzzled": "thrud_lancer/puzzled.webp",
           "thinking": "thrud_lancer/thinking.webp",
           "shy": "thrud_lancer/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.25,
+          "anchors": [
+            [
+              0.4805,
+              0.5344,
+              0.0586,
+              0.025
+            ],
+            [
+              0.6484,
+              0.5281,
+              0.0508,
+              0.025
+            ]
+          ]
         }
       },
       "yuzuru_kuruoka.webp": {
@@ -21592,6 +23047,25 @@
           "thinking": "yuzuru_kuruoka/thinking.webp",
           "shy": "yuzuru_kuruoka/shy.webp",
           "frown": "yuzuru_kuruoka/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.2,
+          "anchors": [
+            [
+              0.332,
+              0.4906,
+              0.0586,
+              0.025
+            ],
+            [
+              0.6094,
+              0.5156,
+              0.082,
+              0.0312
+            ]
+          ]
         }
       },
       "sirius_azumi_no_isora.webp": {
@@ -21606,6 +23080,19 @@
           "smirk": "sirius_azumi_no_isora/smirk.webp",
           "thinking": "sirius_azumi_no_isora/thinking.webp",
           "shy": "sirius_azumi_no_isora/shy.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.22,
+          "anchors": [
+            [
+              0.6328,
+              0.55,
+              0.0586,
+              0.025
+            ]
+          ]
         }
       },
       "u_olga_marie_beast_vii.webp": {
@@ -21618,6 +23105,25 @@
           "smug": "u_olga_marie_beast_vii/smug.webp",
           "thinking": "u_olga_marie_beast_vii/thinking.webp",
           "frown": "u_olga_marie_beast_vii/frown.webp"
+        },
+        "blush": {
+          "file": "_shared/blush.webp",
+          "texkind": "cheek-spot",
+          "opacity": 0.26,
+          "anchors": [
+            [
+              0.4141,
+              0.5156,
+              0.0508,
+              0.0219
+            ],
+            [
+              0.5742,
+              0.4844,
+              0.0625,
+              0.025
+            ]
+          ]
         }
       },
       "extra_hakuno_male.webp": {
@@ -21699,7 +23205,8 @@
           "smug": "extra_tohsaka_rin/smug.webp",
           "smirk": "extra_tohsaka_rin/smirk.webp",
           "thinking": "extra_tohsaka_rin/thinking.webp",
-          "frown": "extra_tohsaka_rin/frown.webp"
+          "frown": "extra_tohsaka_rin/frown.webp",
+          "shy": "extra_tohsaka_rin/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21766,7 +23273,8 @@
           "smug": "extra_hakuno_female/smug.webp",
           "smirk": "extra_hakuno_female/smirk.webp",
           "thinking": "extra_hakuno_female/thinking.webp",
-          "frown": "extra_hakuno_female/frown.webp"
+          "frown": "extra_hakuno_female/frown.webp",
+          "shy": "extra_hakuno_female/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21799,7 +23307,8 @@
           "smirk": "extra_matou_sakura/smirk.webp",
           "thinking": "extra_matou_sakura/thinking.webp",
           "shy": "extra_matou_sakura/shy.webp",
-          "frown": "extra_matou_sakura/frown.webp"
+          "frown": "extra_matou_sakura/frown.webp",
+          "smug": "extra_matou_sakura/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21832,7 +23341,8 @@
           "smirk": "extra_julius_harwey/smirk.webp",
           "thinking": "extra_julius_harwey/thinking.webp",
           "shy": "extra_julius_harwey/shy.webp",
-          "frown": "extra_julius_harwey/frown.webp"
+          "frown": "extra_julius_harwey/frown.webp",
+          "surprised": "extra_julius_harwey/surprised.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21893,7 +23403,8 @@
           "smug": "prisma_sakura_miyu_world/smug.webp",
           "smirk": "prisma_sakura_miyu_world/smirk.webp",
           "thinking": "prisma_sakura_miyu_world/thinking.webp",
-          "frown": "prisma_sakura_miyu_world/frown.webp"
+          "frown": "prisma_sakura_miyu_world/frown.webp",
+          "shy": "prisma_sakura_miyu_world/shy.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21960,7 +23471,8 @@
           "smirk": "extra_dan_blackmore/smirk.webp",
           "thinking": "extra_dan_blackmore/thinking.webp",
           "shy": "extra_dan_blackmore/shy.webp",
-          "frown": "extra_dan_blackmore/frown.webp"
+          "frown": "extra_dan_blackmore/frown.webp",
+          "smug": "extra_dan_blackmore/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -21992,7 +23504,9 @@
           "puzzled": "extra_saver_buddha/puzzled.webp",
           "smirk": "extra_saver_buddha/smirk.webp",
           "thinking": "extra_saver_buddha/thinking.webp",
-          "shy": "extra_saver_buddha/shy.webp"
+          "shy": "extra_saver_buddha/shy.webp",
+          "smug": "extra_saver_buddha/smug.webp",
+          "frown": "extra_saver_buddha/frown.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -22093,7 +23607,8 @@
           "smirk": "extra_leo_harwey/smirk.webp",
           "thinking": "extra_leo_harwey/thinking.webp",
           "shy": "extra_leo_harwey/shy.webp",
-          "frown": "extra_leo_harwey/frown.webp"
+          "frown": "extra_leo_harwey/frown.webp",
+          "smug": "extra_leo_harwey/smug.webp"
         },
         "blush": {
           "file": "_shared/blush.webp",
@@ -22124,14 +23639,14 @@
           "smug": "extra_run_ru/smug.webp",
           "smirk": "extra_run_ru/smirk.webp",
           "thinking": "extra_run_ru/thinking.webp",
-          "frown": "extra_run_ru/frown.webp"
+          "frown": "extra_run_ru/frown.webp",
+          "happy": "extra_run_ru/happy.webp",
+          "surprised": "extra_run_ru/surprised.webp",
+          "shy": "extra_run_ru/shy.webp"
         }
       }
     }
   },
-  "source_stages": [
-    "resumed-cumulative-758-import",
-    "v114-all-16-import"
-  ],
-  "file_count": 6801
+  "source_stage": "review-all-772-wave3-neutral-complete-import",
+  "file_count": 7463
 }
