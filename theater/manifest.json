@@ -134,7 +134,8 @@
     },
     "artoria_fz_black_suit.webp": {
       "poses": {
-        "normal": "artoria_fz_black_suit/normal.webp"
+        "normal": "artoria_fz_black_suit/normal.webp",
+        "smug": "artoria_fz_black_suit/smug.webp"
       }
     },
     "artoria_pendragon_lancer.webp": {
@@ -6112,6 +6113,17 @@
       "asset": "artoria_fz_black_suit/normal.webp",
       "sha256": "5c985bffb5f174b9a9f08a5784f719ea6cbd7a4396c1ebb2890cbade19628c9b",
       "bytes": 45434,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "artoria_fz_black_suit.webp",
+      "expression": "smug",
+      "asset": "artoria_fz_black_suit/smug.webp",
+      "sha256": "0caa0038a5ab28f9b4e9882b703f7cc4a159957d79cd8bda8c42ca9ca9a2767a",
+      "bytes": 63034,
       "canvas": [
         576,
         864
