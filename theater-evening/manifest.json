@@ -848,10 +848,11 @@
     },
     "mario.webp": {
       "poses": {
-        "normal": "mario/normal-abbc5b148533.webp"
+        "normal": "mario/normal-b6ace77df120.webp"
       },
       "design": [],
-      "canon": [
+      "canon": [],
+      "replaced": [
         "normal"
       ]
     },
@@ -3401,6 +3402,7 @@
         "angry": "fgo_388/angry-8ab50a13015b.webp",
         "frown": "fgo_388/frown-288c080c8a10.webp",
         "happy": "fgo_388/happy-726f7d5126ea.webp",
+        "puzzled": "fgo_388/puzzled-dce4002d3314.webp",
         "sad": "fgo_388/sad-bd6b31828a4a.webp",
         "shy": "fgo_388/shy-5736077fe440.webp",
         "smirk": "fgo_388/smirk-acdc7a7ad331.webp",
@@ -3414,6 +3416,7 @@
         "angry",
         "frown",
         "happy",
+        "puzzled",
         "sad",
         "shy",
         "smirk",
@@ -4798,14 +4801,6 @@
       "asset": "jack_the_ripper/normal-89051074407b.webp",
       "sha256": "74584afeb3e1e588955ba42ea2d07cbe3a9b61a07488798c4af84fd1479a81ed",
       "bytes": 68080,
-      "status": "canon"
-    },
-    {
-      "key": "mario.webp",
-      "expression": "normal",
-      "asset": "mario/normal-abbc5b148533.webp",
-      "sha256": "6e6f14f8db0836488de6dd9f82ac8c91e9d16a9242fc61a0b894bb2f5c71e38d",
-      "bytes": 50828,
       "status": "canon"
     },
     {
@@ -8113,6 +8108,14 @@
       "status": "pass"
     },
     {
+      "key": "mario.webp",
+      "expression": "normal",
+      "asset": "mario/normal-b6ace77df120.webp",
+      "sha256": "f39cf8fa29ac07a9850a56c78f9051bd32a9492670ad8a7304915cbefab2a792",
+      "bytes": 62890,
+      "status": "pass"
+    },
+    {
       "key": "vlad_iii.webp",
       "expression": "angry",
       "asset": "vlad_iii/angry-9c259255ed39.webp",
@@ -8294,6 +8297,14 @@
       "asset": "fgo_388/happy-726f7d5126ea.webp",
       "sha256": "c066e9846770d21564a7c83b6ba8b5cda70540cfbbc51842c21655565a33445a",
       "bytes": 93010,
+      "status": "pass"
+    },
+    {
+      "key": "fgo_388.webp",
+      "expression": "puzzled",
+      "asset": "fgo_388/puzzled-dce4002d3314.webp",
+      "sha256": "7abb1b9c29a5645dc66cede786ef1a18787c7f36ee9b9686354277be9d4c80ee",
+      "bytes": 99300,
       "status": "pass"
     },
     {
