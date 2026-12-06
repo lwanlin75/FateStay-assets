@@ -2,6 +2,16 @@
   "schema": 1,
   "base": "",
   "entries": {
+    "833_meuniere.webp": {
+      "poses": {
+        "normal": "833_meuniere/normal.webp"
+      }
+    },
+    "852_cuauhtemoc_ocelotl.webp": {
+      "poses": {
+        "normal": "852_cuauhtemoc_ocelotl/normal.webp"
+      }
+    },
     "achilles.webp": {
       "poses": {
         "happy": "achilles/happy.webp",
@@ -47,6 +57,16 @@
         "normal": "akuta_hinako_crypter/normal.webp"
       }
     },
+    "alexandre_dumas.webp": {
+      "poses": {
+        "normal": "alexandre_dumas/normal.webp"
+      }
+    },
+    "alice_kuonji_mahoyo.webp": {
+      "poses": {
+        "normal": "alice_kuonji_mahoyo/normal.webp"
+      }
+    },
     "amakusa_shirou_apocrypha_priest.webp": {
       "poses": {
         "happy": "amakusa_shirou_apocrypha_priest/happy.webp",
@@ -75,6 +95,11 @@
         "shy": "angelica/shy.webp",
         "frown": "angelica/frown.webp",
         "normal": "angelica/normal.webp"
+      }
+    },
+    "arcueid_brunestud_tsukihime.webp": {
+      "poses": {
+        "normal": "arcueid_brunestud_tsukihime/normal.webp"
       }
     },
     "artoria_pendragon_lancer_alter.webp": {
@@ -197,6 +222,11 @@
         "normal": "character_uid_141/normal.webp"
       }
     },
+    "character_uid_142.webp": {
+      "poses": {
+        "normal": "character_uid_142/normal.webp"
+      }
+    },
     "character_uid_143.webp": {
       "poses": {
         "happy": "character_uid_143/happy.webp",
@@ -232,6 +262,11 @@
         "normal": "character_uid_145/normal.webp"
       }
     },
+    "character_uid_146.webp": {
+      "poses": {
+        "normal": "character_uid_146/normal.webp"
+      }
+    },
     "character_uid_147.webp": {
       "poses": {
         "happy": "character_uid_147/happy.webp",
@@ -245,6 +280,11 @@
         "shy": "character_uid_147/shy.webp",
         "frown": "character_uid_147/frown.webp",
         "normal": "character_uid_147/normal.webp"
+      }
+    },
+    "character_uid_152.webp": {
+      "poses": {
+        "normal": "character_uid_152/normal.webp"
       }
     },
     "character_uid_165.webp": {
@@ -275,6 +315,16 @@
         "shy": "character_uid_166/shy.webp",
         "frown": "character_uid_166/frown.webp",
         "normal": "character_uid_166/normal.webp"
+      }
+    },
+    "character_uid_168.webp": {
+      "poses": {
+        "normal": "character_uid_168/normal.webp"
+      }
+    },
+    "character_uid_171.webp": {
+      "poses": {
+        "normal": "character_uid_171/normal.webp"
       }
     },
     "chiron.webp": {
@@ -310,6 +360,11 @@
         "shy": "darius/shy.webp",
         "frown": "darius/frown.webp",
         "normal": "darius/normal.webp"
+      }
+    },
+    "eiri_fumizuka.webp": {
+      "poses": {
+        "normal": "eiri_fumizuka/normal.webp"
       }
     },
     "erika.webp": {
@@ -398,6 +453,7 @@
         "smirk": "fate_1129_922/smirk.webp",
         "thinking": "fate_1129_922/thinking.webp",
         "shy": "fate_1129_922/shy.webp",
+        "frown": "fate_1129_922/frown.webp",
         "normal": "fate_1129_922/normal.webp"
       }
     },
@@ -427,6 +483,7 @@
         "smirk": "fate_1129_924_male/smirk.webp",
         "thinking": "fate_1129_924_male/thinking.webp",
         "shy": "fate_1129_924_male/shy.webp",
+        "frown": "fate_1129_924_male/frown.webp",
         "normal": "fate_1129_924_male/normal.webp"
       }
     },
@@ -493,6 +550,11 @@
         "shy": "fate_1129_930/shy.webp",
         "frown": "fate_1129_930/frown.webp",
         "normal": "fate_1129_930/normal.webp"
+      }
+    },
+    "fate_1129_932.webp": {
+      "poses": {
+        "normal": "fate_1129_932/normal.webp"
       }
     },
     "fate_1129_933.webp": {
@@ -595,6 +657,11 @@
         "normal": "fgo_102/normal.webp"
       }
     },
+    "fgo_103.webp": {
+      "poses": {
+        "normal": "fgo_103/normal.webp"
+      }
+    },
     "fgo_104.webp": {
       "poses": {
         "happy": "fgo_104/happy.webp",
@@ -606,6 +673,7 @@
         "smirk": "fgo_104/smirk.webp",
         "thinking": "fgo_104/thinking.webp",
         "shy": "fgo_104/shy.webp",
+        "frown": "fgo_104/frown.webp",
         "normal": "fgo_104/normal.webp"
       }
     },
@@ -650,6 +718,7 @@
         "smirk": "fgo_113/smirk.webp",
         "thinking": "fgo_113/thinking.webp",
         "shy": "fgo_113/shy.webp",
+        "frown": "fgo_113/frown.webp",
         "normal": "fgo_113/normal.webp"
       }
     },
@@ -728,6 +797,11 @@
         "normal": "fgo_127/normal.webp"
       }
     },
+    "fgo_129.webp": {
+      "poses": {
+        "normal": "fgo_129/normal.webp"
+      }
+    },
     "fgo_13.webp": {
       "poses": {
         "happy": "fgo_13/happy.webp",
@@ -758,6 +832,16 @@
         "normal": "fgo_130/normal.webp"
       }
     },
+    "fgo_132.webp": {
+      "poses": {
+        "normal": "fgo_132/normal.webp"
+      }
+    },
+    "fgo_133.webp": {
+      "poses": {
+        "normal": "fgo_133/normal.webp"
+      }
+    },
     "fgo_136.webp": {
       "poses": {
         "happy": "fgo_136/happy.webp",
@@ -783,6 +867,8 @@
         "smirk": "fgo_138/smirk.webp",
         "thinking": "fgo_138/thinking.webp",
         "shy": "fgo_138/shy.webp",
+        "puzzled": "fgo_138/puzzled.webp",
+        "frown": "fgo_138/frown.webp",
         "normal": "fgo_138/normal.webp"
       }
     },
@@ -872,6 +958,7 @@
         "smirk": "fgo_148/smirk.webp",
         "thinking": "fgo_148/thinking.webp",
         "shy": "fgo_148/shy.webp",
+        "frown": "fgo_148/frown.webp",
         "normal": "fgo_148/normal.webp"
       }
     },
@@ -888,6 +975,11 @@
         "shy": "fgo_150/shy.webp",
         "frown": "fgo_150/frown.webp",
         "normal": "fgo_150/normal.webp"
+      }
+    },
+    "fgo_156.webp": {
+      "poses": {
+        "normal": "fgo_156/normal.webp"
       }
     },
     "fgo_158.webp": {
@@ -923,6 +1015,11 @@
     "fgo_162.webp": {
       "poses": {
         "normal": "fgo_162/normal.webp"
+      }
+    },
+    "fgo_163.webp": {
+      "poses": {
+        "normal": "fgo_163/normal.webp"
       }
     },
     "fgo_166.webp": {
@@ -985,14 +1082,34 @@
         "normal": "fgo_172/normal.webp"
       }
     },
+    "fgo_173.webp": {
+      "poses": {
+        "normal": "fgo_173/normal.webp"
+      }
+    },
     "fgo_174.webp": {
       "poses": {
         "normal": "fgo_174/normal.webp"
       }
     },
+    "fgo_175.webp": {
+      "poses": {
+        "normal": "fgo_175/normal.webp"
+      }
+    },
+    "fgo_176.webp": {
+      "poses": {
+        "normal": "fgo_176/normal.webp"
+      }
+    },
     "fgo_177.webp": {
       "poses": {
         "normal": "fgo_177/normal.webp"
+      }
+    },
+    "fgo_178.webp": {
+      "poses": {
+        "normal": "fgo_178/normal.webp"
       }
     },
     "fgo_179.webp": {
@@ -1055,6 +1172,8 @@
         "thinking": "fgo_186/thinking.webp",
         "shy": "fgo_186/shy.webp",
         "frown": "fgo_186/frown.webp",
+        "angry": "fgo_186/angry.webp",
+        "surprised": "fgo_186/surprised.webp",
         "normal": "fgo_186/normal.webp"
       }
     },
@@ -1215,6 +1334,11 @@
         "shy": "fgo_210/shy.webp",
         "frown": "fgo_210/frown.webp",
         "normal": "fgo_210/normal.webp"
+      }
+    },
+    "fgo_211.webp": {
+      "poses": {
+        "normal": "fgo_211/normal.webp"
       }
     },
     "fgo_212.webp": {
@@ -1418,6 +1542,7 @@
         "smirk": "fgo_233/smirk.webp",
         "thinking": "fgo_233/thinking.webp",
         "shy": "fgo_233/shy.webp",
+        "frown": "fgo_233/frown.webp",
         "normal": "fgo_233/normal.webp"
       }
     },
@@ -1738,6 +1863,11 @@
         "sad": "fgo_261/sad.webp",
         "surprised": "fgo_261/surprised.webp",
         "puzzled": "fgo_261/puzzled.webp",
+        "smug": "fgo_261/smug.webp",
+        "smirk": "fgo_261/smirk.webp",
+        "thinking": "fgo_261/thinking.webp",
+        "shy": "fgo_261/shy.webp",
+        "frown": "fgo_261/frown.webp",
         "normal": "fgo_261/normal.webp"
       }
     },
@@ -1832,7 +1962,13 @@
         "smirk": "fgo_269/smirk.webp",
         "thinking": "fgo_269/thinking.webp",
         "shy": "fgo_269/shy.webp",
+        "frown": "fgo_269/frown.webp",
         "normal": "fgo_269/normal.webp"
+      }
+    },
+    "fgo_27.webp": {
+      "poses": {
+        "normal": "fgo_27/normal.webp"
       }
     },
     "fgo_271.webp": {
@@ -1937,7 +2073,17 @@
         "thinking": "fgo_281/thinking.webp",
         "shy": "fgo_281/shy.webp",
         "frown": "fgo_281/frown.webp",
+        "happy": "fgo_281/happy.webp",
+        "angry": "fgo_281/angry.webp",
+        "sad": "fgo_281/sad.webp",
+        "surprised": "fgo_281/surprised.webp",
+        "puzzled": "fgo_281/puzzled.webp",
         "normal": "fgo_281/normal.webp"
+      }
+    },
+    "fgo_282.webp": {
+      "poses": {
+        "normal": "fgo_282/normal.webp"
       }
     },
     "fgo_284.webp": {
@@ -1977,6 +2123,11 @@
         "sad": "fgo_286/sad.webp",
         "surprised": "fgo_286/surprised.webp",
         "puzzled": "fgo_286/puzzled.webp",
+        "smug": "fgo_286/smug.webp",
+        "smirk": "fgo_286/smirk.webp",
+        "thinking": "fgo_286/thinking.webp",
+        "shy": "fgo_286/shy.webp",
+        "frown": "fgo_286/frown.webp",
         "normal": "fgo_286/normal.webp"
       }
     },
@@ -2145,11 +2296,6 @@
         "normal": "fgo_303/normal.webp"
       }
     },
-    "fgo_304.webp": {
-      "poses": {
-        "normal": "fgo_304/normal.webp"
-      }
-    },
     "fgo_305.webp": {
       "poses": {
         "smug": "fgo_305/smug.webp",
@@ -2157,6 +2303,11 @@
         "thinking": "fgo_305/thinking.webp",
         "shy": "fgo_305/shy.webp",
         "frown": "fgo_305/frown.webp",
+        "happy": "fgo_305/happy.webp",
+        "angry": "fgo_305/angry.webp",
+        "sad": "fgo_305/sad.webp",
+        "surprised": "fgo_305/surprised.webp",
+        "puzzled": "fgo_305/puzzled.webp",
         "normal": "fgo_305/normal.webp"
       }
     },
@@ -2297,6 +2448,11 @@
         "thinking": "fgo_318/thinking.webp",
         "shy": "fgo_318/shy.webp",
         "frown": "fgo_318/frown.webp",
+        "happy": "fgo_318/happy.webp",
+        "angry": "fgo_318/angry.webp",
+        "sad": "fgo_318/sad.webp",
+        "surprised": "fgo_318/surprised.webp",
+        "puzzled": "fgo_318/puzzled.webp",
         "normal": "fgo_318/normal.webp"
       }
     },
@@ -2371,6 +2527,7 @@
         "smirk": "fgo_323/smirk.webp",
         "thinking": "fgo_323/thinking.webp",
         "shy": "fgo_323/shy.webp",
+        "frown": "fgo_323/frown.webp",
         "normal": "fgo_323/normal.webp"
       }
     },
@@ -2422,6 +2579,11 @@
         "shy": "fgo_328/shy.webp",
         "frown": "fgo_328/frown.webp",
         "normal": "fgo_328/normal.webp"
+      }
+    },
+    "fgo_329.webp": {
+      "poses": {
+        "normal": "fgo_329/normal.webp"
       }
     },
     "fgo_33.webp": {
@@ -2592,6 +2754,11 @@
         "shy": "fgo_35/shy.webp",
         "frown": "fgo_35/frown.webp",
         "normal": "fgo_35/normal.webp"
+      }
+    },
+    "fgo_350.webp": {
+      "poses": {
+        "normal": "fgo_350/normal.webp"
       }
     },
     "fgo_351.webp": {
@@ -2811,6 +2978,11 @@
         "sad": "fgo_371/sad.webp",
         "surprised": "fgo_371/surprised.webp",
         "puzzled": "fgo_371/puzzled.webp",
+        "smug": "fgo_371/smug.webp",
+        "smirk": "fgo_371/smirk.webp",
+        "thinking": "fgo_371/thinking.webp",
+        "shy": "fgo_371/shy.webp",
+        "frown": "fgo_371/frown.webp",
         "normal": "fgo_371/normal.webp"
       }
     },
@@ -2909,6 +3081,11 @@
         "normal": "fgo_379/normal.webp"
       }
     },
+    "fgo_380.webp": {
+      "poses": {
+        "normal": "fgo_380/normal.webp"
+      }
+    },
     "fgo_381.webp": {
       "poses": {
         "happy": "fgo_381/happy.webp",
@@ -2954,6 +3131,11 @@
         "normal": "fgo_384/normal.webp"
       }
     },
+    "fgo_385.webp": {
+      "poses": {
+        "normal": "fgo_385/normal.webp"
+      }
+    },
     "fgo_386.webp": {
       "poses": {
         "happy": "fgo_386/happy.webp",
@@ -2967,6 +3149,11 @@
         "shy": "fgo_386/shy.webp",
         "frown": "fgo_386/frown.webp",
         "normal": "fgo_386/normal.webp"
+      }
+    },
+    "fgo_387.webp": {
+      "poses": {
+        "normal": "fgo_387/normal.webp"
       }
     },
     "fgo_390.webp": {
@@ -3089,6 +3276,11 @@
         "normal": "fgo_399/normal.webp"
       }
     },
+    "fgo_400.webp": {
+      "poses": {
+        "normal": "fgo_400/normal.webp"
+      }
+    },
     "fgo_401.webp": {
       "poses": {
         "happy": "fgo_401/happy.webp",
@@ -3119,12 +3311,23 @@
         "normal": "fgo_402/normal.webp"
       }
     },
+    "fgo_403.webp": {
+      "poses": {
+        "normal": "fgo_403/normal.webp"
+      }
+    },
     "fgo_406.webp": {
       "poses": {
         "smug": "fgo_406/smug.webp",
         "smirk": "fgo_406/smirk.webp",
         "thinking": "fgo_406/thinking.webp",
         "shy": "fgo_406/shy.webp",
+        "happy": "fgo_406/happy.webp",
+        "angry": "fgo_406/angry.webp",
+        "sad": "fgo_406/sad.webp",
+        "surprised": "fgo_406/surprised.webp",
+        "puzzled": "fgo_406/puzzled.webp",
+        "frown": "fgo_406/frown.webp",
         "normal": "fgo_406/normal.webp"
       }
     },
@@ -3139,7 +3342,18 @@
         "smirk": "fgo_407/smirk.webp",
         "thinking": "fgo_407/thinking.webp",
         "shy": "fgo_407/shy.webp",
+        "frown": "fgo_407/frown.webp",
         "normal": "fgo_407/normal.webp"
+      }
+    },
+    "fgo_409.webp": {
+      "poses": {
+        "normal": "fgo_409/normal.webp"
+      }
+    },
+    "fgo_410.webp": {
+      "poses": {
+        "normal": "fgo_410/normal.webp"
       }
     },
     "fgo_413.webp": {
@@ -3155,6 +3369,11 @@
         "shy": "fgo_413/shy.webp",
         "frown": "fgo_413/frown.webp",
         "normal": "fgo_413/normal.webp"
+      }
+    },
+    "fgo_418.webp": {
+      "poses": {
+        "normal": "fgo_418/normal.webp"
       }
     },
     "fgo_42.webp": {
@@ -3262,6 +3481,11 @@
         "normal": "fgo_430/normal.webp"
       }
     },
+    "fgo_431.webp": {
+      "poses": {
+        "normal": "fgo_431/normal.webp"
+      }
+    },
     "fgo_433.webp": {
       "poses": {
         "happy": "fgo_433/happy.webp",
@@ -3275,6 +3499,11 @@
         "shy": "fgo_433/shy.webp",
         "frown": "fgo_433/frown.webp",
         "normal": "fgo_433/normal.webp"
+      }
+    },
+    "fgo_434.webp": {
+      "poses": {
+        "normal": "fgo_434/normal.webp"
       }
     },
     "fgo_435.webp": {
@@ -3374,6 +3603,11 @@
         "sad": "fgo_445/sad.webp",
         "surprised": "fgo_445/surprised.webp",
         "puzzled": "fgo_445/puzzled.webp",
+        "smug": "fgo_445/smug.webp",
+        "smirk": "fgo_445/smirk.webp",
+        "thinking": "fgo_445/thinking.webp",
+        "shy": "fgo_445/shy.webp",
+        "frown": "fgo_445/frown.webp",
         "normal": "fgo_445/normal.webp"
       }
     },
@@ -3414,6 +3648,11 @@
         "sad": "fgo_45/sad.webp",
         "surprised": "fgo_45/surprised.webp",
         "puzzled": "fgo_45/puzzled.webp",
+        "smug": "fgo_45/smug.webp",
+        "smirk": "fgo_45/smirk.webp",
+        "thinking": "fgo_45/thinking.webp",
+        "shy": "fgo_45/shy.webp",
+        "frown": "fgo_45/frown.webp",
         "normal": "fgo_45/normal.webp"
       }
     },
@@ -3443,6 +3682,7 @@
         "smirk": "fgo_453/smirk.webp",
         "thinking": "fgo_453/thinking.webp",
         "shy": "fgo_453/shy.webp",
+        "frown": "fgo_453/frown.webp",
         "normal": "fgo_453/normal.webp"
       }
     },
@@ -3489,6 +3729,16 @@
         "shy": "fgo_456/shy.webp",
         "frown": "fgo_456/frown.webp",
         "normal": "fgo_456/normal.webp"
+      }
+    },
+    "fgo_49.webp": {
+      "poses": {
+        "normal": "fgo_49/normal.webp"
+      }
+    },
+    "fgo_5.webp": {
+      "poses": {
+        "normal": "fgo_5/normal.webp"
       }
     },
     "fgo_51.webp": {
@@ -3552,6 +3802,7 @@
         "thinking": "fgo_58/thinking.webp",
         "shy": "fgo_58/shy.webp",
         "frown": "fgo_58/frown.webp",
+        "sad": "fgo_58/sad.webp",
         "normal": "fgo_58/normal.webp"
       }
     },
@@ -3568,6 +3819,11 @@
         "shy": "fgo_60/shy.webp",
         "frown": "fgo_60/frown.webp",
         "normal": "fgo_60/normal.webp"
+      }
+    },
+    "fgo_61.webp": {
+      "poses": {
+        "normal": "fgo_61/normal.webp"
       }
     },
     "fgo_62.webp": {
@@ -3630,6 +3886,16 @@
         "normal": "fgo_73/normal.webp"
       }
     },
+    "fgo_77.webp": {
+      "poses": {
+        "normal": "fgo_77/normal.webp"
+      }
+    },
+    "fgo_8.webp": {
+      "poses": {
+        "normal": "fgo_8/normal.webp"
+      }
+    },
     "fgo_80.webp": {
       "poses": {
         "normal": "fgo_80/normal.webp"
@@ -3657,7 +3923,17 @@
         "thinking": "fgo_87/thinking.webp",
         "shy": "fgo_87/shy.webp",
         "frown": "fgo_87/frown.webp",
+        "happy": "fgo_87/happy.webp",
+        "angry": "fgo_87/angry.webp",
+        "sad": "fgo_87/sad.webp",
+        "surprised": "fgo_87/surprised.webp",
+        "puzzled": "fgo_87/puzzled.webp",
         "normal": "fgo_87/normal.webp"
+      }
+    },
+    "fgo_90.webp": {
+      "poses": {
+        "normal": "fgo_90/normal.webp"
       }
     },
     "fgo_95.webp": {
@@ -3667,6 +3943,11 @@
         "sad": "fgo_95/sad.webp",
         "surprised": "fgo_95/surprised.webp",
         "puzzled": "fgo_95/puzzled.webp",
+        "smug": "fgo_95/smug.webp",
+        "smirk": "fgo_95/smirk.webp",
+        "thinking": "fgo_95/thinking.webp",
+        "shy": "fgo_95/shy.webp",
+        "frown": "fgo_95/frown.webp",
         "normal": "fgo_95/normal.webp"
       }
     },
@@ -3960,6 +4241,11 @@
         "normal": "medb/normal.webp"
       }
     },
+    "minamoto_no_raikou.webp": {
+      "poses": {
+        "normal": "minamoto_no_raikou/normal.webp"
+      }
+    },
     "miyako.webp": {
       "poses": {
         "happy": "miyako/happy.webp",
@@ -3973,6 +4259,11 @@
         "shy": "miyako/shy.webp",
         "frown": "miyako/frown.webp",
         "normal": "miyako/normal.webp"
+      }
+    },
+    "mordred.webp": {
+      "poses": {
+        "normal": "mordred/normal.webp"
       }
     },
     "noel.webp": {
@@ -4049,7 +4340,10 @@
         "puzzled": "robin/puzzled.webp",
         "sad": "robin/sad.webp",
         "shy": "robin/shy.webp",
-        "thinking": "robin/thinking.webp"
+        "thinking": "robin/thinking.webp",
+        "smirk": "robin/smirk.webp",
+        "smug": "robin/smug.webp",
+        "surprised": "robin/surprised.webp"
       }
     },
     "scandinavia_peperoncino_fgo.webp": {
@@ -4087,6 +4381,13 @@
         "normal": "shuten_douji/normal.webp"
       }
     },
+    "sieg_apocrypha_homunculus.webp": {
+      "poses": {
+        "angry": "sieg_apocrypha_homunculus/angry.webp",
+        "shy": "sieg_apocrypha_homunculus/shy.webp",
+        "thinking": "sieg_apocrypha_homunculus/thinking.webp"
+      }
+    },
     "siegfried.webp": {
       "poses": {
         "happy": "siegfried/happy.webp",
@@ -4098,6 +4399,7 @@
         "smirk": "siegfried/smirk.webp",
         "thinking": "siegfried/thinking.webp",
         "shy": "siegfried/shy.webp",
+        "frown": "siegfried/frown.webp",
         "normal": "siegfried/normal.webp"
       }
     },
@@ -4144,6 +4446,11 @@
         "shy": "tatsuko/shy.webp",
         "frown": "tatsuko/frown.webp",
         "normal": "tatsuko/normal.webp"
+      }
+    },
+    "tohsaka_rin_fz_child.webp": {
+      "poses": {
+        "normal": "tohsaka_rin_fz_child/normal.webp"
       }
     },
     "vlad_iii.webp": {
@@ -4208,6 +4515,28 @@
     }
   },
   "assets": [
+    {
+      "key": "833_meuniere.webp",
+      "expression": "normal",
+      "asset": "833_meuniere/normal.webp",
+      "sha256": "d614015387c077d31b690cf9bd01794129b60dfb24ec200fd071d64a8b71f1e2",
+      "bytes": 61374,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "852_cuauhtemoc_ocelotl.webp",
+      "expression": "normal",
+      "asset": "852_cuauhtemoc_ocelotl/normal.webp",
+      "sha256": "84a3b9c98791ce06a4736ac939ef29a2a35fe0e414854bd2163033f42b90ad8c",
+      "bytes": 176726,
+      "canvas": [
+        576,
+        864
+      ]
+    },
     {
       "key": "achilles.webp",
       "expression": "happy",
@@ -4572,6 +4901,28 @@
       ]
     },
     {
+      "key": "alexandre_dumas.webp",
+      "expression": "normal",
+      "asset": "alexandre_dumas/normal.webp",
+      "sha256": "b56d8e6935f04d3fedc72d9d3cc02dd7d532b0c1b15f316eecb30cf785091102",
+      "bytes": 58316,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "alice_kuonji_mahoyo.webp",
+      "expression": "normal",
+      "asset": "alice_kuonji_mahoyo/normal.webp",
+      "sha256": "c6488707dcec09de6b8af6037cfd18c79690c3d3a4e739809b846ed32ad5f80b",
+      "bytes": 38114,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "amakusa_shirou_apocrypha_priest.webp",
       "expression": "happy",
       "asset": "amakusa_shirou_apocrypha_priest/happy.webp",
@@ -4808,6 +5159,17 @@
       "asset": "angelica/normal.webp",
       "sha256": "0fe58cdb6f24af8638cabc40609fc95abedaff918f6e4feca9e43847188f6ed5",
       "bytes": 128414,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "arcueid_brunestud_tsukihime.webp",
+      "expression": "normal",
+      "asset": "arcueid_brunestud_tsukihime/normal.webp",
+      "sha256": "16e0b4f25288fae7803b143cef170b18e0368cdb86579f48ea21e1e2ae42fc91",
+      "bytes": 52328,
       "canvas": [
         576,
         864
@@ -5782,6 +6144,17 @@
       ]
     },
     {
+      "key": "character_uid_142.webp",
+      "expression": "normal",
+      "asset": "character_uid_142/normal.webp",
+      "sha256": "4c27bce59c822bfb45f328d2b89f0316387d64b78a496c9485bca15587cf86e4",
+      "bytes": 76072,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "character_uid_143.webp",
       "expression": "happy",
       "asset": "character_uid_143/happy.webp",
@@ -6035,6 +6408,17 @@
       ]
     },
     {
+      "key": "character_uid_146.webp",
+      "expression": "normal",
+      "asset": "character_uid_146/normal.webp",
+      "sha256": "2dfe38e4f61ee1444ccc46461465684a59c2af4fa570740399a192c33f132a5a",
+      "bytes": 60564,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "character_uid_147.webp",
       "expression": "happy",
       "asset": "character_uid_147/happy.webp",
@@ -6150,6 +6534,17 @@
       "asset": "character_uid_147/normal.webp",
       "sha256": "b68a4de64bb0c5c35a1d647b0be2bd65563f17ab99661ec92995ce3b0e013631",
       "bytes": 67504,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "character_uid_152.webp",
+      "expression": "normal",
+      "asset": "character_uid_152/normal.webp",
+      "sha256": "713f6c98ab0fe5764681a0b6a6c75f016dbf876caff828571e0d8af6cd699e04",
+      "bytes": 47540,
       "canvas": [
         576,
         864
@@ -6392,6 +6787,28 @@
       "asset": "character_uid_166/normal.webp",
       "sha256": "b116d2deb180c2eeb1bb920e21ca204cd459a45fd09da3ba627e5f59c7be6be2",
       "bytes": 60314,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "character_uid_168.webp",
+      "expression": "normal",
+      "asset": "character_uid_168/normal.webp",
+      "sha256": "1dbd7af0dc84fa3ed8f0a772f2dd8007794e5f6b5a17afeef2ffe0c6719c5d60",
+      "bytes": 114578,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "character_uid_171.webp",
+      "expression": "normal",
+      "asset": "character_uid_171/normal.webp",
+      "sha256": "886a1acff1192767046eb2884c39209ed341ca16051cfcc454d97ffb8e3a7ef6",
+      "bytes": 63180,
       "canvas": [
         576,
         864
@@ -6645,6 +7062,17 @@
       "asset": "darius/normal.webp",
       "sha256": "50d85213348a57da13ba2c7a8dd28659e3d7bbcd939f68df1d9b4f388cc194e0",
       "bytes": 54382,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "eiri_fumizuka.webp",
+      "expression": "normal",
+      "asset": "eiri_fumizuka/normal.webp",
+      "sha256": "3862b825cb5d89f192d89dc15589f208fce238038928f04b3a6d303903e43b89",
+      "bytes": 34956,
       "canvas": [
         576,
         864
@@ -7314,8 +7742,8 @@
       "key": "fate_1129_922.webp",
       "expression": "smug",
       "asset": "fate_1129_922/smug.webp",
-      "sha256": "fec91c53b4bf09d1f755d7f2dcb1d108a6002e6804cdfe633c6d4fe4f428df7b",
-      "bytes": 161946,
+      "sha256": "537b5cfddd4f85caf41d3253592562e6599add969081f166185ca06de743f4d4",
+      "bytes": 161616,
       "canvas": [
         576,
         864
@@ -7325,8 +7753,8 @@
       "key": "fate_1129_922.webp",
       "expression": "smirk",
       "asset": "fate_1129_922/smirk.webp",
-      "sha256": "a92479ec0404090be188b60be0672c333bb2e647fff6c2320651acec76646359",
-      "bytes": 171558,
+      "sha256": "e187ad8abc84726dbc286c3ae283291672e3ec32ed798b09c436b95c2bfeef96",
+      "bytes": 171398,
       "canvas": [
         576,
         864
@@ -7349,6 +7777,17 @@
       "asset": "fate_1129_922/shy.webp",
       "sha256": "103352e3dfca91876be701d4cf7912fe75538232f7adecfed38eef06a525fa76",
       "bytes": 157178,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fate_1129_922.webp",
+      "expression": "frown",
+      "asset": "fate_1129_922/frown.webp",
+      "sha256": "387897b21daefd7217618548543dda60ece1835643c40abd9d1f866ae592e94f",
+      "bytes": 136150,
       "canvas": [
         576,
         864
@@ -7545,8 +7984,8 @@
       "key": "fate_1129_924_male.webp",
       "expression": "smug",
       "asset": "fate_1129_924_male/smug.webp",
-      "sha256": "ccbde44eaee1d9e1c414fddce6f51a71b799950fe3ad46afd8d7aa685e5b6516",
-      "bytes": 82508,
+      "sha256": "7fc82eff707e5a84c8f4ab4a95909c139e84e563d7450a90b5fcde8dd0f243c6",
+      "bytes": 82378,
       "canvas": [
         576,
         864
@@ -7556,8 +7995,8 @@
       "key": "fate_1129_924_male.webp",
       "expression": "smirk",
       "asset": "fate_1129_924_male/smirk.webp",
-      "sha256": "c1720709527873c1393cfd34087abdc46d6507ab927aafa78d6f1b4459c1ed53",
-      "bytes": 78370,
+      "sha256": "3a9c0c1bd8d380cad93098f16cb425b0032ac1da70601cb159bcf9f4d8ecd23e",
+      "bytes": 78230,
       "canvas": [
         576,
         864
@@ -7567,8 +8006,8 @@
       "key": "fate_1129_924_male.webp",
       "expression": "thinking",
       "asset": "fate_1129_924_male/thinking.webp",
-      "sha256": "1c94b9447b94b48da21695313f4c82ccb627a0a6debea5618e752c2233245d4c",
-      "bytes": 73276,
+      "sha256": "c8641a58211a3aaad7c7e1086c45ea8dc889a428040bb8962278b0a3c6e31e4a",
+      "bytes": 73442,
       "canvas": [
         576,
         864
@@ -7578,8 +8017,19 @@
       "key": "fate_1129_924_male.webp",
       "expression": "shy",
       "asset": "fate_1129_924_male/shy.webp",
-      "sha256": "5f47001dfff783436f2be767395e21cdffb009659041985e575f91150ad80b8a",
-      "bytes": 65844,
+      "sha256": "f65d727a36baea2e160b5f141c3e9767174ace8897f63481a14d079ebcb79a4c",
+      "bytes": 65732,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fate_1129_924_male.webp",
+      "expression": "frown",
+      "asset": "fate_1129_924_male/frown.webp",
+      "sha256": "4dc8ff08c17069d209049c8cf7a86ff9fe59847739e28473c214c7ab4f5ac9c8",
+      "bytes": 63482,
       "canvas": [
         576,
         864
@@ -8086,6 +8536,17 @@
       "asset": "fate_1129_930/normal.webp",
       "sha256": "7e89075139dbc60f2c1d28f2a823385e05e272d829ad7f9f12b016b1ea23b841",
       "bytes": 88260,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fate_1129_932.webp",
+      "expression": "normal",
+      "asset": "fate_1129_932/normal.webp",
+      "sha256": "7f0c5c81a0714165ef5353d72e83aa7e9131770ccb4371781b3790b11425b680",
+      "bytes": 153966,
       "canvas": [
         576,
         864
@@ -8840,6 +9301,17 @@
       ]
     },
     {
+      "key": "fgo_103.webp",
+      "expression": "normal",
+      "asset": "fgo_103/normal.webp",
+      "sha256": "9e42619fb2d189c95eee408614ddc1472270557eb1afce5e4598a3c9c678bee6",
+      "bytes": 82160,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_104.webp",
       "expression": "happy",
       "asset": "fgo_104/happy.webp",
@@ -8898,8 +9370,8 @@
       "key": "fgo_104.webp",
       "expression": "smug",
       "asset": "fgo_104/smug.webp",
-      "sha256": "fb38d01f5bf6bcc47f5682c13656010a4c5e68e25aa2ff701f08521a5977d851",
-      "bytes": 81000,
+      "sha256": "7fe253b32175bf2e1309f71dc6b2205a73679b082c4f6ed5737e424a0f88a804",
+      "bytes": 80980,
       "canvas": [
         576,
         864
@@ -8909,8 +9381,8 @@
       "key": "fgo_104.webp",
       "expression": "smirk",
       "asset": "fgo_104/smirk.webp",
-      "sha256": "a05cf124a3eda3c03cce79a3a10af89bb6ba1e38cb0097a5527ec80b125befe5",
-      "bytes": 79822,
+      "sha256": "da20c86f2a82f1fd9115ac855a409d5a646922401d82953a68e28eebf2be3439",
+      "bytes": 79676,
       "canvas": [
         576,
         864
@@ -8920,8 +9392,8 @@
       "key": "fgo_104.webp",
       "expression": "thinking",
       "asset": "fgo_104/thinking.webp",
-      "sha256": "fa312afd4f45f6c031461a2f870e7f3880bcb5454fee59f1c2d74f097b43f336",
-      "bytes": 69070,
+      "sha256": "bc540111d2d4ce1d118e98b44b356b183a52c9ffc13f98c97fabc0b479e7b52f",
+      "bytes": 68244,
       "canvas": [
         576,
         864
@@ -8931,8 +9403,19 @@
       "key": "fgo_104.webp",
       "expression": "shy",
       "asset": "fgo_104/shy.webp",
-      "sha256": "048845e7798147e10d59a6b12d1f99a65b1826c52d86da489adcc2ea754f96ba",
-      "bytes": 63338,
+      "sha256": "22252fb8fc8d5a71e649532f483d46d9d204cc50c43fb91ff7f01385dd512845",
+      "bytes": 63508,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_104.webp",
+      "expression": "frown",
+      "asset": "fgo_104/frown.webp",
+      "sha256": "33c46327b0a286fb065a8c131048cc3c600f7d5a7660d03ef2691c7b490ebd11",
+      "bytes": 64224,
       "canvas": [
         576,
         864
@@ -9285,6 +9768,17 @@
       "asset": "fgo_113/shy.webp",
       "sha256": "854b7176eb7dc0fad9f1da6b45acf68b46127e3d946b2290208a395f70ede795",
       "bytes": 121372,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_113.webp",
+      "expression": "frown",
+      "asset": "fgo_113/frown.webp",
+      "sha256": "6ca9ab9b8c73a8a0a4664ff629365e6a4c8b7bba46c510ff8399532e7e5b90c9",
+      "bytes": 98912,
       "canvas": [
         576,
         864
@@ -9907,6 +10401,17 @@
       ]
     },
     {
+      "key": "fgo_129.webp",
+      "expression": "normal",
+      "asset": "fgo_129/normal.webp",
+      "sha256": "5abbcbb6a52072b133f8afa5022c49241338c56687dd0c7005fe8d4ec01ac158",
+      "bytes": 67336,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_13.webp",
       "expression": "happy",
       "asset": "fgo_13/happy.webp",
@@ -10149,6 +10654,28 @@
       ]
     },
     {
+      "key": "fgo_132.webp",
+      "expression": "normal",
+      "asset": "fgo_132/normal.webp",
+      "sha256": "794a13f65c0901a7762e689dc671a2cb09688a177f5bb7e042cf2e02da75cb73",
+      "bytes": 72512,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_133.webp",
+      "expression": "normal",
+      "asset": "fgo_133/normal.webp",
+      "sha256": "f9043c3c7f8d3f742fd5f067b4782fc3f0208bed914e360d7e4167aef87baa91",
+      "bytes": 122420,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_136.webp",
       "expression": "happy",
       "asset": "fgo_136/happy.webp",
@@ -10273,8 +10800,8 @@
       "key": "fgo_138.webp",
       "expression": "happy",
       "asset": "fgo_138/happy.webp",
-      "sha256": "b29e409ebd04f5a4507643aea5a8a9b18b5bf67e683c9802c5303ee5fb441743",
-      "bytes": 121218,
+      "sha256": "79f52d6531cac24451baea6e88e446b8851ef2e79847d20e6dca83733cb431bb",
+      "bytes": 121020,
       "canvas": [
         576,
         864
@@ -10284,8 +10811,8 @@
       "key": "fgo_138.webp",
       "expression": "angry",
       "asset": "fgo_138/angry.webp",
-      "sha256": "7aec44b9f3faf026299649d2aaaf5527cdd319607ba8f8ac27b5416ad5b17fe2",
-      "bytes": 114466,
+      "sha256": "664fd221c18776f7ba08ee5f7db81d9ed0809f7d4f3808c9677d153ba18f407d",
+      "bytes": 113994,
       "canvas": [
         576,
         864
@@ -10295,8 +10822,8 @@
       "key": "fgo_138.webp",
       "expression": "sad",
       "asset": "fgo_138/sad.webp",
-      "sha256": "7bbf7013a8843d3a2ac9291a5745159fbd1630dddf3c8b142433336c3a128f29",
-      "bytes": 105646,
+      "sha256": "de18ffe294975b8bf33be57135ccdac9d9621f79109cd4403705c729e3be12bd",
+      "bytes": 103610,
       "canvas": [
         576,
         864
@@ -10306,8 +10833,8 @@
       "key": "fgo_138.webp",
       "expression": "surprised",
       "asset": "fgo_138/surprised.webp",
-      "sha256": "0376d9424e0633a1eca3599f7e869228214bc5e57c5c175bded9c43b95ca9410",
-      "bytes": 118180,
+      "sha256": "361ca0888efe50a18feb7d98cf2554a96a7c14e9c5f021a140326c879c6cad50",
+      "bytes": 117368,
       "canvas": [
         576,
         864
@@ -10317,8 +10844,8 @@
       "key": "fgo_138.webp",
       "expression": "smug",
       "asset": "fgo_138/smug.webp",
-      "sha256": "56154c15e7b81099363117f97f49f0a83f68150ad24ea1b85fe51317e5ace4c8",
-      "bytes": 127106,
+      "sha256": "57be64b2462712d9ce8f0586c8bd6f0a5c97d6d7c5571d7dd27c84d2317630cd",
+      "bytes": 127826,
       "canvas": [
         576,
         864
@@ -10328,8 +10855,8 @@
       "key": "fgo_138.webp",
       "expression": "smirk",
       "asset": "fgo_138/smirk.webp",
-      "sha256": "d336559a7af26ebe788785ca98675ac58b9766965383144e97eeef425f2c260b",
-      "bytes": 124048,
+      "sha256": "1fe1783f1926efc077e51e2936ce28eef939419448a81c4665ee020e9e629daa",
+      "bytes": 124514,
       "canvas": [
         576,
         864
@@ -10339,8 +10866,8 @@
       "key": "fgo_138.webp",
       "expression": "thinking",
       "asset": "fgo_138/thinking.webp",
-      "sha256": "926577f720efdaf3489fb1848f346ff77c2ad3eb99b370c9f6cf94dc7ac363b0",
-      "bytes": 115970,
+      "sha256": "50ba1f2ed2acbcc0c3e2f598edbd2e04493bc14fe33a84170fcd4d207f496e67",
+      "bytes": 116678,
       "canvas": [
         576,
         864
@@ -10350,8 +10877,30 @@
       "key": "fgo_138.webp",
       "expression": "shy",
       "asset": "fgo_138/shy.webp",
-      "sha256": "802c1835b2e5bb259f56799a17c6120a4596ad7b1f26cce0262ea705bedf9765",
-      "bytes": 116474,
+      "sha256": "83308e1aa1d4b8033a55257054eb8bde4e24a557beb356d698a7800609ea99b0",
+      "bytes": 116386,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_138.webp",
+      "expression": "puzzled",
+      "asset": "fgo_138/puzzled.webp",
+      "sha256": "f87d414d2280fc57bb0a7d8f9d65c6400610e80b10d5f19b177e0b6e83357d83",
+      "bytes": 118688,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_138.webp",
+      "expression": "frown",
+      "asset": "fgo_138/frown.webp",
+      "sha256": "b2b2d4bdaa60727b6d754a732f05a3bcf79060ee69d593c1af331b74b67da114",
+      "bytes": 107374,
       "canvas": [
         576,
         864
@@ -10361,8 +10910,8 @@
       "key": "fgo_138.webp",
       "expression": "normal",
       "asset": "fgo_138/normal.webp",
-      "sha256": "79871f133957f956b91d448ae4ca4adef4f1e2fff8f68f9b86b85de18bd760bc",
-      "bytes": 112824,
+      "sha256": "12fad5a0ce5d2dc215b781ffcbc12a875a1faf2a848a38ad3dad7f16605e5f31",
+      "bytes": 113612,
       "canvas": [
         576,
         864
@@ -11032,8 +11581,8 @@
       "key": "fgo_148.webp",
       "expression": "smug",
       "asset": "fgo_148/smug.webp",
-      "sha256": "f4a1c60ab12aad6c44ce249fa7fe74b2b6a34dd37a7806904346288e8a9b8a26",
-      "bytes": 100958,
+      "sha256": "ad9cdbbc1076cd836524ae9aa1b74de153aa6b01b61b2dce500006bec9739bbd",
+      "bytes": 101308,
       "canvas": [
         576,
         864
@@ -11043,8 +11592,8 @@
       "key": "fgo_148.webp",
       "expression": "smirk",
       "asset": "fgo_148/smirk.webp",
-      "sha256": "296b3268f33f931c4d7d5580637958fb2bd457ea163d882e76537683ac83338a",
-      "bytes": 92878,
+      "sha256": "e773609871733ca28b621b7392965399c6c16d7ea432138b6bbd26e1b8999665",
+      "bytes": 92980,
       "canvas": [
         576,
         864
@@ -11054,8 +11603,8 @@
       "key": "fgo_148.webp",
       "expression": "thinking",
       "asset": "fgo_148/thinking.webp",
-      "sha256": "a795af0be433a1a204601b7bf5883ba938cfe3e1284bc03c7aaad6409e50f441",
-      "bytes": 71528,
+      "sha256": "667b96c93f1b107aa3b7c2dbc9905c561603467b1bdb455ff1ef1e7515eb1605",
+      "bytes": 71302,
       "canvas": [
         576,
         864
@@ -11065,8 +11614,19 @@
       "key": "fgo_148.webp",
       "expression": "shy",
       "asset": "fgo_148/shy.webp",
-      "sha256": "1c5b23ca3b7872ce9d3782ee92373edd3fe0f07e4eeac8cebca84b475dd5f4b7",
-      "bytes": 72574,
+      "sha256": "740a3e8cd2c8875e696f048a856a07cb32786b63f0c7f94eb30cdbbd306081e7",
+      "bytes": 72542,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_148.webp",
+      "expression": "frown",
+      "asset": "fgo_148/frown.webp",
+      "sha256": "4f3665420763765afc65e2d70864e699ebce0b0b81fac18dbee60502ce1efc34",
+      "bytes": 72068,
       "canvas": [
         576,
         864
@@ -11199,6 +11759,17 @@
       "asset": "fgo_150/normal.webp",
       "sha256": "c03b732e2d3657223a1950c3df2cb9a12c60d220f7c3f225c0e4962fd53e40cb",
       "bytes": 129906,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_156.webp",
+      "expression": "normal",
+      "asset": "fgo_156/normal.webp",
+      "sha256": "f3a33e2a40d6b659e38feba4d64ecbe20439c5a665b6c8fe49b6529f831e2828",
+      "bytes": 151024,
       "canvas": [
         576,
         864
@@ -11452,6 +12023,17 @@
       "asset": "fgo_162/normal.webp",
       "sha256": "d30ae071facbeb7593b0f03ee96bde542b95a4337d11fdbfaadeffed40023e10",
       "bytes": 143856,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_163.webp",
+      "expression": "normal",
+      "asset": "fgo_163/normal.webp",
+      "sha256": "d41ae5060414cb45dbde512e1424487535346d5d44a4bb56e547fd84de11aa4f",
+      "bytes": 127072,
       "canvas": [
         576,
         864
@@ -11942,6 +12524,17 @@
       ]
     },
     {
+      "key": "fgo_173.webp",
+      "expression": "normal",
+      "asset": "fgo_173/normal.webp",
+      "sha256": "3892b532de5a134d6a62a3053751edcbed8e2d22aace19608eab2c48bba60664",
+      "bytes": 54548,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_174.webp",
       "expression": "normal",
       "asset": "fgo_174/normal.webp",
@@ -11953,11 +12546,44 @@
       ]
     },
     {
+      "key": "fgo_175.webp",
+      "expression": "normal",
+      "asset": "fgo_175/normal.webp",
+      "sha256": "1bc6daeec00a7a6c09e57e29f848890e17ccd0e8fd7fa1b30e4e786153b3816f",
+      "bytes": 109390,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_176.webp",
+      "expression": "normal",
+      "asset": "fgo_176/normal.webp",
+      "sha256": "ba7123218a49298eb323e208d42aa23b961b54954c648ef0554f381f8f96f8bb",
+      "bytes": 82626,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_177.webp",
       "expression": "normal",
       "asset": "fgo_177/normal.webp",
       "sha256": "a205629bacb69be20dddb74b5d8c59379e113d2aab866bcbfc0b61b1cda320ef",
       "bytes": 62944,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_178.webp",
+      "expression": "normal",
+      "asset": "fgo_178/normal.webp",
+      "sha256": "0cf8e027b772bf0ba2b696fe2da2aeca5adfc22c88b4226814b0a92ec340e218",
+      "bytes": 98450,
       "canvas": [
         576,
         864
@@ -12341,8 +12967,8 @@
       "key": "fgo_186.webp",
       "expression": "happy",
       "asset": "fgo_186/happy.webp",
-      "sha256": "d1989e3ffd80fede3dab7bca6f091ef0f2eee5256d1eb222d58031f70dfccd00",
-      "bytes": 108136,
+      "sha256": "18164e814222c52172d7a26a71d84d2dcda75466dc734cb736eead7c6c4c9d5d",
+      "bytes": 108572,
       "canvas": [
         576,
         864
@@ -12352,8 +12978,8 @@
       "key": "fgo_186.webp",
       "expression": "sad",
       "asset": "fgo_186/sad.webp",
-      "sha256": "6d4444ca54db0ae09b088b840cf7005c9522f73b8f9b53b3d3eb354d8e0dc761",
-      "bytes": 74658,
+      "sha256": "d85e448612010183a91976fdc42ae42d08a7f77f79859f5178a50ed5e5e4e878",
+      "bytes": 74334,
       "canvas": [
         576,
         864
@@ -12363,8 +12989,8 @@
       "key": "fgo_186.webp",
       "expression": "puzzled",
       "asset": "fgo_186/puzzled.webp",
-      "sha256": "480f4fca2f9a3f7c3a9bd43e2902f67dde22ed2404ae6c3d2e62ff0a41318004",
-      "bytes": 99960,
+      "sha256": "87c23ca930f642462fb8b046674d8bd56074f1b161573fdc780207ac6afdaf85",
+      "bytes": 100824,
       "canvas": [
         576,
         864
@@ -12374,8 +13000,8 @@
       "key": "fgo_186.webp",
       "expression": "smug",
       "asset": "fgo_186/smug.webp",
-      "sha256": "18217075ceca79bd9d3ff5fedff0417e1c76ae4b30d4b04e899b7bb2ea0774f9",
-      "bytes": 80502,
+      "sha256": "1d5aebce2641a51f7d4b33534e11c0d36d814d415a3edf9b3b68ad8f213cb560",
+      "bytes": 80126,
       "canvas": [
         576,
         864
@@ -12385,8 +13011,8 @@
       "key": "fgo_186.webp",
       "expression": "smirk",
       "asset": "fgo_186/smirk.webp",
-      "sha256": "faf2e617a275a4c3deb9389bd9952b737b3dae5e66a6372545ef0bf815fdb019",
-      "bytes": 77466,
+      "sha256": "6b9311d058bd391aadfa013e116a29ff24e400131a9c8571b1a9ccc705258a6f",
+      "bytes": 77526,
       "canvas": [
         576,
         864
@@ -12396,8 +13022,8 @@
       "key": "fgo_186.webp",
       "expression": "thinking",
       "asset": "fgo_186/thinking.webp",
-      "sha256": "20dbf204573e474b148c746df264298d720a19f3e8b85f9e832ba1567b110ad4",
-      "bytes": 65196,
+      "sha256": "a546f4a8f0a01668c05ba9b8c1fbd5194d4918b1fe8d4518b82a90df32b6a7d6",
+      "bytes": 65036,
       "canvas": [
         576,
         864
@@ -12407,8 +13033,8 @@
       "key": "fgo_186.webp",
       "expression": "shy",
       "asset": "fgo_186/shy.webp",
-      "sha256": "f53a023b7e9adec410207e0deac51e8ae70e5b20aa1b293a4f8b4b3a59b16562",
-      "bytes": 69692,
+      "sha256": "d382d371159c20ddf532b182a8a2b3e4627bd2328f28ab7fedee089e89275f90",
+      "bytes": 69452,
       "canvas": [
         576,
         864
@@ -12418,8 +13044,30 @@
       "key": "fgo_186.webp",
       "expression": "frown",
       "asset": "fgo_186/frown.webp",
-      "sha256": "6ca0edae2abd60f7cac55dc155c9aa0fd6b665c3b27025e902b489d3d81c39d8",
-      "bytes": 72826,
+      "sha256": "e193cd06af9d93a8781dde6e5a6d99dc160b58d25ea140a5c4456dcaedea95c6",
+      "bytes": 72704,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_186.webp",
+      "expression": "angry",
+      "asset": "fgo_186/angry.webp",
+      "sha256": "2ea3fe9f0452e2106289e0efcf04416ed2e94c37d2981ee9919134333be8e220",
+      "bytes": 67928,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_186.webp",
+      "expression": "surprised",
+      "asset": "fgo_186/surprised.webp",
+      "sha256": "0965275b66234562e8dad211b4a395a9d616c4e1c721c47835858f7595ee1b11",
+      "bytes": 72604,
       "canvas": [
         576,
         864
@@ -12429,8 +13077,8 @@
       "key": "fgo_186.webp",
       "expression": "normal",
       "asset": "fgo_186/normal.webp",
-      "sha256": "447546f3c14f90dff9d03f3857a46db95ca09f6ee60dfd1300ef29e03500b35d",
-      "bytes": 66068,
+      "sha256": "05d01732d847a37db848c7b46209c51e425d67edce2ab1322429f8ef7d9b2be4",
+      "bytes": 65720,
       "canvas": [
         576,
         864
@@ -13652,6 +14300,17 @@
       "asset": "fgo_210/normal.webp",
       "sha256": "28230a565eacaa3b423a316090a4034820e1c6b715f1a9dc5f3dfa0438f480f9",
       "bytes": 56298,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_211.webp",
+      "expression": "normal",
+      "asset": "fgo_211/normal.webp",
+      "sha256": "78fc82c833d8a47de63cb88c427e091b726cbcb8ae51f84f1e38464fc2023829",
+      "bytes": 57990,
       "canvas": [
         576,
         864
@@ -15223,8 +15882,19 @@
       "key": "fgo_233.webp",
       "expression": "shy",
       "asset": "fgo_233/shy.webp",
-      "sha256": "7d9137ce2404034507e6a78122f3aafb224077293c4fbce86bb8baf7d351d1b8",
-      "bytes": 124704,
+      "sha256": "dbff83be14a7e34db3b9697de26baf9138b95405c16521f833b588d45e9fcf58",
+      "bytes": 124542,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_233.webp",
+      "expression": "frown",
+      "asset": "fgo_233/frown.webp",
+      "sha256": "79b9956e3ee0f77da2c3fedf46085a6e9656a4cbf44d25de1d53e2b556468800",
+      "bytes": 141864,
       "canvas": [
         576,
         864
@@ -17599,8 +18269,8 @@
       "key": "fgo_261.webp",
       "expression": "happy",
       "asset": "fgo_261/happy.webp",
-      "sha256": "ee561a9b07f5b58e81b319e22e0b28f0a91d1b8ce4fc1b98d81e450f72d27691",
-      "bytes": 91350,
+      "sha256": "6d94d1017ec5cbe2e560fa137d49389c02a1fda2ef912e20c45af4a2eafa9bdf",
+      "bytes": 90284,
       "canvas": [
         576,
         864
@@ -17610,8 +18280,8 @@
       "key": "fgo_261.webp",
       "expression": "angry",
       "asset": "fgo_261/angry.webp",
-      "sha256": "1f7d87007b604a77c3002fdb446168b04fd6f03e7c3b6b0e6600cda27f573cd5",
-      "bytes": 88000,
+      "sha256": "e68c0c43c92b9d88edda6300fb407d800c535684f7633ad1d2b327a2c1dd5a6a",
+      "bytes": 87684,
       "canvas": [
         576,
         864
@@ -17621,8 +18291,8 @@
       "key": "fgo_261.webp",
       "expression": "sad",
       "asset": "fgo_261/sad.webp",
-      "sha256": "2caf6dbf83bc44761fe66c5a14501fd598e6eadf8acf16b37de17ae2009e9e9f",
-      "bytes": 78226,
+      "sha256": "334832fc0a098363765c7122c79e33980bb045d97a75c6c3c38ff4fbebe7d70a",
+      "bytes": 77216,
       "canvas": [
         576,
         864
@@ -17632,8 +18302,8 @@
       "key": "fgo_261.webp",
       "expression": "surprised",
       "asset": "fgo_261/surprised.webp",
-      "sha256": "8c0effdc73e8a1906bc6e8e4ece7d39af03d3f1009e2b1cff83d18528f1570cb",
-      "bytes": 89860,
+      "sha256": "2f549f65305cd1f5dcb5fd4b2c2c280b25a8f6721a6a0fa41c07df0264606d84",
+      "bytes": 88150,
       "canvas": [
         576,
         864
@@ -17643,8 +18313,63 @@
       "key": "fgo_261.webp",
       "expression": "puzzled",
       "asset": "fgo_261/puzzled.webp",
-      "sha256": "e47f0eca73ba80023f75ab09bcd8d22c508e9ad17080d10541760e8d54feba05",
-      "bytes": 92486,
+      "sha256": "bdd68d7c9001be8459ef3aff112d37198e2d0a4ff276a1d6460d0eb074586c36",
+      "bytes": 92136,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_261.webp",
+      "expression": "smug",
+      "asset": "fgo_261/smug.webp",
+      "sha256": "e9436d951f4ccd2fc75370b75206716abac8eeaec737a7aaf51a5429fe7dc96a",
+      "bytes": 112312,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_261.webp",
+      "expression": "smirk",
+      "asset": "fgo_261/smirk.webp",
+      "sha256": "15446752acdf75eb9fcb7d2e4c0495142cd232c2cc12ba66668493252dc41032",
+      "bytes": 98362,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_261.webp",
+      "expression": "thinking",
+      "asset": "fgo_261/thinking.webp",
+      "sha256": "98b0ad474f77f4e90654222fad9ccec836514595e54250854efb709e1f2cf979",
+      "bytes": 91234,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_261.webp",
+      "expression": "shy",
+      "asset": "fgo_261/shy.webp",
+      "sha256": "f945c1940f9e77d16380d16dc0303a9c98e7633c7a62b27e37b0fcb779dfa176",
+      "bytes": 85498,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_261.webp",
+      "expression": "frown",
+      "asset": "fgo_261/frown.webp",
+      "sha256": "58cdc9674b67151a469c26db1236720bd8075109c1f0b5f7a88b4228c0578c72",
+      "bytes": 98720,
       "canvas": [
         576,
         864
@@ -17654,8 +18379,8 @@
       "key": "fgo_261.webp",
       "expression": "normal",
       "asset": "fgo_261/normal.webp",
-      "sha256": "fad3bfc43c34edb5bc1a372099fcfae6eec205a32604d320b66857af6d5fdaba",
-      "bytes": 87808,
+      "sha256": "f6e49d72fe4c15d4d718c058ab19262bd7970e5f27dfa7c643c770204c2d66d7",
+      "bytes": 86614,
       "canvas": [
         576,
         864
@@ -18281,8 +19006,8 @@
       "key": "fgo_269.webp",
       "expression": "happy",
       "asset": "fgo_269/happy.webp",
-      "sha256": "be0c4f16af346ef48161a3da94459dff469346194aae0c368cf8847057d73ffd",
-      "bytes": 113752,
+      "sha256": "4f30c4540f8992bb120d528b3ddf10befd76ed6bed13b06b78a0fab7082232fb",
+      "bytes": 113544,
       "canvas": [
         576,
         864
@@ -18292,8 +19017,8 @@
       "key": "fgo_269.webp",
       "expression": "angry",
       "asset": "fgo_269/angry.webp",
-      "sha256": "79e2d6ea54a7565a5a92422cb2e4b94f8481f4653923d4db4f2ea291cd4deb45",
-      "bytes": 101560,
+      "sha256": "b41415b00760e3cc42e4c6f731236a66900cb2b66e516476ed6082a1d4de5fd6",
+      "bytes": 101198,
       "canvas": [
         576,
         864
@@ -18303,8 +19028,8 @@
       "key": "fgo_269.webp",
       "expression": "sad",
       "asset": "fgo_269/sad.webp",
-      "sha256": "814e7a926d9859bca0ae0d4b550c434dc4d650fa873f537cf2efe66d7df59a6b",
-      "bytes": 99338,
+      "sha256": "0fd1f4a67ffad74e8089a5bcd85350d5b2c2bf264a4bcd46352392f45156bca4",
+      "bytes": 99474,
       "canvas": [
         576,
         864
@@ -18314,8 +19039,8 @@
       "key": "fgo_269.webp",
       "expression": "surprised",
       "asset": "fgo_269/surprised.webp",
-      "sha256": "d7973eefdef3043e55fff574c8f30e4ec1dbcdf2d73832c3ac33333b1a47099c",
-      "bytes": 105916,
+      "sha256": "6df27799787c5de9ceb79103ac66ab2a875af2cda27531bd6d27f96973d41f72",
+      "bytes": 105954,
       "canvas": [
         576,
         864
@@ -18325,8 +19050,8 @@
       "key": "fgo_269.webp",
       "expression": "puzzled",
       "asset": "fgo_269/puzzled.webp",
-      "sha256": "2c727f14d1145c11ee5fc026d8eb21274d4d60fa11fe95ff40493d6bb38350b9",
-      "bytes": 108026,
+      "sha256": "048a8956c023e0e5d437324b3a900bc5f41bf7fe3e154c23ef0e6608b853d1b0",
+      "bytes": 107540,
       "canvas": [
         576,
         864
@@ -18336,8 +19061,8 @@
       "key": "fgo_269.webp",
       "expression": "smug",
       "asset": "fgo_269/smug.webp",
-      "sha256": "2fb7fedc62fdc74bbd8a2b1adb4a86cfbd0a8aa852e9435c15b7434479a75345",
-      "bytes": 92448,
+      "sha256": "5e989c7eb88c0bf671bdc21f631e6520a7131816b00ca821b7efdff1b84e4f55",
+      "bytes": 92546,
       "canvas": [
         576,
         864
@@ -18347,8 +19072,8 @@
       "key": "fgo_269.webp",
       "expression": "smirk",
       "asset": "fgo_269/smirk.webp",
-      "sha256": "8cd1da1c2f7c3fb155a814d69e7e0c5fe8d1999fc33e8a3b7b4fe2e52d92f8e7",
-      "bytes": 94680,
+      "sha256": "18a2491ee81ff470def01705331f3aeaf67fb0dd0990d3be94dee62f88272c75",
+      "bytes": 94358,
       "canvas": [
         576,
         864
@@ -18358,8 +19083,8 @@
       "key": "fgo_269.webp",
       "expression": "thinking",
       "asset": "fgo_269/thinking.webp",
-      "sha256": "9eb1e3845ba5bf38fb0603f274b8ef2826aa996f2c9724c228a798420cdad993",
-      "bytes": 79138,
+      "sha256": "52dd2c6f379726fb82ba3538301406fbc75b325265d85516d91c944d2c4a6a0a",
+      "bytes": 79252,
       "canvas": [
         576,
         864
@@ -18369,8 +19094,19 @@
       "key": "fgo_269.webp",
       "expression": "shy",
       "asset": "fgo_269/shy.webp",
-      "sha256": "1300367dbefda1a43151c99a9b961884f0047abcf8b77827cddfa4ff20fdaa06",
-      "bytes": 84476,
+      "sha256": "b29abff69d94cc8091a5c9c55b9b71459a8edc3832966ecdffffb2d110b08665",
+      "bytes": 84020,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_269.webp",
+      "expression": "frown",
+      "asset": "fgo_269/frown.webp",
+      "sha256": "bd20d93411c6165e994e1c3ffe5e6568850b0ac493140d0d34d67cb040eaf680",
+      "bytes": 87422,
       "canvas": [
         576,
         864
@@ -18380,8 +19116,19 @@
       "key": "fgo_269.webp",
       "expression": "normal",
       "asset": "fgo_269/normal.webp",
-      "sha256": "6b5292f4e543cc94192ddc6d44815883e821b7b04d2c0e04e546ebbeb7718af0",
-      "bytes": 100684,
+      "sha256": "0b2dce49e2c3b1cc0716cfa8bc344b8e67614cc32c468f25436a2f52a6ca8c84",
+      "bytes": 100302,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_27.webp",
+      "expression": "normal",
+      "asset": "fgo_27/normal.webp",
+      "sha256": "0426fd77fab28403585fe6fdf0a5866d138e46d7e3852fee9f1143e9f3b622ce",
+      "bytes": 120972,
       "canvas": [
         576,
         864
@@ -19128,8 +19875,8 @@
       "key": "fgo_281.webp",
       "expression": "smug",
       "asset": "fgo_281/smug.webp",
-      "sha256": "6313d07d66c26be9488feebd48b8e6f423014e81bbd5b180cb25419cddf5153a",
-      "bytes": 152072,
+      "sha256": "436491ca06b8044113f626223b2a64f68febd3d12dc6e13b4ba6e0261dee95f2",
+      "bytes": 151522,
       "canvas": [
         576,
         864
@@ -19139,8 +19886,8 @@
       "key": "fgo_281.webp",
       "expression": "smirk",
       "asset": "fgo_281/smirk.webp",
-      "sha256": "7ce209ea0c410908ff7c94aa78fd148387706128b05a2f065c825d88b50ed43b",
-      "bytes": 154510,
+      "sha256": "0b88fdbfc0eca718afe5f5a9b7eabf0e6b4c8d5f9d6e88b8c5bf8aeefa230737",
+      "bytes": 153682,
       "canvas": [
         576,
         864
@@ -19150,8 +19897,8 @@
       "key": "fgo_281.webp",
       "expression": "thinking",
       "asset": "fgo_281/thinking.webp",
-      "sha256": "8a7fe4a4e41fa12f83aeff0a9ba2648296072598c200add804c594bd56aac1dd",
-      "bytes": 133394,
+      "sha256": "4f520d8023e1c3eb0629f3b53d900d228203616a4af221c686b22e5bffad07f1",
+      "bytes": 133300,
       "canvas": [
         576,
         864
@@ -19161,8 +19908,8 @@
       "key": "fgo_281.webp",
       "expression": "shy",
       "asset": "fgo_281/shy.webp",
-      "sha256": "b786c65da5c4c01b9ae2fd516b157e769062669c48cbf181a37e6abf979d694b",
-      "bytes": 125870,
+      "sha256": "c937938be601fe83ffa7cd6ac7f1d4d5d6f88c5a8a32623b7d104a57628b2e9a",
+      "bytes": 127034,
       "canvas": [
         576,
         864
@@ -19172,8 +19919,63 @@
       "key": "fgo_281.webp",
       "expression": "frown",
       "asset": "fgo_281/frown.webp",
-      "sha256": "7304729a71dea57466d8b100b3d0d0042ea283c6a617d1576be8108a8f55c43c",
-      "bytes": 145746,
+      "sha256": "4a49b0483368b483a9debda555da8931b78dec89711bdb036f2b9da1797b9b96",
+      "bytes": 145792,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_281.webp",
+      "expression": "happy",
+      "asset": "fgo_281/happy.webp",
+      "sha256": "29729d01950939ace1c86faabd60d3dcef5238e66dfb0409d16422a6fa58d205",
+      "bytes": 127500,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_281.webp",
+      "expression": "angry",
+      "asset": "fgo_281/angry.webp",
+      "sha256": "868145b27160bd907a63c036a7d17ccd59141ee71d1cf080c86fa65d9c3095e7",
+      "bytes": 101446,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_281.webp",
+      "expression": "sad",
+      "asset": "fgo_281/sad.webp",
+      "sha256": "3466e26a99a67bb6d586715b95be4adabaf8ffc605c2e44f3e4f205bb28e35dd",
+      "bytes": 90894,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_281.webp",
+      "expression": "surprised",
+      "asset": "fgo_281/surprised.webp",
+      "sha256": "ae08dc688a8df7666d9156d56ade6d35baab995adfd522e090f103a3043022a7",
+      "bytes": 114400,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_281.webp",
+      "expression": "puzzled",
+      "asset": "fgo_281/puzzled.webp",
+      "sha256": "9e3785371b72f5e531989449424f0d38b9bb112dfe5fb6b5480d85fcdb4625e5",
+      "bytes": 108276,
       "canvas": [
         576,
         864
@@ -19183,8 +19985,19 @@
       "key": "fgo_281.webp",
       "expression": "normal",
       "asset": "fgo_281/normal.webp",
-      "sha256": "1df661f48f28ce39062e0a86aa85ccbcc2f3bb91bfeaf63aeb5b138cea706cae",
-      "bytes": 87192,
+      "sha256": "20bb50c9f5f2934a5075d7e18c102911268ad2588f0d0ecc488ada522ce0da3d",
+      "bytes": 86750,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_282.webp",
+      "expression": "normal",
+      "asset": "fgo_282/normal.webp",
+      "sha256": "8f7e77585375b5312a60042b4737a39a1c324f40a82e39306139dd14cda56bb3",
+      "bytes": 211210,
       "canvas": [
         576,
         864
@@ -19482,6 +20295,61 @@
       "asset": "fgo_286/puzzled.webp",
       "sha256": "dc9c3fdfc9b8d50a98e33e4ed30509a69bdabb2b97898feb8f82c90818daf23f",
       "bytes": 151358,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_286.webp",
+      "expression": "smug",
+      "asset": "fgo_286/smug.webp",
+      "sha256": "31cd6407d82f7f293df865cd59b2de9d866b5167a99dcd1b0d38253730d7b338",
+      "bytes": 123718,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_286.webp",
+      "expression": "smirk",
+      "asset": "fgo_286/smirk.webp",
+      "sha256": "1ecf3de87f2421e689ccdf170b891bd0be9dd649aa4885f4cbbb9d327f1e20a7",
+      "bytes": 116796,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_286.webp",
+      "expression": "thinking",
+      "asset": "fgo_286/thinking.webp",
+      "sha256": "11918f6dd13eee3fe56607229a637850abac478a1af794b315bc7c909c9eb5a6",
+      "bytes": 104416,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_286.webp",
+      "expression": "shy",
+      "asset": "fgo_286/shy.webp",
+      "sha256": "c483f992a59b8223b150329ea60bdf2dc119e4bb0b88f52c9cb2b7640efdc17f",
+      "bytes": 98646,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_286.webp",
+      "expression": "frown",
+      "asset": "fgo_286/frown.webp",
+      "sha256": "df9c8cd4f5b551da30e996175261e3f38990c2b2eda7b99ef760f11cffdecdf9",
+      "bytes": 114738,
       "canvas": [
         576,
         864
@@ -20742,22 +21610,11 @@
       ]
     },
     {
-      "key": "fgo_304.webp",
-      "expression": "normal",
-      "asset": "fgo_304/normal.webp",
-      "sha256": "0f73360d5336e57387174b04c22b8e3924243e2bd6ab88088c40596ff1c434db",
-      "bytes": 120698,
-      "canvas": [
-        576,
-        864
-      ]
-    },
-    {
       "key": "fgo_305.webp",
       "expression": "smug",
       "asset": "fgo_305/smug.webp",
-      "sha256": "45689b2988634517dfcc829f4a3e0f0abdc1c1295bfaad3e8433eb4f58844064",
-      "bytes": 124840,
+      "sha256": "0b780a8b45d2ddae2d8eac54df26660904f0ce2e20b6dd8367c53b528a14c09f",
+      "bytes": 124382,
       "canvas": [
         576,
         864
@@ -20767,8 +21624,8 @@
       "key": "fgo_305.webp",
       "expression": "smirk",
       "asset": "fgo_305/smirk.webp",
-      "sha256": "497cebb085d34e6d62e417af29694decb4860a787b94b490d33e88a4053dfb75",
-      "bytes": 121024,
+      "sha256": "db2b31484a7b7073ad881ba9bf6cc307b7603b8c73aca8bcad9dc2b272901bf9",
+      "bytes": 120106,
       "canvas": [
         576,
         864
@@ -20778,8 +21635,8 @@
       "key": "fgo_305.webp",
       "expression": "thinking",
       "asset": "fgo_305/thinking.webp",
-      "sha256": "a3ce70e91d087d3edbfeb17bfaab32fc680c21c2c2fcc5ed1d3315b5c83fbad3",
-      "bytes": 111246,
+      "sha256": "e05c76f5c12d75d6ac43ddfd6ac934dea08a9d323b86e967f9f94132d60b42b4",
+      "bytes": 110048,
       "canvas": [
         576,
         864
@@ -20789,8 +21646,8 @@
       "key": "fgo_305.webp",
       "expression": "shy",
       "asset": "fgo_305/shy.webp",
-      "sha256": "dbf769170f716f00005a9887ed14d8eebd908b7836f93ec6b4ba7db5f1434bdf",
-      "bytes": 111400,
+      "sha256": "e3c3c5f442f555aefc7be28fc2f4198d29c10a9a2e5829e773fdcb524ec4636e",
+      "bytes": 109948,
       "canvas": [
         576,
         864
@@ -20800,8 +21657,63 @@
       "key": "fgo_305.webp",
       "expression": "frown",
       "asset": "fgo_305/frown.webp",
-      "sha256": "174065ff1f6fa1ac80ecd9c90c08ed90d39beb3a5ab82559569c0e155843af49",
-      "bytes": 126446,
+      "sha256": "4f1814ee812e40c9a45c52c8f7802061079f6c66bfff7e331a5c5423c01f8a65",
+      "bytes": 125382,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_305.webp",
+      "expression": "happy",
+      "asset": "fgo_305/happy.webp",
+      "sha256": "9e71af56fcf586e5e3ae989dcde7ed8977962ed48fb6e6e12d2a1ef2b55c1fc6",
+      "bytes": 130708,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_305.webp",
+      "expression": "angry",
+      "asset": "fgo_305/angry.webp",
+      "sha256": "76d882a49aec7ad4b92a14a20521b35c9c445bbdad3df3726c23cecb705b3413",
+      "bytes": 119718,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_305.webp",
+      "expression": "sad",
+      "asset": "fgo_305/sad.webp",
+      "sha256": "e16fb57bfc4f055bc52f3595e979d33221decb3cf9aa4f29b1b231a48b6dee0f",
+      "bytes": 112570,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_305.webp",
+      "expression": "surprised",
+      "asset": "fgo_305/surprised.webp",
+      "sha256": "c5935d80681a27374ef81df0a449a0282aef5e33a9df884166a8e08fafbc79d6",
+      "bytes": 114130,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_305.webp",
+      "expression": "puzzled",
+      "asset": "fgo_305/puzzled.webp",
+      "sha256": "55d84aa12a7cf1ef32b694345e236c8372b28b1af81e7f4c06b2f9f4072cafbc",
+      "bytes": 118510,
       "canvas": [
         576,
         864
@@ -20811,8 +21723,8 @@
       "key": "fgo_305.webp",
       "expression": "normal",
       "asset": "fgo_305/normal.webp",
-      "sha256": "fbc9e276f23d45c1b1434e1dc67fd8b4bb4251144e26eacf032427a2c1b17636",
-      "bytes": 93448,
+      "sha256": "dccca408a45131ed9a831ffdcce2d60ac37a1c0c3d730839f675b44cfdbd7b1d",
+      "bytes": 92494,
       "canvas": [
         576,
         864
@@ -21812,8 +22724,8 @@
       "key": "fgo_318.webp",
       "expression": "smug",
       "asset": "fgo_318/smug.webp",
-      "sha256": "1e6e31b8288b08fda608315f5bfb2b14e9a20fc35a880a5d9c4043745f4bcba5",
-      "bytes": 146568,
+      "sha256": "b98602c66b52b2a03836ba804a064478423abd44f2ace33c714f311dfb18d1f5",
+      "bytes": 147024,
       "canvas": [
         576,
         864
@@ -21823,8 +22735,8 @@
       "key": "fgo_318.webp",
       "expression": "smirk",
       "asset": "fgo_318/smirk.webp",
-      "sha256": "5668a87e05bb3b108e0237dab944af12ceec0063a8207a6c52670cd6a0bb4e86",
-      "bytes": 150456,
+      "sha256": "9e8177f85c92db21446cd212d80d4510e701829cd505087a514760d1c40287ba",
+      "bytes": 150138,
       "canvas": [
         576,
         864
@@ -21834,8 +22746,8 @@
       "key": "fgo_318.webp",
       "expression": "thinking",
       "asset": "fgo_318/thinking.webp",
-      "sha256": "52bdc7e1223f8bfb5473d90cea602e943517547f0a71de0cf2112640b121ce1e",
-      "bytes": 136280,
+      "sha256": "399177915c591d14e54a9da4c95bf8c957244473698d9c164bb0dcea8aa94a6a",
+      "bytes": 135726,
       "canvas": [
         576,
         864
@@ -21845,8 +22757,8 @@
       "key": "fgo_318.webp",
       "expression": "shy",
       "asset": "fgo_318/shy.webp",
-      "sha256": "a2724bd67c4103f0447e690fba3e971d328e6b6269127123b367870cff6d0408",
-      "bytes": 146652,
+      "sha256": "09eb2212f884e4b4bb24defe0d09e4269e0954731c1d67710ce41dfb181cc91f",
+      "bytes": 146644,
       "canvas": [
         576,
         864
@@ -21856,8 +22768,63 @@
       "key": "fgo_318.webp",
       "expression": "frown",
       "asset": "fgo_318/frown.webp",
-      "sha256": "da484b30d0bc2519ae9c5e86d974b46ed78fbe7f4521ebe1e0e5fd9f4b248e67",
-      "bytes": 144980,
+      "sha256": "525b73b5f4436781680e2e6a685bc0179addfabbe8c579d2580450c998a3f3a1",
+      "bytes": 144366,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_318.webp",
+      "expression": "happy",
+      "asset": "fgo_318/happy.webp",
+      "sha256": "7d1ccfc7437973ef2d61e1ee007b512d1b3d9eeea45d6d5101dd0aeda6e25bdb",
+      "bytes": 199476,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_318.webp",
+      "expression": "angry",
+      "asset": "fgo_318/angry.webp",
+      "sha256": "7981995f748322e935fa7f2d0e016c7184124e8dcfe90c99de733821d4fff571",
+      "bytes": 187070,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_318.webp",
+      "expression": "sad",
+      "asset": "fgo_318/sad.webp",
+      "sha256": "acaec58999e674a0aa11ee487127372e53d8afcb7e35535fc62eb04eb3d07991",
+      "bytes": 145052,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_318.webp",
+      "expression": "surprised",
+      "asset": "fgo_318/surprised.webp",
+      "sha256": "5e27d2c925d3c7dd46ec4bd7374a216d1c18428cab5a06aa2f5aae471072b3c5",
+      "bytes": 183912,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_318.webp",
+      "expression": "puzzled",
+      "asset": "fgo_318/puzzled.webp",
+      "sha256": "47f0cb6ab1e7645ba67618f6fa824714cfaa643ef852ec5976482fab836d0246",
+      "bytes": 172640,
       "canvas": [
         576,
         864
@@ -21867,8 +22834,8 @@
       "key": "fgo_318.webp",
       "expression": "normal",
       "asset": "fgo_318/normal.webp",
-      "sha256": "92ed212700b4668cfdb8813ea0545d22a25ab6741ab2e5a0f9cd0619123752a4",
-      "bytes": 119788,
+      "sha256": "b710297a7d66c277dd6cf03a1aa6efbc26afe1fc7843b4121b8135387b90a6b7",
+      "bytes": 119480,
       "canvas": [
         576,
         864
@@ -22459,6 +23426,17 @@
     },
     {
       "key": "fgo_323.webp",
+      "expression": "frown",
+      "asset": "fgo_323/frown.webp",
+      "sha256": "2d584ba316f1a593c6dd1c082e9457c081c4d108ff7d6c21be2d9885111a4abd",
+      "bytes": 89572,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_323.webp",
       "expression": "normal",
       "asset": "fgo_323/normal.webp",
       "sha256": "b9ffd3e49eadf25876f4149e70ac0612f65eed1976d5c343c58344b5613ffd75",
@@ -22837,6 +23815,17 @@
       "asset": "fgo_328/normal.webp",
       "sha256": "72156fc0d6b279f40fe815d31a45c62c042d152949442eeabe166ef98984b5c8",
       "bytes": 67976,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_329.webp",
+      "expression": "normal",
+      "asset": "fgo_329/normal.webp",
+      "sha256": "b802750e389efa0648db3be407229ae5063df8802f2790d56aa879e10f26655e",
+      "bytes": 41284,
       "canvas": [
         576,
         864
@@ -24091,6 +25080,17 @@
       "asset": "fgo_35/normal.webp",
       "sha256": "1afb349efe02f2566fa7aa4e0e3b5e0a727b855291a40f6be640b3b80617696e",
       "bytes": 100720,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_350.webp",
+      "expression": "normal",
+      "asset": "fgo_350/normal.webp",
+      "sha256": "b4c332659c14715a994af404a9d754afb6ba6833edd3c9bceaa4c6caa373ee61",
+      "bytes": 191630,
       "canvas": [
         576,
         864
@@ -25794,8 +26794,8 @@
       "key": "fgo_371.webp",
       "expression": "happy",
       "asset": "fgo_371/happy.webp",
-      "sha256": "ad20b9c0c1ba8c904a5fd7c490f762dd9e9b41462f377f049a693dc38024de76",
-      "bytes": 108846,
+      "sha256": "07de855cea294f7f0a9965e0d0d14393a8c78494c250f4e28908e1d7f34554b9",
+      "bytes": 108426,
       "canvas": [
         576,
         864
@@ -25805,8 +26805,8 @@
       "key": "fgo_371.webp",
       "expression": "angry",
       "asset": "fgo_371/angry.webp",
-      "sha256": "f2eb7ef8c847d7f062d493f8c2eeafbeb92bb1241f9e27c7f438d0eb3d8218ec",
-      "bytes": 86714,
+      "sha256": "8fa16cdd48f63bf1c34c66a0e1a3dbe1f8fc6f0ba17f75cd248a08cd8db9d22e",
+      "bytes": 86450,
       "canvas": [
         576,
         864
@@ -25816,8 +26816,8 @@
       "key": "fgo_371.webp",
       "expression": "sad",
       "asset": "fgo_371/sad.webp",
-      "sha256": "1d61ff079fc3e73c1fd096a999d18908ef919e1e69043754252fcaf85594a570",
-      "bytes": 82148,
+      "sha256": "6da3426e722c3929a433e28c8f1ad12fb482a63de1ce133b767941570de703de",
+      "bytes": 82074,
       "canvas": [
         576,
         864
@@ -25827,8 +26827,8 @@
       "key": "fgo_371.webp",
       "expression": "surprised",
       "asset": "fgo_371/surprised.webp",
-      "sha256": "5e062a71a6c6d3066305f70402fe6d3c87a6a698ac2f7b876ec83a545bb81158",
-      "bytes": 101860,
+      "sha256": "b0e0bfb2056dd0bf28cedbd924efc1bcf4933169196bc1770f00c24c5e81a013",
+      "bytes": 101672,
       "canvas": [
         576,
         864
@@ -25838,8 +26838,63 @@
       "key": "fgo_371.webp",
       "expression": "puzzled",
       "asset": "fgo_371/puzzled.webp",
-      "sha256": "a067ef5cc89071ed9e9e0cc1decd575b7c172c7149a7a1cc203efc26bec32a9b",
-      "bytes": 97342,
+      "sha256": "cc894a04f5203c6ddd4cceac0dec48d8248609b89d6bdf8e62040d8a87a2b560",
+      "bytes": 97176,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_371.webp",
+      "expression": "smug",
+      "asset": "fgo_371/smug.webp",
+      "sha256": "d9a1cb089c0aab08aa454f8adff848498d3669f1a4da96831d3a9d9557f430f9",
+      "bytes": 82244,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_371.webp",
+      "expression": "smirk",
+      "asset": "fgo_371/smirk.webp",
+      "sha256": "09e1e2738550bc378306a12244ea10e539e9339f401fd49a7294248496f6ec3b",
+      "bytes": 92362,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_371.webp",
+      "expression": "thinking",
+      "asset": "fgo_371/thinking.webp",
+      "sha256": "84f8d50fd9d9c046cdf6b19021ee5f0b5b2a9f1336780006f155128b2aacf637",
+      "bytes": 81442,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_371.webp",
+      "expression": "shy",
+      "asset": "fgo_371/shy.webp",
+      "sha256": "75501145e2d45e796912c2024faa355b697b873ef62593cdfd06d7b820f912fe",
+      "bytes": 78016,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_371.webp",
+      "expression": "frown",
+      "asset": "fgo_371/frown.webp",
+      "sha256": "9064a3a7105e1b8453ca653f888a85d0f601c638c95ca5fece4514de0d892dc2",
+      "bytes": 80904,
       "canvas": [
         576,
         864
@@ -25849,8 +26904,8 @@
       "key": "fgo_371.webp",
       "expression": "normal",
       "asset": "fgo_371/normal.webp",
-      "sha256": "3525e3a73fa2b12c315feed5e88d4dc2016d21f5653880919da516c18332ebc4",
-      "bytes": 82858,
+      "sha256": "d7ec2762c7a6f6597888ccad5323989da65995423b61020302285723618b830f",
+      "bytes": 82088,
       "canvas": [
         576,
         864
@@ -26594,6 +27649,17 @@
       ]
     },
     {
+      "key": "fgo_380.webp",
+      "expression": "normal",
+      "asset": "fgo_380/normal.webp",
+      "sha256": "c35b5d8e18efb7b5a5cad2ff3768ac9d1019644e780ce4009bc94651ec8c4f4b",
+      "bytes": 155746,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_381.webp",
       "expression": "happy",
       "asset": "fgo_381/happy.webp",
@@ -26957,6 +28023,17 @@
       ]
     },
     {
+      "key": "fgo_385.webp",
+      "expression": "normal",
+      "asset": "fgo_385/normal.webp",
+      "sha256": "acc71bb4150a29fbc94516e741c70c570e67ab638db1645dcb054be44f2a4cd5",
+      "bytes": 97928,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_386.webp",
       "expression": "happy",
       "asset": "fgo_386/happy.webp",
@@ -27072,6 +28149,17 @@
       "asset": "fgo_386/normal.webp",
       "sha256": "26cacf4d1c688767624ea891ca05d6eead704d20838822b7514c9386f64b6678",
       "bytes": 120546,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_387.webp",
+      "expression": "normal",
+      "asset": "fgo_387/normal.webp",
+      "sha256": "041430c34a8be94b699beced25e535f18be1d09699efdcbbbe7a9bfc23c93dc3",
+      "bytes": 113418,
       "canvas": [
         576,
         864
@@ -28046,6 +29134,17 @@
       ]
     },
     {
+      "key": "fgo_400.webp",
+      "expression": "normal",
+      "asset": "fgo_400/normal.webp",
+      "sha256": "c7e121dbacf9ec880ed151a6a53672632bf4420561751ab14329d2d5f78e17e0",
+      "bytes": 129924,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_401.webp",
       "expression": "happy",
       "asset": "fgo_401/happy.webp",
@@ -28288,11 +29387,22 @@
       ]
     },
     {
+      "key": "fgo_403.webp",
+      "expression": "normal",
+      "asset": "fgo_403/normal.webp",
+      "sha256": "2221f8002b1f0f970852d71ca3b9974cb7a3ffd458e5058d00244793bb822f19",
+      "bytes": 78192,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_406.webp",
       "expression": "smug",
       "asset": "fgo_406/smug.webp",
-      "sha256": "c69c42a03584e827e474544fbba2f3638e0e1bc92f25d8504fa017a488680849",
-      "bytes": 146128,
+      "sha256": "41808690deb0b3bf6d51e352f7309aac0f1de880ab5857593c8228032678f70e",
+      "bytes": 145812,
       "canvas": [
         576,
         864
@@ -28302,8 +29412,8 @@
       "key": "fgo_406.webp",
       "expression": "smirk",
       "asset": "fgo_406/smirk.webp",
-      "sha256": "fda246823a591656a31c96b4069704ea1d1fc2bea4c0166f879fcfa1669b724b",
-      "bytes": 130424,
+      "sha256": "623366222b701fa22f486c5b844afdd6f4f701ddb5b659eb0af5accf61e6c421",
+      "bytes": 129566,
       "canvas": [
         576,
         864
@@ -28313,8 +29423,8 @@
       "key": "fgo_406.webp",
       "expression": "thinking",
       "asset": "fgo_406/thinking.webp",
-      "sha256": "d7d451207edcb91792b23e6749c5c882850dd3a650f81aa67fb84d4f4153acd4",
-      "bytes": 131280,
+      "sha256": "778fa4a8fe29ea3c58b608a5ab2677ff1f9a1157731901522adddb1293d809ab",
+      "bytes": 130972,
       "canvas": [
         576,
         864
@@ -28324,8 +29434,74 @@
       "key": "fgo_406.webp",
       "expression": "shy",
       "asset": "fgo_406/shy.webp",
-      "sha256": "46d418eebc9973685b4bf460a57ff5aaa8c897b8a22c901766528ae475786795",
-      "bytes": 125468,
+      "sha256": "f2d0536be5243b8ba30b68be8bd068a409ab45ff39ea37c5b3baa15575fb48fe",
+      "bytes": 124748,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_406.webp",
+      "expression": "happy",
+      "asset": "fgo_406/happy.webp",
+      "sha256": "e96b38146e8124b1660afad9bba85d333cb10738a42553dfbaf8487e879cacfe",
+      "bytes": 185960,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_406.webp",
+      "expression": "angry",
+      "asset": "fgo_406/angry.webp",
+      "sha256": "0abf799d72d0c311f368404e2d6fff91a69fb9480e3571a9e46a54fc4a4f6635",
+      "bytes": 154448,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_406.webp",
+      "expression": "sad",
+      "asset": "fgo_406/sad.webp",
+      "sha256": "436891a6a9c093d572598ccde8c4d1e60c0b3382f343add10709cac036177a40",
+      "bytes": 128986,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_406.webp",
+      "expression": "surprised",
+      "asset": "fgo_406/surprised.webp",
+      "sha256": "a96a8aff21f16e007b7f7726c11673dabe9bd2c3c2adfa0505dcc8613f68ce26",
+      "bytes": 167544,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_406.webp",
+      "expression": "puzzled",
+      "asset": "fgo_406/puzzled.webp",
+      "sha256": "97429cd42db97bbc45e08e1af8f2aeb1fc9b636b1786f06207bc5a9a83a0fb0c",
+      "bytes": 163854,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_406.webp",
+      "expression": "frown",
+      "asset": "fgo_406/frown.webp",
+      "sha256": "445b95211da78d2967ae0b4cce9a0f65bce8e6b26f2f48590b76e87506abba2a",
+      "bytes": 122770,
       "canvas": [
         576,
         864
@@ -28335,8 +29511,8 @@
       "key": "fgo_406.webp",
       "expression": "normal",
       "asset": "fgo_406/normal.webp",
-      "sha256": "5c2a871f1f87dc41909d9244b5e93eeba379c7c0510619b74b060d4f9e14adb1",
-      "bytes": 140312,
+      "sha256": "e0b3adbc8f3278c36e4c64362ec7a25f2fdbba9e4a74a6e6788ec297eb897bd8",
+      "bytes": 140254,
       "canvas": [
         576,
         864
@@ -28346,8 +29522,8 @@
       "key": "fgo_407.webp",
       "expression": "happy",
       "asset": "fgo_407/happy.webp",
-      "sha256": "6ebc2a959a4833cdb0a3735aaae022446fb40a10cfe352b71be8189c85d88011",
-      "bytes": 152902,
+      "sha256": "e4c956cb2e1e8e5f60a81d4762d42bf73cd671cc2af583c6d45da2fbb58c94d9",
+      "bytes": 152450,
       "canvas": [
         576,
         864
@@ -28357,8 +29533,8 @@
       "key": "fgo_407.webp",
       "expression": "angry",
       "asset": "fgo_407/angry.webp",
-      "sha256": "46e0a0e4260c1d65f28d542ff66e78662384d7039664b5be7b71ee899adebfe8",
-      "bytes": 148532,
+      "sha256": "674fb020453e9755bf1ca8bd9248a03f76bac72618fd22185403d1b21ca66da2",
+      "bytes": 148534,
       "canvas": [
         576,
         864
@@ -28368,8 +29544,8 @@
       "key": "fgo_407.webp",
       "expression": "sad",
       "asset": "fgo_407/sad.webp",
-      "sha256": "d39afd90fd958814961f80aad71772107d4b415cdf476204d1d688019451c215",
-      "bytes": 128882,
+      "sha256": "7dd67707e9c2d3f6598277d3c0d163a1423518ec2442bbe0c5d2194ce8f67fc0",
+      "bytes": 129312,
       "canvas": [
         576,
         864
@@ -28379,8 +29555,8 @@
       "key": "fgo_407.webp",
       "expression": "surprised",
       "asset": "fgo_407/surprised.webp",
-      "sha256": "e6406ef156c3afcf93c5e76233b5c7653b6f410e5970e752f570e5e7c93637b2",
-      "bytes": 141120,
+      "sha256": "15fd45a6984ce73e883b91078df30660dd5469c244f32974c1b3497f18cd17ee",
+      "bytes": 141138,
       "canvas": [
         576,
         864
@@ -28390,8 +29566,8 @@
       "key": "fgo_407.webp",
       "expression": "puzzled",
       "asset": "fgo_407/puzzled.webp",
-      "sha256": "2c1b99c1d066ccfa17dce13ef8129f96442fa42a1b4984e01822edee1bbd473c",
-      "bytes": 144848,
+      "sha256": "f22a5028e67cbc6dc6fd88c913a359af1e2a9e09e062a80343b985f18fc4c267",
+      "bytes": 146184,
       "canvas": [
         576,
         864
@@ -28401,8 +29577,8 @@
       "key": "fgo_407.webp",
       "expression": "smug",
       "asset": "fgo_407/smug.webp",
-      "sha256": "47137fc2831d188f2ecc029a754075447212e54cd2377ffe7d181ff398c62055",
-      "bytes": 152750,
+      "sha256": "b2f099dc9f211d5a90fed33082dae8df6ef442a2d173785249c23bda1a7f2add",
+      "bytes": 152618,
       "canvas": [
         576,
         864
@@ -28412,8 +29588,8 @@
       "key": "fgo_407.webp",
       "expression": "smirk",
       "asset": "fgo_407/smirk.webp",
-      "sha256": "1f35699615782756ff65ce7e903b3234332d091e85469e27c10278965625c4e7",
-      "bytes": 150892,
+      "sha256": "b31b53375e5d3edf0f6adc319279a92a2d181140b077dfda4931465e4336d1c6",
+      "bytes": 150772,
       "canvas": [
         576,
         864
@@ -28423,8 +29599,8 @@
       "key": "fgo_407.webp",
       "expression": "thinking",
       "asset": "fgo_407/thinking.webp",
-      "sha256": "4e1765dc754c61b1c7af0872b8be76941c4995482643c8984fbbd8d08ff21099",
-      "bytes": 130690,
+      "sha256": "5ac70c9660db227e18292bd33968fa5af4d150a2b3ad790ec39e65ebc6deac54",
+      "bytes": 131020,
       "canvas": [
         576,
         864
@@ -28434,8 +29610,19 @@
       "key": "fgo_407.webp",
       "expression": "shy",
       "asset": "fgo_407/shy.webp",
-      "sha256": "a117e58fc6345b8c4f640d79bba506f7aaa08ca6db51e3cc4e7fe7377163d5c1",
-      "bytes": 137054,
+      "sha256": "1c074c9a729403a4e3becb838130273f67622d6565b81181daecc881461b7701",
+      "bytes": 136752,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_407.webp",
+      "expression": "frown",
+      "asset": "fgo_407/frown.webp",
+      "sha256": "b52fe8caa5284619c75fa5165b9df99748ce78d46fd279b2da9673668797c73e",
+      "bytes": 121322,
       "canvas": [
         576,
         864
@@ -28445,8 +29632,30 @@
       "key": "fgo_407.webp",
       "expression": "normal",
       "asset": "fgo_407/normal.webp",
-      "sha256": "120dafc5b889ae60ba0dc797d1fdf64d429d75f04f940c94989dbe812aa5cf31",
-      "bytes": 120240,
+      "sha256": "b6464e18dd0f302710f025726c302b0094b9e0385d332f349f0d2964aa7f44ed",
+      "bytes": 120624,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_409.webp",
+      "expression": "normal",
+      "asset": "fgo_409/normal.webp",
+      "sha256": "708d7b8326654ec82045e2618aba758dbdd52f8526e8aee96d0a148ed5738d2a",
+      "bytes": 99394,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_410.webp",
+      "expression": "normal",
+      "asset": "fgo_410/normal.webp",
+      "sha256": "9ee99b9b8420e1f7382e6e082ea06ef4c2ace8990296674460f72485876e50d8",
+      "bytes": 101010,
       "canvas": [
         576,
         864
@@ -28568,6 +29777,17 @@
       "asset": "fgo_413/normal.webp",
       "sha256": "339178151fa9fdda5e83843908972cbfe6f18134b354a49fc7580dad14c29f6a",
       "bytes": 70572,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_418.webp",
+      "expression": "normal",
+      "asset": "fgo_418/normal.webp",
+      "sha256": "9944abaf98609d385d8f3114a2a308fc568e76cfe08ec96e3d8ac875915fc95d",
+      "bytes": 80552,
       "canvas": [
         576,
         864
@@ -29421,6 +30641,17 @@
       ]
     },
     {
+      "key": "fgo_431.webp",
+      "expression": "normal",
+      "asset": "fgo_431/normal.webp",
+      "sha256": "767850e49301ced5ba4ea37e2c3f724574746959ceb7bef42dc8d6a96f6af8aa",
+      "bytes": 107322,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_433.webp",
       "expression": "happy",
       "asset": "fgo_433/happy.webp",
@@ -29536,6 +30767,17 @@
       "asset": "fgo_433/normal.webp",
       "sha256": "d66e61fb7241c11be6e3cffb92cefc3d2b8f3072221ef7c526830047668b87f2",
       "bytes": 42846,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_434.webp",
+      "expression": "normal",
+      "asset": "fgo_434/normal.webp",
+      "sha256": "1716e4f06a1212de6327ff2c6a92e16a855608b29c2aadd1ccf961ee6211489f",
+      "bytes": 86190,
       "canvas": [
         576,
         864
@@ -30324,6 +31566,61 @@
     },
     {
       "key": "fgo_445.webp",
+      "expression": "smug",
+      "asset": "fgo_445/smug.webp",
+      "sha256": "471e536bd212870991b4742e6b7975b8a6601fd158e182e90bd6eb0316e55fd8",
+      "bytes": 117426,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_445.webp",
+      "expression": "smirk",
+      "asset": "fgo_445/smirk.webp",
+      "sha256": "5d2ce846ca6b35dd02036211a5a6328c77cadba8a32ee916b53165cfd50b727f",
+      "bytes": 121278,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_445.webp",
+      "expression": "thinking",
+      "asset": "fgo_445/thinking.webp",
+      "sha256": "eefe9c42c0495de44623416f98111ee9f2d5f7b0bf1aa6e94d459cf399e96289",
+      "bytes": 112292,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_445.webp",
+      "expression": "shy",
+      "asset": "fgo_445/shy.webp",
+      "sha256": "eda41d771b344bbc585859699e5f7959f4900faeb02243c8fbccc434e010e459",
+      "bytes": 110590,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_445.webp",
+      "expression": "frown",
+      "asset": "fgo_445/frown.webp",
+      "sha256": "b79a968bfbf11ac5dfc58a604a4e8bce722ac8b0b0defead0a7116818753c4c7",
+      "bytes": 121692,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_445.webp",
       "expression": "normal",
       "asset": "fgo_445/normal.webp",
       "sha256": "d61de18ed232067f652ae39ddf671c8a3de20a9973908d86b6d758ec825d5380",
@@ -30632,6 +31929,61 @@
     },
     {
       "key": "fgo_45.webp",
+      "expression": "smug",
+      "asset": "fgo_45/smug.webp",
+      "sha256": "9b4ad65627bdb2a2d418fe7ac34f4e9a56e18cf599724fbf09e3db3dc67b86cd",
+      "bytes": 157528,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_45.webp",
+      "expression": "smirk",
+      "asset": "fgo_45/smirk.webp",
+      "sha256": "acacad8c6d91e283b0a23c1b25463bbfe532cc1325e9435944c3bc5ebcbdfe5a",
+      "bytes": 151214,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_45.webp",
+      "expression": "thinking",
+      "asset": "fgo_45/thinking.webp",
+      "sha256": "18ef7324e4a6bf115886799428cb77079e9726cf2720e568a010c5b53f0d4863",
+      "bytes": 150968,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_45.webp",
+      "expression": "shy",
+      "asset": "fgo_45/shy.webp",
+      "sha256": "18ecb1b1bc945713a9e5c5d6ac08c9d0457fa7701a2db184d82e1bae0a9b114f",
+      "bytes": 148334,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_45.webp",
+      "expression": "frown",
+      "asset": "fgo_45/frown.webp",
+      "sha256": "4adecac5d01f780958f33cde2f598d2daa453e09b35a4b32d695ad53465064a7",
+      "bytes": 157110,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_45.webp",
       "expression": "normal",
       "asset": "fgo_45/normal.webp",
       "sha256": "6db6b4a6cbbc59ef226b75a1c821cbb3d6b553b9f8a8d63529efd5d19d67d759",
@@ -30821,8 +32173,8 @@
       "key": "fgo_453.webp",
       "expression": "smug",
       "asset": "fgo_453/smug.webp",
-      "sha256": "de5cf0f54d28079b5c27a9e5995e951de22fe35316b223e4e14380d8ac148dcc",
-      "bytes": 96610,
+      "sha256": "6285c2b953af783c74e35757d2f67aeba4e07dd013603f66559ac43654d1647e",
+      "bytes": 96518,
       "canvas": [
         576,
         864
@@ -30832,8 +32184,8 @@
       "key": "fgo_453.webp",
       "expression": "smirk",
       "asset": "fgo_453/smirk.webp",
-      "sha256": "073a0804991ff75971391951e6505645cfea7144b7b689fcd7d4b81d0c3cc6b2",
-      "bytes": 93974,
+      "sha256": "b904f7fa48f9fcfb67e11dfbbcf6c788038ed876575a9131e605dfd0fccc80d5",
+      "bytes": 93716,
       "canvas": [
         576,
         864
@@ -30843,8 +32195,8 @@
       "key": "fgo_453.webp",
       "expression": "thinking",
       "asset": "fgo_453/thinking.webp",
-      "sha256": "58347c0e8a9df211894f7278c35ddc08580171ccd7a01b5ee1e3d92ccb909192",
-      "bytes": 86324,
+      "sha256": "f5540aedbfbe2b628a766e27c77981ed3492b01122cdcca8bfe6cc3b8f59e47c",
+      "bytes": 86018,
       "canvas": [
         576,
         864
@@ -30854,8 +32206,19 @@
       "key": "fgo_453.webp",
       "expression": "shy",
       "asset": "fgo_453/shy.webp",
-      "sha256": "50b77cab0ac720d0827b700983a412b0fc0a4c3495215d531fb98ebdb1d83854",
-      "bytes": 83324,
+      "sha256": "27863a1e358e79293ad449cc1c4c876140cd6024ecd634489f34c75451dd90aa",
+      "bytes": 83236,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_453.webp",
+      "expression": "frown",
+      "asset": "fgo_453/frown.webp",
+      "sha256": "a2fd88b0ed6bbec3f7237596641eee68836aa4eab6cfc42c3faedc5d76821ecd",
+      "bytes": 79944,
       "canvas": [
         576,
         864
@@ -31230,6 +32593,28 @@
       "asset": "fgo_456/normal.webp",
       "sha256": "6dbc53f8ef4cab1c0ca7088934d4cc2afbd63b70d35b9b50cadfea0b6c807c56",
       "bytes": 100728,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_49.webp",
+      "expression": "normal",
+      "asset": "fgo_49/normal.webp",
+      "sha256": "7984c0357ee60c43d228d3f33a1d3b1e451fb52743b5923b4924f452b530969c",
+      "bytes": 138532,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_5.webp",
+      "expression": "normal",
+      "asset": "fgo_5/normal.webp",
+      "sha256": "42b172ab23f5e9e7f933cf62d8c5eea34eaacc7873762535a36f42a07478b616",
+      "bytes": 115712,
       "canvas": [
         576,
         864
@@ -31657,8 +33042,8 @@
       "key": "fgo_58.webp",
       "expression": "smug",
       "asset": "fgo_58/smug.webp",
-      "sha256": "fdd65b62f4b311c4b2e930aacbf7ae6bf66cc5b4aa3f411af7c8cc454355cac4",
-      "bytes": 127760,
+      "sha256": "e5201d9f73603d437456c5200a0fd22965c66fdddca4dd4a8be50318bae68aeb",
+      "bytes": 127614,
       "canvas": [
         576,
         864
@@ -31668,8 +33053,8 @@
       "key": "fgo_58.webp",
       "expression": "smirk",
       "asset": "fgo_58/smirk.webp",
-      "sha256": "8fa70b2fa4da73ca7eadb3c620b7cca33f39e67025a235d17084fb0c1ce5ed6a",
-      "bytes": 124964,
+      "sha256": "ce34985451c51b5f3a7d8174caba71d5a6137d53e3500662f876568afea4e753",
+      "bytes": 124948,
       "canvas": [
         576,
         864
@@ -31679,8 +33064,8 @@
       "key": "fgo_58.webp",
       "expression": "thinking",
       "asset": "fgo_58/thinking.webp",
-      "sha256": "93820f2393b1d50e84a376c5d528fb5d85556bba075fb32e8f174fe3a2ec2fc1",
-      "bytes": 113006,
+      "sha256": "6abb190c5343254f470371f3467e79c31de797c385e414dec05f695f28d88313",
+      "bytes": 113310,
       "canvas": [
         576,
         864
@@ -31690,8 +33075,8 @@
       "key": "fgo_58.webp",
       "expression": "shy",
       "asset": "fgo_58/shy.webp",
-      "sha256": "185308efff732e01b1465231dc2b5491fbacb2f9b6fb54389f8845ce33c6ca9d",
-      "bytes": 111410,
+      "sha256": "fc24180dc2303be72483c35fb0a006c787138565a9091fd0cfd48f9c6de4dcaf",
+      "bytes": 112238,
       "canvas": [
         576,
         864
@@ -31701,8 +33086,19 @@
       "key": "fgo_58.webp",
       "expression": "frown",
       "asset": "fgo_58/frown.webp",
-      "sha256": "ccee6062f362d2a16ffc128c41683e6880ea5172eb7c7f35860ce7f0183f018c",
-      "bytes": 115796,
+      "sha256": "78a5bc39ec8cfe551478a2fbf5f82fa41fbd06f9c643839fb57942a38e6ed4b8",
+      "bytes": 116110,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_58.webp",
+      "expression": "sad",
+      "asset": "fgo_58/sad.webp",
+      "sha256": "d9175ac76b516eab9274f2aa9cbd50b1f1b878235690521ec2ee26152bccb42d",
+      "bytes": 112306,
       "canvas": [
         576,
         864
@@ -31712,8 +33108,8 @@
       "key": "fgo_58.webp",
       "expression": "normal",
       "asset": "fgo_58/normal.webp",
-      "sha256": "d428ac7b3f55b4850515c7cd50095b8ffa259e80643ba6b6b0a20cde9022b0c7",
-      "bytes": 118488,
+      "sha256": "5f4f84246494ad38f7a1e2ef2f5fb35dd7caddc73d2f9f39bcd8d17e31df35a2",
+      "bytes": 119324,
       "canvas": [
         576,
         864
@@ -31835,6 +33231,17 @@
       "asset": "fgo_60/normal.webp",
       "sha256": "5327c7df958f8101a2708096f009139a17db7cd3a0a4cb8c76a32fb53fa26124",
       "bytes": 122004,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_61.webp",
+      "expression": "normal",
+      "asset": "fgo_61/normal.webp",
+      "sha256": "ef94291df48d8b61eb6f59cd54a4408e6868d0fb2079d1b88b932ec9a0c06350",
+      "bytes": 114320,
       "canvas": [
         576,
         864
@@ -32325,6 +33732,28 @@
       ]
     },
     {
+      "key": "fgo_77.webp",
+      "expression": "normal",
+      "asset": "fgo_77/normal.webp",
+      "sha256": "d7b56dfa273f19871dab47fb14201da945fd3badbb162f3d4236b7c5596cca48",
+      "bytes": 74326,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_8.webp",
+      "expression": "normal",
+      "asset": "fgo_8/normal.webp",
+      "sha256": "db427bf6d29c3ac20e687d0dbecd7c677c0c030c46292b5f9ee869654d2b7b6e",
+      "bytes": 140946,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "fgo_80.webp",
       "expression": "normal",
       "asset": "fgo_80/normal.webp",
@@ -32460,8 +33889,8 @@
       "key": "fgo_87.webp",
       "expression": "smug",
       "asset": "fgo_87/smug.webp",
-      "sha256": "636fd56bdf4ffa079c520ef76430298b670930e58cf1c24e1e45ddcc47328212",
-      "bytes": 117004,
+      "sha256": "32967090245aa943bb6fc684496e49e211d34289aafaeec9671e964dcdbd54b5",
+      "bytes": 116120,
       "canvas": [
         576,
         864
@@ -32471,8 +33900,8 @@
       "key": "fgo_87.webp",
       "expression": "smirk",
       "asset": "fgo_87/smirk.webp",
-      "sha256": "5631e57340a1e2e778cf14a73714f02a56ecff09d9bd0606921ae11b4afe469f",
-      "bytes": 112566,
+      "sha256": "4e655fd4b87451be461eb50490c321d6f904b7877a57ea29038f8d3312c7d008",
+      "bytes": 112378,
       "canvas": [
         576,
         864
@@ -32482,8 +33911,8 @@
       "key": "fgo_87.webp",
       "expression": "thinking",
       "asset": "fgo_87/thinking.webp",
-      "sha256": "d20fc4776d139e859ac823709279be71acf72b724dc943cfc6dbe5226a586c89",
-      "bytes": 93894,
+      "sha256": "ed7852c6524bd4febf5afed7f3b42c3d183be764e13fb57408170a1381eef3d2",
+      "bytes": 93336,
       "canvas": [
         576,
         864
@@ -32493,8 +33922,8 @@
       "key": "fgo_87.webp",
       "expression": "shy",
       "asset": "fgo_87/shy.webp",
-      "sha256": "5e2391b6dc50a0e8f92247dcce0405fe622f4a59473eca8e2079d898209e1baf",
-      "bytes": 90074,
+      "sha256": "c6784af748cb96ca58c9a1064947213def61a6379b640f9cf3cd1b17e9e0d8e3",
+      "bytes": 89436,
       "canvas": [
         576,
         864
@@ -32504,8 +33933,63 @@
       "key": "fgo_87.webp",
       "expression": "frown",
       "asset": "fgo_87/frown.webp",
-      "sha256": "cad48426e2b03bca247cff82e60c6fc5ad9f9a2610614f57b2c27d5522d981d1",
-      "bytes": 96826,
+      "sha256": "5a6310eac7501efe1cc5f1172aab7d097cead12a340f58855e6088f9b424e2f2",
+      "bytes": 96204,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_87.webp",
+      "expression": "happy",
+      "asset": "fgo_87/happy.webp",
+      "sha256": "3532b7121754422ecbdd974826045d4cc7d3c741e0da77201ba66c4f94bc4497",
+      "bytes": 96062,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_87.webp",
+      "expression": "angry",
+      "asset": "fgo_87/angry.webp",
+      "sha256": "13a3053ef41a8bba11334eecb58b92ead3b76ce53102d1c260904e59aa14527d",
+      "bytes": 85014,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_87.webp",
+      "expression": "sad",
+      "asset": "fgo_87/sad.webp",
+      "sha256": "764b5e0f70e878276b894f48040f641eb3aedb29192e44a8f1f12213f9ad2bd1",
+      "bytes": 76684,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_87.webp",
+      "expression": "surprised",
+      "asset": "fgo_87/surprised.webp",
+      "sha256": "1fd769a9d311d2eb606f7f676119b9c816210477e31258c3f29678b44b886f50",
+      "bytes": 88586,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_87.webp",
+      "expression": "puzzled",
+      "asset": "fgo_87/puzzled.webp",
+      "sha256": "3889b173fb1a17d8f14672de9ac684a66c54079869e02adace919f3efe4ece7c",
+      "bytes": 87502,
       "canvas": [
         576,
         864
@@ -32515,8 +33999,19 @@
       "key": "fgo_87.webp",
       "expression": "normal",
       "asset": "fgo_87/normal.webp",
-      "sha256": "9d968164191d3d7986cd21d92b8eec62670d652a7ab15e9d226754aa257695ef",
-      "bytes": 75198,
+      "sha256": "8fed7f6343a5f28aad36272e63e1bf65da603d872f6b9f6de5cdbb13150cbe5c",
+      "bytes": 74518,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_90.webp",
+      "expression": "normal",
+      "asset": "fgo_90/normal.webp",
+      "sha256": "de3c82407859814bc84374ff19d10eaada566394022fd5bc1c1775f7234798ca",
+      "bytes": 158066,
       "canvas": [
         576,
         864
@@ -32572,6 +34067,61 @@
       "asset": "fgo_95/puzzled.webp",
       "sha256": "f4ee03c3dc6ad971e78e54c077d4a4b8059dbce10e4a4fab17ead85ae7a1e8bf",
       "bytes": 119070,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_95.webp",
+      "expression": "smug",
+      "asset": "fgo_95/smug.webp",
+      "sha256": "463a8cfeb7822a38fd649ca9f1369b901a76eca25e8c6a2c1a3eb5e1b34b5bfd",
+      "bytes": 96488,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_95.webp",
+      "expression": "smirk",
+      "asset": "fgo_95/smirk.webp",
+      "sha256": "9dd28d3741787ced56597f7011407e0cdf9e6664f60f9c496795af18a3354c87",
+      "bytes": 93638,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_95.webp",
+      "expression": "thinking",
+      "asset": "fgo_95/thinking.webp",
+      "sha256": "651ed2170ad25dc416f77e31f01d31e51779388656a01d93f307ca12d4654d27",
+      "bytes": 71644,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_95.webp",
+      "expression": "shy",
+      "asset": "fgo_95/shy.webp",
+      "sha256": "5f6091c7d1c3e7b28b7e38a3a2ae7336ab82776184f37c9d6a614de89db184cf",
+      "bytes": 75284,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "fgo_95.webp",
+      "expression": "frown",
+      "asset": "fgo_95/frown.webp",
+      "sha256": "62b019f644b0a25a8cb24d47709892978d073a47b89eef7be6c60c0f7746cdae",
+      "bytes": 96040,
       "canvas": [
         576,
         864
@@ -34899,6 +36449,17 @@
       ]
     },
     {
+      "key": "minamoto_no_raikou.webp",
+      "expression": "normal",
+      "asset": "minamoto_no_raikou/normal.webp",
+      "sha256": "ff9c6cf0f2a974802a7d33d150b938fd6b42f529546951bfc8c80d30cc7637df",
+      "bytes": 100884,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "miyako.webp",
       "expression": "happy",
       "asset": "miyako/happy.webp",
@@ -35014,6 +36575,17 @@
       "asset": "miyako/normal.webp",
       "sha256": "77bc95b8f3d4512b69733ebccdcbc7c2afff45d7314a5978f25b095d7ad5941d",
       "bytes": 65594,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "mordred.webp",
+      "expression": "normal",
+      "asset": "mordred/normal.webp",
+      "sha256": "ec54194f87fcad6dfeaa1c7033c7eee5733fae826011691d34a57fbb244fe96d",
+      "bytes": 99856,
       "canvas": [
         576,
         864
@@ -35603,6 +37175,39 @@
       ]
     },
     {
+      "key": "robin.webp",
+      "expression": "smirk",
+      "asset": "robin/smirk.webp",
+      "sha256": "3d9808c5e625fe27b98f5f80a833d5bcf0d84f3d5d7ad86b3af343077a9aef4d",
+      "bytes": 78646,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "robin.webp",
+      "expression": "smug",
+      "asset": "robin/smug.webp",
+      "sha256": "ccbe85ed3ba91e39169e632561598da2a8c9e0ce0b8fdbe409b5949612a3d711",
+      "bytes": 77114,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "robin.webp",
+      "expression": "surprised",
+      "asset": "robin/surprised.webp",
+      "sha256": "92c7681ba92ff401daeb3952f0933ad2d27d29c87c465faf0d785086edfa5829",
+      "bytes": 83654,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "scandinavia_peperoncino_fgo.webp",
       "expression": "happy",
       "asset": "scandinavia_peperoncino_fgo/happy.webp",
@@ -35856,6 +37461,39 @@
       ]
     },
     {
+      "key": "sieg_apocrypha_homunculus.webp",
+      "expression": "angry",
+      "asset": "sieg_apocrypha_homunculus/angry.webp",
+      "sha256": "6d4168aa6f081fbc5adeb158005b981fe7a6991f13263af256e78407035e2ca4",
+      "bytes": 70378,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "sieg_apocrypha_homunculus.webp",
+      "expression": "shy",
+      "asset": "sieg_apocrypha_homunculus/shy.webp",
+      "sha256": "be63b8281fac413d972b9e5ae4d4d45bf90a154cef760aa47c571943a316a93a",
+      "bytes": 47920,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "sieg_apocrypha_homunculus.webp",
+      "expression": "thinking",
+      "asset": "sieg_apocrypha_homunculus/thinking.webp",
+      "sha256": "0ccce2c049de2efae022c3a9b32c19f15391905041c8ad989614fb398129305a",
+      "bytes": 52340,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
       "key": "siegfried.webp",
       "expression": "happy",
       "asset": "siegfried/happy.webp",
@@ -35925,8 +37563,8 @@
       "key": "siegfried.webp",
       "expression": "smirk",
       "asset": "siegfried/smirk.webp",
-      "sha256": "798abb782b8e935c2462cbb46ad83534079885f0fd00650ed648adee1a7085df",
-      "bytes": 129542,
+      "sha256": "e1350d07bbad118d60a69ca9610be9a9ce8c4f05e0c47459da5dfd080875b695",
+      "bytes": 129084,
       "canvas": [
         576,
         864
@@ -35947,8 +37585,19 @@
       "key": "siegfried.webp",
       "expression": "shy",
       "asset": "siegfried/shy.webp",
-      "sha256": "441a57b7025f43c64d4ccf4009c1bea96a51df4b09cd491d7f8403dadc781915",
-      "bytes": 94618,
+      "sha256": "0300bedcf62ccc45f475b1cc4838926a074d74b605c2c592d05168ee156f729a",
+      "bytes": 93974,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "siegfried.webp",
+      "expression": "frown",
+      "asset": "siegfried/frown.webp",
+      "sha256": "32b76a6e5940d8e6f7d37f6b8982060bb04c107bf62ad06602f0b887a470fe05",
+      "bytes": 83908,
       "canvas": [
         576,
         864
@@ -36323,6 +37972,17 @@
       "asset": "tatsuko/normal.webp",
       "sha256": "566c79bd23b709f70817a0313570f1e1dfd73e090d473c02fda68383282fb1e8",
       "bytes": 83822,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "tohsaka_rin_fz_child.webp",
+      "expression": "normal",
+      "asset": "tohsaka_rin_fz_child/normal.webp",
+      "sha256": "dc188b5e4fb5aa9ca22590e9db5c0b2e6eeabeeae3cbc6d612618261b9a52e2b",
+      "bytes": 56912,
       "canvas": [
         576,
         864
