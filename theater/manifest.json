@@ -5290,6 +5290,35 @@
         "frown": "yvette_l_lehrman/frown.webp",
         "normal": "yvette_l_lehrman/normal.webp"
       }
+    },
+    "hisau_maiya.webp": {
+      "poses": {
+        "angry": "hisau_maiya/angry.webp",
+        "frown": "hisau_maiya/frown.webp",
+        "happy": "hisau_maiya/happy.webp",
+        "normal": "hisau_maiya/normal.webp",
+        "puzzled": "hisau_maiya/puzzled.webp",
+        "sad": "hisau_maiya/sad.webp",
+        "shy": "hisau_maiya/shy.webp",
+        "smirk": "hisau_maiya/smirk.webp",
+        "smug": "hisau_maiya/smug.webp",
+        "surprised": "hisau_maiya/surprised.webp",
+        "thinking": "hisau_maiya/thinking.webp"
+      }
+    },
+    "ryuudou_issei.webp": {
+      "poses": {
+        "angry": "ryuudou_issei/angry.webp",
+        "frown": "ryuudou_issei/frown.webp",
+        "happy": "ryuudou_issei/happy.webp",
+        "normal": "ryuudou_issei/normal.webp",
+        "puzzled": "ryuudou_issei/puzzled.webp",
+        "sad": "ryuudou_issei/sad.webp",
+        "shy": "ryuudou_issei/shy.webp",
+        "smug": "ryuudou_issei/smug.webp",
+        "surprised": "ryuudou_issei/surprised.webp",
+        "thinking": "ryuudou_issei/thinking.webp"
+      }
     }
   },
   "assets": [
@@ -45427,6 +45456,237 @@
       "asset": "yvette_l_lehrman/normal.webp",
       "sha256": "491c770ec7e19af00601b8e0b7f6711045aa42bfcced09b728624b0cd97dfbf6",
       "bytes": 96158,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "angry",
+      "asset": "hisau_maiya/angry.webp",
+      "sha256": "97332d2e04c47ccdfb6290ef32090a85e064fbf91cd7c51cca9c8804b128dc6d",
+      "bytes": 48346,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "frown",
+      "asset": "hisau_maiya/frown.webp",
+      "sha256": "cf94dfc5b1d221c11b222fd571b497802626be1112b88c7da8696eb9d6f63a61",
+      "bytes": 44514,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "happy",
+      "asset": "hisau_maiya/happy.webp",
+      "sha256": "33537c8957761447db647d8e616ab54b20cea9a994a96c9d9a9221e2c895ceb7",
+      "bytes": 55986,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "normal",
+      "asset": "hisau_maiya/normal.webp",
+      "sha256": "997adac03f3b2a1432d0a37b2b598435acd6dccf03de211ee8a1fe6a6890d6c4",
+      "bytes": 36956,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "puzzled",
+      "asset": "hisau_maiya/puzzled.webp",
+      "sha256": "7abe858b4da35150638d4a7cb957c58240a9bd3faf5380f74750d8fda610d746",
+      "bytes": 51182,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "sad",
+      "asset": "hisau_maiya/sad.webp",
+      "sha256": "86ad8bf100447fd05fe5c292602c844cb01b7b61a359a81b77b55fdcfe869df9",
+      "bytes": 43544,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "shy",
+      "asset": "hisau_maiya/shy.webp",
+      "sha256": "c5cea7d96b35c3f3dea5cb54785d409d559958098a93b353e324f85ae65e2975",
+      "bytes": 42192,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "smirk",
+      "asset": "hisau_maiya/smirk.webp",
+      "sha256": "28aa6a178606d30f6a4e9f1d703515612ad74e117ffa5788a2f9993a1971af32",
+      "bytes": 45876,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "smug",
+      "asset": "hisau_maiya/smug.webp",
+      "sha256": "8066bcc254009959182c016d035c419088fb1dde373deae2141ed0486b21fa8a",
+      "bytes": 35026,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "surprised",
+      "asset": "hisau_maiya/surprised.webp",
+      "sha256": "649cc6098f9a4b87c8c13aa724b33e4737b16dd420ecae89c57523912302e9e2",
+      "bytes": 52912,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "hisau_maiya.webp",
+      "expression": "thinking",
+      "asset": "hisau_maiya/thinking.webp",
+      "sha256": "7b57b7efbdbf07ccc5fbff0f0661a2d362071ab0be10e372542418fb02d22a78",
+      "bytes": 43364,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "angry",
+      "asset": "ryuudou_issei/angry.webp",
+      "sha256": "212e0d428d2b4bc425f8888b8b99eeed205ab6acc126fbd907278f47a3c2bc52",
+      "bytes": 69490,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "frown",
+      "asset": "ryuudou_issei/frown.webp",
+      "sha256": "93bed1390fa2e83e5a7c27aa969f081f496001b4cc16591daf6f924192b5fbe1",
+      "bytes": 63132,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "happy",
+      "asset": "ryuudou_issei/happy.webp",
+      "sha256": "5994468f13f442025933971e8ab08b1d07886ae2a0af2b27dfda58cbde2184e7",
+      "bytes": 90794,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "normal",
+      "asset": "ryuudou_issei/normal.webp",
+      "sha256": "4aeb55da5ae88811498e3572a7b1d47a4c305d8923eeb7263d5ad0753251186a",
+      "bytes": 53682,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "puzzled",
+      "asset": "ryuudou_issei/puzzled.webp",
+      "sha256": "d3b61276e3aedf7ee17bbab54f08623152101b87a05c45970da582429347584e",
+      "bytes": 73660,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "sad",
+      "asset": "ryuudou_issei/sad.webp",
+      "sha256": "cfaeecb95f1cfe1e4f3ea09c2d9885dff9844d0e8b71e5d5dee0dc765c83d120",
+      "bytes": 50372,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "shy",
+      "asset": "ryuudou_issei/shy.webp",
+      "sha256": "756248778ce32eacef3536bcee7e237e44db79d14569cac1e3ff5b00b54fdeb6",
+      "bytes": 56016,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "smug",
+      "asset": "ryuudou_issei/smug.webp",
+      "sha256": "651758299541112c284c1258aaa162d1c69577102fff8926655ceee0623b2d0d",
+      "bytes": 68370,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "surprised",
+      "asset": "ryuudou_issei/surprised.webp",
+      "sha256": "0be2c04cf9863dd61b663e6b9272495ac0cde39af39396751c791f79f02fd269",
+      "bytes": 80432,
+      "canvas": [
+        576,
+        864
+      ]
+    },
+    {
+      "key": "ryuudou_issei.webp",
+      "expression": "thinking",
+      "asset": "ryuudou_issei/thinking.webp",
+      "sha256": "13d212eca961e0cef157fc3449ac22d0b4daf4453635ca7931a8dabcbdcb4bc6",
+      "bytes": 59210,
       "canvas": [
         576,
         864
