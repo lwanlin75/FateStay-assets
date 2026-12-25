@@ -23,3 +23,13 @@ The card pins these files by commit through jsDelivr. Do not rename or overwrite
 The V1.12.7 supplement processes 155 listed entries: 104 newly generated portraits (including independent male and female Prelati forms), 17 reused portraits, and 35 intentional omissions for collective entries, nonhuman forms, or unavailable reliable appearance references.
 
 atches/avatars-1129.json records the supplemental assets, original-work references, prompts, omissions, and variant selection. Its source file numbers are display indices and differ from entry UIDs. Use the versioned worldbook bindings for the matching V1.12.7 SHA-256; gender-dependent forms require the profile selector. Historical worldbook UID arrays retain their original namespace.
+
+## Card art
+
+`card-art/` holds the pictures that used to be embedded in the FateStay card (`fate_art_pack`): 74 chapter and event maps, 84 floor plans, and the class frames, halls, windows and emblems. All of them were drawn for this card.
+
+- File names carry a content hash (`map/fuyuki2004.<hash>.webp`). A changed picture gets a new file name, so earlier card versions keep working.
+- `plan/*.bin` are the compressed line drawings that belong to the floor plans.
+- The card pins these files by commit. It asks raw.githubusercontent.com first and falls back to jsDelivr, then keeps what it has fetched in the player's browser.
+
+Do not rename or overwrite them; add new files instead.
