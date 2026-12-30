@@ -33,3 +33,9 @@ The V1.12.7 supplement processes 155 listed entries: 104 newly generated portrai
 - The card pins these files by commit. It asks raw.githubusercontent.com first and falls back to jsDelivr, then keeps what it has fetched in the player's browser.
 
 Do not rename or overwrite them; add new files instead.
+
+## Theater half-body expressions
+
+`theater-cam/` holds transparent half-body expressions for the theater's camera layout: 148 characters, up to 10 moods each, about 1200 to 1500 px tall. One folder per character key; `w-<key>/` marks sets that are cropped higher, at the chest. Used by the FateStay card from V1.23 on.
+
+The card pins these files by commit. Do not rename or overwrite them; add new files instead.
